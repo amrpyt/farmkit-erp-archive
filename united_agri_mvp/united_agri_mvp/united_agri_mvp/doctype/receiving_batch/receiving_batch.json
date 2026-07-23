@@ -1,0 +1,135 @@
+{
+  "doctype": "DocType",
+  "name": "Receiving Batch",
+  "module": "United Agri MVP",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "allow_import": 1,
+  "allow_rename": 1,
+  "naming_rule": "By Script",
+  "autoname": "prompt",
+  "title_field": "batch_no",
+  "search_fields": "batch_no",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "batch_no",
+      "label": "Batch No",
+      "fieldtype": "Data",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "date",
+      "label": "Date",
+      "fieldtype": "Date",
+      "default": "Today",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "season",
+      "label": "Season",
+      "fieldtype": "Link",
+      "options": "Agriculture Season",
+      "reqd": 1,
+      "in_standard_filter": 1
+    },
+    {
+      "fieldname": "source_type",
+      "label": "Source Type",
+      "fieldtype": "Select",
+      "options": "Own Farm\nPartner Farm\nExternal Supplier",
+      "reqd": 1
+    },
+    {
+      "fieldname": "farm_plot",
+      "label": "Farm Plot",
+      "fieldtype": "Link",
+      "options": "Farm Plot",
+      "in_standard_filter": 1
+    },
+    {
+      "fieldname": "partner",
+      "label": "Partner",
+      "fieldtype": "Link",
+      "options": "Partner"
+    },
+    {
+      "fieldname": "supplier",
+      "label": "Supplier",
+      "fieldtype": "Link",
+      "options": "Supplier"
+    },
+    {
+      "fieldname": "variety",
+      "label": "Variety",
+      "fieldtype": "Select",
+      "options": "Festival\nSensation\nMixed\nOther",
+      "default": "Festival"
+    },
+    {
+      "fieldname": "material_type",
+      "label": "Material Type",
+      "fieldtype": "Select",
+      "options": "Raw Strawberry\nPrepared Strawberry",
+      "default": "Raw Strawberry"
+    },
+    {
+      "fieldname": "field_weight_kg",
+      "label": "Field Weight KG",
+      "fieldtype": "Float",
+      "reqd": 1
+    },
+    {
+      "fieldname": "factory_weight_kg",
+      "label": "Factory Weight KG",
+      "fieldtype": "Float",
+      "reqd": 1
+    },
+    {
+      "fieldname": "loss_kg",
+      "label": "Loss KG",
+      "fieldtype": "Float",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "loss_percent",
+      "label": "Loss Percent",
+      "fieldtype": "Percent",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "destination",
+      "label": "Destination",
+      "fieldtype": "Select",
+      "options": "Preparation\nFactory\nSold Directly",
+      "default": "Preparation"
+    },
+    {
+      "fieldname": "notes",
+      "label": "Notes",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    }
+  ],
+  "actions": [],
+  "links": [],
+  "states": []
+}

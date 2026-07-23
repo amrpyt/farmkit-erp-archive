@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FarmKit Safe E2E Trace Pack</title>
+  <style>
+    body{margin:0;background:#f6f7f4;color:#172019;font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+    header{padding:30px 38px;background:#fff;border-bottom:1px solid #d9dfd5}
+    h1{margin:0 0 8px;font-size:32px} p{color:#667066}.wrap{padding:24px 38px;max-width:1500px;margin:auto}
+    .summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:20px}
+    .card{background:#fff;border:1px solid #d9dfd5;border-radius:8px;padding:16px;box-shadow:0 10px 28px rgba(25,35,25,.07);margin-bottom:14px}
+    .stat{font-size:28px;font-weight:750;color:#2f7d44}.label{color:#667066;font-size:13px}
+    .trace{display:grid;grid-template-columns:320px 1fr;gap:14px}.trace img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid #d9dfd5;border-radius:8px}
+    code,.ltr{direction:ltr;unicode-bidi:isolate;text-align:left} code{background:#eef1ec;border:1px solid #d9dfd5;border-radius:5px;padding:1px 5px}
+    table{width:100%;border-collapse:collapse;margin-top:10px}th,td{border-bottom:1px solid #e2e7de;padding:7px 9px;text-align:right;vertical-align:top;font-size:12px}th{background:#e8ede5}
+    @media(max-width:900px){.summary,.trace{grid-template-columns:1fr}.wrap,header{padding:20px}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Safe E2E Trace Pack</h1>
+    <p>تتبع آمن غير مغير للبيانات: فتح صفحات ممثلة لكل موديول ونوع صفحة، مع screenshot وnetwork summary. لم يتم الضغط على Save/Delete/Post/Approve.</p>
+  </header>
+  <main class="wrap">
+    <section class="summary">
+      <div class="card"><div class="stat">42</div><div class="label">Traces</div></div>
+      <div class="card"><div class="stat">11</div><div class="label">Modules</div></div>
+      <div class="card"><div class="stat">4</div><div class="label">Page types</div></div>
+      <div class="card"><div class="stat">42</div><div class="label">Captured OK</div></div>
+    </section>
+    <section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/001-الحسابات-create_document-انشاء-صرف-شيك.png" alt="انشاء صرف شيك" />
+      </div>
+      <div>
+        <h2>الحسابات - انشاء صرف شيك</h2>
+        <p><strong>Type:</strong> create_document · <strong>Status:</strong> captured · <strong>Fields:</strong> 49 · <strong>Writable:</strong> 45</p>
+        <p><code>/Accounting/Documents/CheckPayments.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin صرف شيك المرفقات حفظ جديد ترحيل طباعة حذف الفترة المحاسبية 2017 2018 2019 2023 2024 2025 زراعى الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 رقم الصرف الموسم الزراعى موسم 2018 موسم ٢٠١٧ موسم 2019 التاريخ حساب البنك البنك التجارى الدولى - جنيه مصرى البنك التجارى الدولى - دولار أمريكى البنك التجارى الدولى - يورو المستلم الرقم المرجعى البيان البيان الانجليزى العملة جنيه مصرى(ج.م.) دولار أمريكى($) يورو(€) مؤيد نعم لا تحصيل الكل الحساب مركز التكلفة الكود الشخصى القطاع / أمر العمل البيان القيمة Type 1 or more characters for results. Type 1 or more characters for results. Type 1 or more characters for results. Type 1 or more characters for results. Type 1 or more characters for results. رقم الشيك الاستحقاق يصرف للمستفيد الأول إخفاء رمز العملة مُحصل؟ تم التسليم؟ تاريخ التحصيل سعر الصرف للتحصيل تم الرد؟ تاريخ الرد سعر الصرف للرد السبب الحالة تم الإصدار مسلم محصل مردود ج.م. الاجمالى ج.م. الإستقطاعات ج.م. الصافى ج.م. © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Documents/CheckPayments.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/DefaultNotifications.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Documents/CheckPayments.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/taxes</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/taxes</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/002-الحسابات-review_or_list-ا-وراق-الدفع.png" alt="أوراق الدفع" />
+      </div>
+      <div>
+        <h2>الحسابات - أوراق الدفع</h2>
+        <p><strong>Type:</strong> review_or_list · <strong>Status:</strong> captured · <strong>Fields:</strong> 31 · <strong>Writable:</strong> 31</p>
+        <p><code>/Accounting/Documents/NotesPayable.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin أوراق الدفع الفروع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1مزرعة وادى النطرون 2 حسابات البنوك البنك التجارى الدولى - جنيه مصرىالبنك التجارى الدولى - دولار أمريكىالبنك التجارى الدولى - يورو الحساب Type 1 or more characters for results. اجهزة ومعدات تجهيزات وديكورات اجهزة كمبيوتر اجهزة كهربائية اثاث مكتبي برامج محاسبيه اراضي مباني ابار شتلات كراسي حديد نت ماتور رش سور المزرعه شبكه الري مولد مقاطير بتانه تكعيبات غرايز سلك خزنه تجهيزات تربه مكينه زراعيه انشاء شبكه التغطيه خزينه مزرعة 1 خزينه مزرعة 2 خزينه مزرعة 3 خزينه مزرعة 4 خزينه مزرعة 1كريم خزينه مزرعة 2كريم خزينه مزرعة 3 كريم خزينه مزرعة 4 كريم خزينه مزرعة 3 خليفه خزينه مزرعة 3 وليد خزينه مزرعة 4 وليد حسابات البنوك - جنيه مصرى حسابات البنوك - دولار أمريكى حسابات البنوك - يورو اسمده مزرعة 1 مبيدات مزرعة 1 مهمات مزرعة 1 اسمده مزرعة 2 مبيدات مزرعة 2 مهمات مزرعة 2 اسمده مزرعة 3 مبيدات مزرعة 3 مهمات مزرعة 3 مخزن الكميات المقبولة مخزن الكميات المرفوضة ثلاجة 1 ثلاجة 2 العملاء النقدى العملاء الآجل العهد النقدية سلف العاملين حساب 1 رأس المال - شريك 1 رأس المال - شريك 2 رأس المال - شريك 3 أرباح وخسائر العام الحالى أرباح وخسائر مرحلة جاري شريك 1 جاري شريك - 2 جاري شريك - 3 موردون اسمده ومبيدات موردون عماله موردون مهمات أوراق الد</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Documents/NotesPayable.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Documents/NotesPayable.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/003-الحسابات-report-اجمالى-ارصدة-الا-شخاص-عملة.png" alt="اجمالى ارصدة الأشخاص - عملة" />
+      </div>
+      <div>
+        <h2>الحسابات - اجمالى ارصدة الأشخاص - عملة</h2>
+        <p><strong>Type:</strong> report · <strong>Status:</strong> captured · <strong>Fields:</strong> 30 · <strong>Writable:</strong> 30</p>
+        <p><code>/Accounting/Reports/PersonalCodesBalanceCurrency.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin الحسابات الزراعة المخازن التعبئة التصدير المبيعات المشتريات الموارد البشرية الأصول الموازنات الإعدادات اجمالى ارصدة الأشخاص - عملة الفروع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1مزرعة وادى النطرون 2 العملة جنيه مصرىدولار أمريكىيورو الأكواد الشخصية الحسابات حالة التحصيل الكل الأرصدة الخالية إخفاء الأرصدة الخالية حالة الرصيد الكل عرض الرصيد عملة فقط من تاريخ حتى تاريخ العلامات العشرية بدونعلامتينأربع علامات © 2025 IT Planet الكل</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Reports/PersonalCodesBalanceCurrency.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Reports/PersonalCodesBalanceCurrency.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=a9d554d8-0830-4268-8857-65fcb71ea6b0</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=a9d554d8-0830-4268-8857-65fcb71ea6b0</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/004-الحسابات-master_data_or_settings-الاكواد-الشخصية.png" alt="الاكواد الشخصية" />
+      </div>
+      <div>
+        <h2>الحسابات - الاكواد الشخصية</h2>
+        <p><strong>Type:</strong> master_data_or_settings · <strong>Status:</strong> captured · <strong>Fields:</strong> 22 · <strong>Writable:</strong> 8</p>
+        <p><code>/Accounting/MainData/PersonalCodes.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin الأكواد الشخصية Skip Navigation Links. (1) العملاء (2) الموردون (3) العاملون الرقم الاسم (عربى) الاسم (انجليزى) الأب النوع عام تحليلى يتبع المرتبات الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 فرع مستقبل مصر موالح فرع مستقبل مصر محاصيل المركز الرئيسى نايل فارم المتحدة زراعى المتحدة تجارة المتحدة تصنيع ملاحظات (عربى) ملاحظات (انجليزى) الحسابات المتاحة Skip Navigation Links. (1) الأصول (2) الخصوم (3) المصروفات (4) الإيرادات (الفرع رقم 1) الفرع رقم 1 © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/MainData/PersonalCodes.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/MainData/PersonalCodes.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/005-الزراعة-create_document-ا-نشاء-مستند-عملية-زراعية.png" alt="إنشاء مستند عملية زراعية" />
+      </div>
+      <div>
+        <h2>الزراعة - إنشاء مستند عملية زراعية</h2>
+        <p><strong>Type:</strong> create_document · <strong>Status:</strong> captured · <strong>Fields:</strong> 67 · <strong>Writable:</strong> 61</p>
+        <p><code>/Agriculture/Documents/AgriOperationDocument.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin مستند إجراء عملية زراعية المرفقات حفظ جديد ترحيل طباعة حذف GGN: الفترة المحاسبية 2017 2018 2019 2023 2024 2025 زراعى الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 رقم المستند الموسم الزراعى موسم 2018 موسم ٢٠١٧ موسم 2019 مدخل البيانات موجه إلى admin admin1 تاريخ البداية (تاريخ المستخلص) تاريخ النهاية العامل / مقاول العمالة Type 1 or more characters for results. الرقم المرجعى العمالة الحوشة Type 1 or more characters for results. المساحة كود التتبع تاريخ الزراعة المحصول المغذيات جبرلييك المحاصيل عنب اسبارجس ثوم بسله دروميكس ياباني طريقة السداد مستخلص نقدى الصنف القطاع Type 1 or more characters for results. المرحلة الفسيولوجية العقد التخزين التزهير الجمع نزول المياه عام التخريج المرحلة الزراعية مرحلة الزراعة العملية الزراعية Type 1 or more characters for results. السبب / الغرض رقم المستخلص المشرف على التنفيذ حامد اللطف احمد عادل احمد زمزم خليفه فرحات الاستشارى خالد رفعت هيربرت محمد نصار أخرى الجرارات جرار 1 ريجوا 1 (45 جصان) - 1/45 جرار 2 ريجوا 1 (30 جصان) - 2/30 جرار 1 ريجوا 2 (30 جصان) - 1/30 جرار 1 ريجوا 1 (45 جصان) - 1/45 جرار 2 ريجوا 1 (30 جصان) - 2/30 جرار 1 ريجوا 2 (30 جصان) - 1/30 الخامات المستخدمة اختيار الخامات مخزن الخامات اسمده مزرعة 1 مهم</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Agriculture/Documents/AgriOperationDocument.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Agriculture/Documents/AgriOperationDocument.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/006-الزراعة-review_or_list-تصفية-العمالة-اليومية.png" alt="تصفية العمالة اليومية" />
+      </div>
+      <div>
+        <h2>الزراعة - تصفية العمالة اليومية</h2>
+        <p><strong>Type:</strong> review_or_list · <strong>Status:</strong> captured · <strong>Fields:</strong> 22 · <strong>Writable:</strong> 22</p>
+        <p><code>/Agriculture/Documents/AgriDailyPayrollPayment.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin تصفية العمالة اليومية العاملون موظفون التصفية نهائية رقم المستخلص Type 1 or more characters for results. من تاريخ إلى تاريخ تاريخ الاستحقاق بعد التصفية الموظف © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Agriculture/Documents/AgriDailyPayrollPayment.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Agriculture/Documents/AgriDailyPayrollPayment.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/007-الزراعة-report-ا-نشاء-تقرير-استشارى.png" alt="إنشاء تقرير استشارى" />
+      </div>
+      <div>
+        <h2>الزراعة - إنشاء تقرير استشارى</h2>
+        <p><strong>Type:</strong> report · <strong>Status:</strong> captured · <strong>Fields:</strong> 28 · <strong>Writable:</strong> 26</p>
+        <p><code>/Agriculture/Documents/ConsultantDocument.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin تقرير الاستشارى المرفقات حفظ جديد ترحيل طباعة حذف GGN: الفترة المحاسبية 2017 2018 2019 2023 2024 2025 زراعى الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 فرع مستقبل مصر موالح فرع مستقبل مصر محاصيل المركز الرئيسى نايل فارم المتحدة زراعى المتحدة تجارة المتحدة تصنيع رقم المستند الموسم الزراعى موسم 2018 موسم ٢٠١٧ موسم 2019 التاريخ الحوشة المساحة بالفدان المحصول المغذيات جبرلييك المحاصيل عنب اسبارجس ثوم بسله دروميكس ياباني الصنف الأصل المهندس المسئول الكمية المتوقعة تاريخ الحصاد المتوقع الحالة الصحية للأشجار الوضع الحالى للرى الوضع الحالى للتسميد التوصيات الاستشارى خالد رفعت هيربرت محمد نصار مدير المزرعة ميعاد الزيارة القادم © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Agriculture/Documents/ConsultantDocument.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Agriculture/Documents/ConsultantDocument.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/008-الزراعة-master_data_or_settings-القطع-الزراعية.png" alt="القطع الزراعية" />
+      </div>
+      <div>
+        <h2>الزراعة - القطع الزراعية</h2>
+        <p><strong>Type:</strong> master_data_or_settings · <strong>Status:</strong> captured · <strong>Fields:</strong> 60 · <strong>Writable:</strong> 6</p>
+        <p><code>/Agriculture/MainData/Blocks.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin القطع الزراعية Skip Navigation Links. (1) مزرعة 1 (2) مزرعة 2 (3) مزرعة 3 (4) مزرعة 4 (5) النيل الدولية رقم القطعة الاسم الاسم الانجليزى كود التتبع اسم الشهرة مركز التكلفة حوشه 1 حوشه 2 حوشه 3 حوشه 4 حوشه 5 حوشه 6 حوشه 7 عموم مزرعه حوشه 1 حوشه 2 حوشه 3 حوشه 4 محبس ١ محبس 6 محبس 2 محبس 3 محبس 4 محبس 5 ق3 حوشه 1شوجر حوشه 2شوجر حوشه 3مانش حوشه 4شوجر حوشه 5 مانش حوشه 6شوجر حوشه 1 حوشه 2 حوشه 3 حوشه 4 حوشه 5 حوشه 6 حوشه 7 حوشه 8 حوشه 9 حوشه 10 جرار 1 (45حصان) جرار 2 (30حصان) جرار 3 الاتوميزر 1 الاتوميزر 2 الفرامه مقاطير بتانه بئر1 مزرعة 1 بئر1 مزرعة 2 بئر3 مزرعة 1 بئر2 مزرعة 2 أبوظبي سامح طنطاوي حوشة 1 برايم حوشة 1 فليم حوشة 5 فليم حوشة 6 سبريور شبكة رى سطحى منطقة 1 شبكة رى سطحى منطقة 2 المساحة فدان تاريخ بداية الزراعة المحصول المغذيات جبرلييك المحاصيل عنب اسبارجس ثوم بسله دروميكس ياباني الصنف عدد الخطوط عدد النباتات بالخط إجمالى عدد النباتات أصل الزراعة التطعيم نوع التربية جابل بارون عدد النقاطات / الرشاشات كمية المياه للقطعة م³/ساعة محطة الرى بئر 1 ريجوا1 بئر 3 ريجوا1 بئر 1 ريجوا2 بئر 2 ريجوا2 الشخص المسئول Farm Code الموبيل GGN مخزن مواد التعبئة المورد العميل منتجة محلى تصدير مغطاة مكشوف بها عمليات الفرع التابعة له فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النط</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Agriculture/MainData/Blocks.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Agriculture/MainData/Blocks.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/009-التصدير-create_document-ا-نشاء-فاتورة-شحن.png" alt="إنشاء فاتورة شحن" />
+      </div>
+      <div>
+        <h2>التصدير - إنشاء فاتورة شحن</h2>
+        <p><strong>Type:</strong> create_document · <strong>Status:</strong> captured · <strong>Fields:</strong> 124 · <strong>Writable:</strong> 123</p>
+        <p><code>/POS/Documents/ShippingInvoice.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin فاتورة شحن المرفقات حفظ جديد حذف الفترة المحاسبية 2017 2018 2019 2023 2024 2025 زراعى الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 فرع مستقبل مصر موالح فرع مستقبل مصر محاصيل المركز الرئيسى نايل فارم المتحدة زراعى المتحدة تجارة المتحدة تصنيع رقم فاتورة الشحن تاريخ الفاتورة Shipment No. العميل موقع التوصيل PO قائمة الأسعار أسعار المستهلك أسعار الجملة LPO تاريخ التحصيل حساب البنك (البنك التجارى الدولى) (ج.م.) البنك التجارى الدولى - جنيه مصرى (البنك التجارى الدولى) ($) البنك التجارى الدولى - دولار أمريكى (البنك التجارى الدولى) (€) البنك التجارى الدولى - يورو Consignee Notify Paper Deliver البيان البيان الانجليزى العملة جنيه مصرى(ج.م.) دولار أمريكى($) يورو(€) الموسم الزراعى موسم 2018 موسم ٢٠١٧ موسم 2019 الأسبوع المحصول المغذيات جبرلييك عنب اسبارجس ثوم بسله دروميكس ياباني الصنف Global GAP Certified GGN بنود الدفع Show Letterhead أمر العمل / الحاوية Type 1 or more characters for results. الفاتورة المبدأية الاجمالى ج.م. الوزن الصافى الوزن القائم وزن الشحن السعر بالكيلو نموذج الطباعة فواتير المبيعات بوليصة شحن التعبئة محطة التعبئة فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 فرع مستقبل مصر موالح فرع مستقبل مصر محاصيل المركز الرئيسى</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/ShippingInvoice.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/ShippingInvoice.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/010-التصدير-review_or_list-فواتير-الشحن.png" alt="فواتير الشحن" />
+      </div>
+      <div>
+        <h2>التصدير - فواتير الشحن</h2>
+        <p><strong>Type:</strong> review_or_list · <strong>Status:</strong> captured · <strong>Fields:</strong> 26 · <strong>Writable:</strong> 26</p>
+        <p><code>/POS/Documents/ListShippingInvoice.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin فواتير الشحن الموسم الزراعى موسم 2018 موسم ٢٠١٧ موسم 2019 بحث بأى جزء من الجملة الكل المحذوف R1-2 2020/09/06 تسكو لندن ج.م. 0.00 No R1-1-244174 R1-1 2018/08/07 تسكو لندن $ 3,600.00 No SUDU 8145920 R1-1 2 سجل © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/ListShippingInvoice.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/ListShippingInvoice.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/011-التصدير-report-تفاصيل-الشحنات.png" alt="تفاصيل الشحنات" />
+      </div>
+      <div>
+        <h2>التصدير - تفاصيل الشحنات</h2>
+        <p><strong>Type:</strong> report · <strong>Status:</strong> captured · <strong>Fields:</strong> 22 · <strong>Writable:</strong> 22</p>
+        <p><code>/Export/Reports/ShipmentsDetails.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin تفاصيل الشحنات العملاء ASDAتسكو طرق الشحن بدونبحريجويبري وكلاء الشحن بدونمحمد أبوالعلا من تاريخ إلى تاريخ العلامات العشرية بدونعلامتينأربع علامات © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Export/Reports/ShipmentsDetails.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/Export/Reports/ShipmentsDetails.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=6ae60348-b7c2-4092-8e17-6b01ba6bf031</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=6ae60348-b7c2-4092-8e17-6b01ba6bf031</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/012-التصدير-master_data_or_settings-عملاء-الموسم-الزراعى.png" alt="عملاء الموسم الزراعى" />
+      </div>
+      <div>
+        <h2>التصدير - عملاء الموسم الزراعى</h2>
+        <p><strong>Type:</strong> master_data_or_settings · <strong>Status:</strong> captured · <strong>Fields:</strong> 12 · <strong>Writable:</strong> 12</p>
+        <p><code>/Export/MainData/AgriPeriodCustomers.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin عملاء الموسم الزراعى الموسم الزراعى موسم 2018 موسم ٢٠١٧ موسم 2019 ASDA تسكو عربي صلاح ابومحمود صلاح عميل اشرف السقا عدي وليد خرده © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Export/MainData/AgriPeriodCustomers.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Export/MainData/AgriPeriodCustomers.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/013-المخازن-create_document-ا-نشاء-ا-ذن-صرف.png" alt="إنشاء إذن صرف" />
+      </div>
+      <div>
+        <h2>المخازن - إنشاء إذن صرف</h2>
+        <p><strong>Type:</strong> create_document · <strong>Status:</strong> captured · <strong>Fields:</strong> 47 · <strong>Writable:</strong> 45</p>
+        <p><code>/POS/Documents/PickingOrder.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin إذن صرف المرفقات حفظ جديد ترحيل طباعة حذف رقم الإذن الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 الفترة المحاسبية 2017 2018 2019 2023 2024 2025 زراعى الموسم الزراعى موسم 2018 موسم ٢٠١٧ موسم 2019 التاريخ رقم الإذن الورقى طباعة التكلفة هدايا المخزن اسمده مزرعة 1 مهمات مزرعة 1 مبيدات مزرعة 1 مخزن الكميات المقبولة مخزن الكميات المرفوضة مخزن التعبئة والتغليف ثلاجة 2 إلى مخزن اسمده مزرعة 1 مهمات مزرعة 1 مبيدات مزرعة 1 مخزن الكميات المقبولة مخزن الكميات المرفوضة مخزن التعبئة والتغليف ثلاجة 2 مخزن التحويلات الحساب Type 1 or more characters for results. اجهزة ومعدات تجهيزات وديكورات اجهزة كمبيوتر اجهزة كهربائية اثاث مكتبي برامج محاسبيه اراضي مباني ابار شتلات كراسي حديد نت ماتور رش سور المزرعه شبكه الري مولد مقاطير بتانه تكعيبات غرايز سلك خزنه تجهيزات تربه مكينه زراعيه انشاء شبكه التغطيه خزينه مزرعة 1 خزينه مزرعة 2 خزينه مزرعة 3 خزينه مزرعة 4 خزينه مزرعة 1كريم خزينه مزرعة 2كريم خزينه مزرعة 3 كريم خزينه مزرعة 4 كريم خزينه مزرعة 3 خليفه خزينه مزرعة 3 وليد خزينه مزرعة 4 وليد حسابات البنوك - جنيه مصرى حسابات البنوك - دولار أمريكى حسابات البنوك - يورو اسمده مزرعة 1 مبيدات مزرعة 1 مهمات مزرعة 1 اسمده مزرعة 2 مبيدات مزرعة 2 مهمات مزرعة 2 اسمده مزرعة 3 مبيدات مزرع</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/PickingOrder.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/PickingOrder.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>request</td><td>POST</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Documents/BankDeposit.aspx/getRequireCostCenter</code></td><td>xhr</td></tr><tr><td>request</td><td>POST</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Documents/BankDeposit.aspx/getRequirePersonalCode</code></td><td>xhr</td></tr><tr><td>request</td><td>POST</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Documents/BankDeposit.aspx/validatePersonalCodeAccount</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/014-المخازن-review_or_list-ا-ذون-الصرف.png" alt="إذون الصرف" />
+      </div>
+      <div>
+        <h2>المخازن - إذون الصرف</h2>
+        <p><strong>Type:</strong> review_or_list · <strong>Status:</strong> captured · <strong>Fields:</strong> 21 · <strong>Writable:</strong> 21</p>
+        <p><code>/POS/Documents/ListPickingOrders.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin أذون الصرف بحث بأى جزء من الجملة الكل المرحل الغير مرحل المعتمد الغير معتمد المحذوف R1-624 فرع نورسوناك 2025/10/12 اسمده مزرعة 1 مخزن التحويلات R1-623 فرع نورسوناك 2023/05/31 اسمده مزرعة 1 مهمات مزرعة 1 اشرف السقا R1-622 فرع نورسوناك 2022/08/14 اسمده مزرعة 1 التسميد (حوشه 1) R1-614 فرع نورسوناك 2019/10/14 اسمده مزرعة 1 مخزن التعبئة والتغليف R1-620 فرع نورسوناك 2019/10/14 اسمده مزرعة 1 تكلفة الباليتات صرف خامات الباليتات لبوليصة شحن رقم R1-3 R1-619 فرع نورسوناك 2019/10/14 اسمده مزرعة 1 تكلفة المنتج صرف خامات التعبئة لبوليصة شحن رقم R1-3 R1-618 فرع نورسوناك 2019/10/14 اسمده مزرعة 1 نكلفة الخام صرف خام بوليصة شحن رقم R1-3 R1-617 فرع نورسوناك 2019/10/14 اسمده مزرعة 1 تكلفة الباليتات صرف خامات الباليتات لبوليصة شحن رقم R1-2 R1-616 فرع نورسوناك 2019/10/14 اسمده مزرعة 1 تكلفة المنتج صرف خامات التعبئة لبوليصة شحن رقم R1-2 R1-615 فرع نورسوناك 2019/10/14 اسمده مزرعة 1 نكلفة الخام صرف خام بوليصة شحن رقم R1-2 R1-1PO فرع نورسوناك 2019/09/08 اسمده مزرعة 1 مشتريات اسمده شركه تبارك مردودة مشتريات رقم R1-1 R1-621 فرع نورسوناك 2019/09/08 اسمده مزرعة 1 اسمده مزرعة 1 (شركه تبارك) R2-354 فرع النوبارية 2018/07/31 اسمده مزرعة 2 التسميد (حوشه 3) صرف اسمده ح3 احمد زمزم R1-611 فرع نورسوناك 2018/07/31 </p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/ListPickingOrders.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Documents/BankDeposit.aspx/validatePersonalCodeAccount</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Documents/BankDeposit.aspx/getRequireCostCenter</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/ListPickingOrders.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/015-المخازن-report-الا-صناف-المنصرفة.png" alt="الأصناف المنصرفة" />
+      </div>
+      <div>
+        <h2>المخازن - الأصناف المنصرفة</h2>
+        <p><strong>Type:</strong> report · <strong>Status:</strong> captured · <strong>Fields:</strong> 46 · <strong>Writable:</strong> 46</p>
+        <p><code>/POS/Reports/ItemsPicked.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin الأصناف المنصرفة المخازن الحسابات مراكز التكلفة الأكواد الشخصية أنواع العملاء نقدىآجل العملاء ASDAابومحموداشرف السقاتسكوصلاحعديعربي صلاحعميلوليد خرده أنواع الموردين عمالهاسمده ومبيداتخدمات الموردون إلى مخازن الأصناف من تاريخ حتى تاريخ العلامات العشرية بدونعلامتينأربع علامات © 2025 IT Planet الكل</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Reports/ItemsPicked.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Reports/ItemsPicked.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=8fc3ca8d-bc28-4333-b4d7-a897b21f75f4</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=8fc3ca8d-bc28-4333-b4d7-a897b21f75f4</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/016-المخازن-master_data_or_settings-مجموعات-الاصناف.png" alt="مجموعات الاصناف" />
+      </div>
+      <div>
+        <h2>المخازن - مجموعات الاصناف</h2>
+        <p><strong>Type:</strong> master_data_or_settings · <strong>Status:</strong> captured · <strong>Fields:</strong> 19 · <strong>Writable:</strong> 3</p>
+        <p><code>/POS/MainData/ItemsGroups.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin مجموعات الأصناف Skip Navigation Links. (1) الاسمده (2) المبيدات (3) المهمات (4) المحاصيل (5) أعمال زراعية (6) المنتجات التامة (7) مستلزمات تعبئة و تغليف (8) تقاوى رقم المجموعة اسم المجموعة الاسم اللاتينى المجموعة الرئيسية نوع المجموعة رئيسى فرعى فعالية المجموعة تصنيف المجموعة تجارى خدمة منتج تام منتج وسيط خامة زراعى أعمال زراعية مخلفات مواد نشر حساب المخزون حساب الصرف حساب الإيرادات © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/MainData/ItemsGroups.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/POS/MainData/ItemsGroups.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/017-التعبي-ة-create_document-ا-نشاء-ا-مر-توريد-خام.png" alt="إنشاء أمر توريد خام" />
+      </div>
+      <div>
+        <h2>التعبئة - إنشاء أمر توريد خام</h2>
+        <p><strong>Type:</strong> create_document · <strong>Status:</strong> captured · <strong>Fields:</strong> 69 · <strong>Writable:</strong> 60</p>
+        <p><code>/Packing/Documents/RawDeliveryOrder.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin أمر توريد خام المرفقات حفظ جديد ترحيل حذف رقم الأذن 2017 2018 2019 2023 2024 2025 زراعى الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 التاريخ الموسم الزراعى موسم 2018 موسم ٢٠١٧ موسم 2019 أمر العمل Type 1 or more characters for results. مركز التكلفة Type 1 or more characters for results. الصنف مخزن التحميل إلى مخزن المحطة الموردة محطة التسليم موسم مخزن التحميل موسم 2018 موسم ٢٠١٧ موسم 2019 موسم مخزن التوريد موسم 2018 موسم ٢٠١٧ موسم 2019 البيان (عربى) البيان (انجليزى) رقم السيارة اسم السائق تاريخ التحميل الرقم المرجعى الوزن عند الدخول الوزن عند الخروج الكمية الإجمالية بيانات البيع العميل أمر البيع Ticket No رقم الفاتورة الكمية المستلمة نسبة الخصم كمية الخصم 1025 نسبة خصم إضافى كمية خصم إضافى الكمية الصافية السعر الإجمالى عدد الوحدات . تكلفة الفرز تكلفة الفرز بالطن مصروفات أخرى مصروفات التوريد بيانات التوريد المورد أمر التوريد موسم التوريد موسم 2018 موسم ٢٠١٧ موسم 2019 كمية التوريد نسبة خصم التوريد خصم التوريد 1025 صافى كمية التوريد الكمية الموردة سعر التكلفة إجمالى التكلفة عدد الوحدات . بيانات النقل مقاول النقل عدد وحدات النقل تكلفة وحدة النقل تكلفة النقل كمية الخصم السعر قيمة الخصم © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Packing/Documents/RawDeliveryOrder.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Packing/Documents/RawDeliveryOrder.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/018-التعبي-ة-review_or_list-بوليصة-الشحن.png" alt="بوليصة الشحن" />
+      </div>
+      <div>
+        <h2>التعبئة - بوليصة الشحن</h2>
+        <p><strong>Type:</strong> review_or_list · <strong>Status:</strong> captured · <strong>Fields:</strong> 25 · <strong>Writable:</strong> 25</p>
+        <p><code>/Packing/Documents/ListShippingPolicy.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin بوليصة الشحن بحث بأى جزء من الجملة الكل المرحل الغير مرحل المحذوف R1-3 فرع نورسوناك 2019/10/14 5555 ASDA - 260 R1-2 فرع نورسوناك 2019/10/14 - تسكو - 325 R1-1 فرع نورسوناك 2018/05/05 SUDU 8145920 تسكو احمد عودة 244174 R1-1 600 3 سجل © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Packing/Documents/ListShippingPolicy.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Packing/Documents/ListShippingPolicy.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/019-التعبي-ة-report-البالتات-المعاد-تدويرها.png" alt="البالتات المعاد تدويرها" />
+      </div>
+      <div>
+        <h2>التعبئة - البالتات المعاد تدويرها</h2>
+        <p><strong>Type:</strong> report · <strong>Status:</strong> captured · <strong>Fields:</strong> 36 · <strong>Writable:</strong> 36</p>
+        <p><code>/Packing/Reports/ReproducedPallets.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin البالتات المعاد تدويرها الفروع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1مزرعة وادى النطرون 2 الأصناف سبيريورفليم الحوش محطات التعبئة بدون خطوط الإنتاج خط 1خط 2خط 3 الدرجات 1 العملاء بدونASDAابومحمودتسكوعربي صلاح من تاريخ إلى تاريخ العلامات العشرية بدونعلامتينأربع علامات © 2025 IT Planet الكل</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Packing/Reports/ReproducedPallets.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/Packing/Reports/ReproducedPallets.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=75119344-06a5-43c7-92bb-22f9c5b7f2b8</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=75119344-06a5-43c7-92bb-22f9c5b7f2b8</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/020-التعبي-ة-master_data_or_settings-تكوين-المنتجات.png" alt="تكوين المنتجات" />
+      </div>
+      <div>
+        <h2>التعبئة - تكوين المنتجات</h2>
+        <p><strong>Type:</strong> master_data_or_settings · <strong>Status:</strong> captured · <strong>Fields:</strong> 12 · <strong>Writable:</strong> 12</p>
+        <p><code>/Packing/MainData/ProductsCreation.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin تكوين المنتجات تكوين المنتجات بالعبوات والأحجام مجموعة المنتجات اسمده عاديه اسمده عضويه حقن المغذيات جبرلييك مبيدات حشريه مبيدات فطريه مبيدات حشائش عدد وادوات شبكه الري ومستلزماتها مواد بتروليه مهمات وقائيه مهمات تكاعيب عنب اسبارجس ثوم بسله دروميكس ياباني أعمال زراعية سبيريور ايرلي سويت كرتون ورق كبريت بانيت كيس بحر استيكرات باليتات تقاوى شتوى روزيتا مستوردة إضافة الكميات على الاسم التصنيف سبيريور فليم العميل ASDA ابومحمود اشرف السقا تسكو صلاح عدي عربي صلاح عميل وليد خرده إضافة مكون الصنف الكمية Type 1 or more characters for results. 5 كيلو إضافة صنف © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Packing/MainData/ProductsCreation.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Packing/MainData/ProductsCreation.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/021-المبيعات-create_document-ا-نشاء-فاتورة-مبيعات.png" alt="إنشاء فاتورة مبيعات" />
+      </div>
+      <div>
+        <h2>المبيعات - إنشاء فاتورة مبيعات</h2>
+        <p><strong>Type:</strong> create_document · <strong>Status:</strong> captured · <strong>Fields:</strong> 90 · <strong>Writable:</strong> 80</p>
+        <p><code>/POS/Documents/SalesInvoice.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin فاتورة مبيعات المرفقات حفظ جديد ترحيل طباعة حذف الفترة المحاسبية 2017 2018 2019 2023 2024 2025 زراعى الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 رقم الفاتورة التاريخ حساب المبيعات مبيعات المستهلك الموسم الزراعى موسم 2018 موسم ٢٠١٧ موسم 2019 مركز التكلفة Type 1 or more characters for results. حوشه 1 حوشه 2 حوشه 3 حوشه 4 حوشه 5 حوشه 6 حوشه 7 عموم مزرعه حوشه 1 حوشه 2 حوشه 3 حوشه 4 ق3 جرار 1 (45حصان) جرار 2 (30حصان) جرار 3 الاتوميزر 1 الاتوميزر 2 الفرامه مقاطير بتانه بئر1 مزرعة 1 بئر1 مزرعة 2 بئر3 مزرعة 1 بئر2 مزرعة 2 أبوظبي سامح طنطاوي حوشة 1 برايم حوشة 1 فليم حوشة 5 فليم حوشة 6 سبريور شبكة رى سطحى منطقة 1 شبكة رى سطحى منطقة 2 رقم التعاقد العميل Type 1 or more characters for results. التوصيل إلى القطاع Type 1 or more characters for results. أمر العمل Type 1 or more characters for results. طريقة البيع مستهلك جملة قائمة الأسعار أسعار المستهلك أسعار الجملة البيان البيان الانجليزى البائع الرقم المرجعى العملة جنيه مصرى(ج.م.) دولار أمريكى($) يورو(€) تاريخ التسليم / الوصول حساب البنك البنك التجارى الدولى - جنيه مصرى البنك التجارى الدولى - دولار أمريكى البنك التجارى الدولى - يورو Week No Print Header and Footer إخفاء أسعار الأصناف رقم الحاوية نموذج الطباعة</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/SalesInvoice.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/SalesInvoice.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/taxes</code></td><td>xhr</td></tr><tr><td>request</td><td>POST</td><td class="ltr"><code>http://194.163.172.42:7007/Accounting/Documents/BankDeposit.aspx/getRequireCostCenter</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/022-المبيعات-review_or_list-ا-نشاء-عرض-ا-سعار.png" alt="إنشاء عرض أسعار" />
+      </div>
+      <div>
+        <h2>المبيعات - إنشاء عرض أسعار</h2>
+        <p><strong>Type:</strong> review_or_list · <strong>Status:</strong> captured · <strong>Fields:</strong> 31 · <strong>Writable:</strong> 28</p>
+        <p><code>/POS/Documents/Quotation.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin عرض أسعار المرفقات حفظ جديد ترحيل طباعة حذف الفترة المحاسبية 2017 2018 2019 2023 2024 2025 زراعى الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 رقم العرض التاريخ العميل البائع طريقة البيع مستهلك جملة قائمة الأسعار أسعار المستهلك أسعار الجملة تاريخ التسليم صلاحية العرض بنود السداد (عربى) بنود السداد (انجليزى) البيان (عربى) البيان (انجليزى) العملة جنيه مصرى(ج.م.) دولار أمريكى($) يورو(€) كود الصنف Type 1 or more characters for results. وحدة البيع الإجمالى ج.م. الخصم ج.م. إجمالى الضريبة ج.م. الصافى ج.م. © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/Quotation.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/Quotation.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/023-المبيعات-report-ا-جمالى-ا-رصدة-العملاء.png" alt="إجمالى أرصدة العملاء" />
+      </div>
+      <div>
+        <h2>المبيعات - إجمالى أرصدة العملاء</h2>
+        <p><strong>Type:</strong> report · <strong>Status:</strong> captured · <strong>Fields:</strong> 34 · <strong>Writable:</strong> 34</p>
+        <p><code>/POS/Reports/CustomersBalance.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin إجمالى أرصدة العملاء الفروع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1مزرعة وادى النطرون 2 أنواع العملاء نقدىآجل العملاء ASDAابومحموداشرف السقاتسكوصلاحعديعربي صلاحعميلوليد خرده حالة التحصيل الكل الأرصدة الخالية إخفاء الأرصدة الخالية حالة الرصيد الكل الرصيد من الرصيد إلى من تاريخ حتى تاريخ العلامات العشرية بدونعلامتينأربع علامات © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Reports/CustomersBalance.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Reports/CustomersBalance.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=fcfe8a76-cff2-4cca-b6f3-ac9cf03f1621</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=fcfe8a76-cff2-4cca-b6f3-ac9cf03f1621</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/024-المبيعات-master_data_or_settings-ا-سعار-الا-صناف.png" alt="أسعار الأصناف" />
+      </div>
+      <div>
+        <h2>المبيعات - أسعار الأصناف</h2>
+        <p><strong>Type:</strong> master_data_or_settings · <strong>Status:</strong> captured · <strong>Fields:</strong> 13 · <strong>Writable:</strong> 13</p>
+        <p><code>/POS/MainData/ItemsPrices.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin أسعار الأصناف حفظ المجموعة Type 1 or more characters for results. اسمده عاديه اسمده عضويه حقن المغذيات جبرلييك مبيدات حشريه مبيدات فطريه مبيدات حشائش عدد وادوات شبكه الري ومستلزماتها مواد بتروليه مهمات وقائيه مهمات تكاعيب عنب اسبارجس ثوم بسله دروميكس ياباني أعمال زراعية سبيريور ايرلي سويت كرتون ورق كبريت بانيت كيس بحر استيكرات باليتات تقاوى شتوى روزيتا مستوردة الكود Type 1 or more characters for results. الإسم قائمة الأسعار أسعار الجملة أسعار المستهلك عرض الأسعار بصفر. © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/MainData/ItemsPrices.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/POS/MainData/ItemsPrices.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/025-المشتريات-create_document-ا-نشاء-فاتورة-مشتريات.png" alt="إنشاء فاتورة مشتريات" />
+      </div>
+      <div>
+        <h2>المشتريات - إنشاء فاتورة مشتريات</h2>
+        <p><strong>Type:</strong> create_document · <strong>Status:</strong> captured · <strong>Fields:</strong> 77 · <strong>Writable:</strong> 66</p>
+        <p><code>/POS/Documents/PurchaseInvoice.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin الحسابات الزراعة المخازن التعبئة التصدير المبيعات المشتريات الموارد البشرية الأصول الموازنات الإعدادات فاتورة مشتريات الفترة المحاسبية 2017 2018 2019 2023 2024 2025 زراعى الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 رقم الفاتورة رقم الشهادة التاريخ الرقم المرجعى النوع مشتريات محلية مشتريات خارجية الموسم الزراعى موسم 2018 موسم ٢٠١٧ موسم 2019 حساب المشتريات مشتريات اسمده مشتريات مبيدات مشتريات مهمات إضافة الضريبة لتكلفة الأصناف إضافة الخصم لتكلفة الأصناف مركز التكلفة Type 1 or more characters for results. حوشه 1 حوشه 2 حوشه 3 حوشه 4 حوشه 5 حوشه 6 حوشه 7 عموم مزرعه حوشه 1 حوشه 2 حوشه 3 حوشه 4 ق3 جرار 1 (45حصان) جرار 2 (30حصان) جرار 3 الاتوميزر 1 الاتوميزر 2 الفرامه مقاطير بتانه بئر1 مزرعة 1 بئر1 مزرعة 2 بئر3 مزرعة 1 بئر2 مزرعة 2 أبوظبي سامح طنطاوي حوشة 1 برايم حوشة 1 فليم حوشة 5 فليم حوشة 6 سبريور شبكة رى سطحى منطقة 1 شبكة رى سطحى منطقة 2 المورد ابراهيم محمود القطاع Type 1 or more characters for results. أمر العمل Type 1 or more characters for results. البيان (عربى) البيان (انجليزى) رقم فاتورة المورد تاريخ فاتورة المورد ملاحظات أمر التوريد مندوب الشراء احمد محمد رقم الشحنة مؤيد نعم لا العملة جنيه مصرى(ج.م.) دولار أمريكى($) يورو(€) المخزن اسمده مزرعة</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/PurchaseInvoice.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/PurchaseInvoice.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/taxes</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/taxes</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/026-المشتريات-review_or_list-فواتير-المشتريات.png" alt="فواتير المشتريات" />
+      </div>
+      <div>
+        <h2>المشتريات - فواتير المشتريات</h2>
+        <p><strong>Type:</strong> review_or_list · <strong>Status:</strong> captured · <strong>Fields:</strong> 26 · <strong>Writable:</strong> 26</p>
+        <p><code>/POS/Documents/ListPurchaseInvoice.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin فواتير المشتريات استيراد فواتير مشتريات الخدمات نوع الموردين الكل عماله اسمده ومبيدات خدمات بحث بأى جزء من الجملة الكل المرحل الغير مرحل المحذوف R2-100 فرع النوبارية 2024/07/11 الشيخ بدر نترات ابو قير ج.م. 75,000.00 0.00 75,000.00 R1-118 فرع نورسوناك 2023/05/06 ابراهيم محمود ج.م. 78,000.00 0.00 78,000.00 R1-116 فرع نورسوناك 2022/08/14 شركه الصفوه ج.م. 15,600.00 0.00 15,600.00 R1-115 فرع نورسوناك 2022/08/14 شركه الصفوه ج.م. 15,600.00 0.00 15,600.00 R1-117 فرع نورسوناك 2022/08/14 احمد رمضان ج.م. 0.00 0.00 0.00 R1-114 فرع نورسوناك 2022/08/14 ابواحمد ج.م. 29,700.00 160,000.00 -130,300.00 R1-112 فرع نورسوناك 2020/09/08 شركه تبارك ج.م. 78,949.20 0.00 78,949.20 R1-109 فرع نورسوناك 2019/10/14 ابراهيم محمود ج.م. 38,000.00 0.00 38,000.00 R1-108 فرع نورسوناك 2019/10/14 ابراهيم محمود ج.م. 16,000.00 0.00 16,000.00 R1-107 فرع نورسوناك 2019/10/14 ابراهيم محمود 1 ج.م. 4,228.26 0.00 4,228.26 R1-110 فرع نورسوناك 2019/09/08 شركه تبارك 2020 شراء اسمدة زراعية ( نترات ماغنسيوم) ج.م. 2,511.00 0.00 2,511.00 R1-113 فرع نورسوناك 2019/09/08 شركه شوري ج.م. 10.00 0.00 10.00 R1-111 فرع نورسوناك 2019/09/08 شركه تبارك ج.م. 40.00 0.00 40.00 TH-5 مزرعة وادى النطرون 1 2018/08/04 شركه الصفوه اضافه اسمده ج.م. 63</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/ListPurchaseInvoice.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Documents/ListPurchaseInvoice.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/027-المشتريات-report-ا-جمالى-ا-رصدة-الموردين.png" alt="إجمالى أرصدة الموردين" />
+      </div>
+      <div>
+        <h2>المشتريات - إجمالى أرصدة الموردين</h2>
+        <p><strong>Type:</strong> report · <strong>Status:</strong> captured · <strong>Fields:</strong> 30 · <strong>Writable:</strong> 30</p>
+        <p><code>/POS/Reports/VendorsBalance.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin إجمالى أرصدة الموردين الفروع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1مزرعة وادى النطرون 2 أنواع الموردين عمالهاسمده ومبيداتخدمات الموردون الحسابات حالة التحصيل الكل الأرصدة الخالية إخفاء الأرصدة الخالية حالة الرصيد الكل الرصيد من الرصيد إلى من تاريخ حتى تاريخ العلامات العشرية بدونعلامتينأربع علامات © 2025 IT Planet الكل</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Reports/VendorsBalance.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/POS/Reports/VendorsBalance.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=ebfc7a54-700d-424a-b503-92f6c5b9d8a6</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=ebfc7a54-700d-424a-b503-92f6c5b9d8a6</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/028-المشتريات-master_data_or_settings-ا-نواع-الموردين.png" alt="أنواع الموردين" />
+      </div>
+      <div>
+        <h2>المشتريات - أنواع الموردين</h2>
+        <p><strong>Type:</strong> master_data_or_settings · <strong>Status:</strong> captured · <strong>Fields:</strong> 1 · <strong>Writable:</strong> 1</p>
+        <p><code>/POS/MainData/VendorTypes.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin أنواع الموردين إضافة نوع مورد جديد الاسم (عربى) الاسم (انجليزى) الحساب الكود الشخصى اسمده ومبيدات Foreign 22101 201 تعديل حذف خدمات Services Provider 22103 203 تعديل حذف عماله Local 22102 202 تعديل حذف © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/POS/MainData/VendorTypes.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/POS/MainData/VendorTypes.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/029-الموارد-البشرية-create_document-ا-نشاء-دورة-تدريبة.png" alt="إنشاء دورة تدريبة" />
+      </div>
+      <div>
+        <h2>الموارد البشرية - إنشاء دورة تدريبة</h2>
+        <p><strong>Type:</strong> create_document · <strong>Status:</strong> captured · <strong>Fields:</strong> 26 · <strong>Writable:</strong> 26</p>
+        <p><code>/Payroll/Documents/Training.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin دورة تدريبية المرفقات حفظ جديد ترحيل حذف الفترة 2017 2018 2019 2023 2024 2025 زراعى الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 الرقم التاريخ الدورة التدريبية شركة التدريب مكان التدريب أسلوب التدريب نظرى عملى نظرى/عملى اللغة عربى انجليزى عربى/انجليزى مدة الدورة المستلزمات استمارة رأى شهادة حضور الدورة تقرير الحاضرين تقرير الموارد البشرية المادة العلمية التكلفة ملاحظات Type 1 or more characters for results. Type 1 or more characters for results. © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Payroll/Documents/Training.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Payroll/Documents/Training.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/030-الموارد-البشرية-review_or_list-مراجعة-بيانات-الموظفين.png" alt="مراجعة بيانات الموظفين" />
+      </div>
+      <div>
+        <h2>الموارد البشرية - مراجعة بيانات الموظفين</h2>
+        <p><strong>Type:</strong> review_or_list · <strong>Status:</strong> captured · <strong>Fields:</strong> 12 · <strong>Writable:</strong> 12</p>
+        <p><code>/Payroll/Employees/EmployeesList.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin بيانات الموظفين إضافة موظف جديد كود الموظف اسم الموظف الإدارة ادارة الموارد البشرية بالشركة المسمى الوظيفى رئيس قسم شئون العاملين الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 نوع الموظف التأمين الاجتماعى الكل المؤمن عليه الغير مؤمن عليه © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Payroll/Employees/EmployeesList.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Payroll/Employees/EmployeesList.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/031-الموارد-البشرية-report-كشف-مرتبات-البنك.png" alt="كشف مرتبات البنك" />
+      </div>
+      <div>
+        <h2>الموارد البشرية - كشف مرتبات البنك</h2>
+        <p><strong>Type:</strong> report · <strong>Status:</strong> captured · <strong>Fields:</strong> 21 · <strong>Writable:</strong> 21</p>
+        <p><code>/Payroll/Reports/PayrollSheetBankAnnual.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin كشف مرتبات البنك من الملف السنوى الفروع بدونفرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1مزرعة وادى النطرون 2 البنوك بدونالبنك التجارى الدولى الموظفون شهر يناير سنة العلامات العشرية بدونعلامتينأربع علامات © 2025 IT Planet الكل</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Payroll/Reports/PayrollSheetBankAnnual.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/Payroll/Reports/PayrollSheetBankAnnual.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=ab0bc699-d5c2-46e5-805b-cf2f0218b791</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=ab0bc699-d5c2-46e5-805b-cf2f0218b791</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/032-الموارد-البشرية-master_data_or_settings-ا-نشاء-بيانات-الموظفين.png" alt="إنشاء بيانات الموظفين" />
+      </div>
+      <div>
+        <h2>الموارد البشرية - إنشاء بيانات الموظفين</h2>
+        <p><strong>Type:</strong> master_data_or_settings · <strong>Status:</strong> captured · <strong>Fields:</strong> 118 · <strong>Writable:</strong> 118</p>
+        <p><code>/Payroll/Employees/Employees.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin بيانات الموظفين بيانات الموظف الرئيسية رقم الموظف الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 الاسم (عربى) الاسم (انجليزى) الإدارة ادارة الموارد البشرية بالشركة المسمى الوظيفى رئيس قسم شئون العاملين مركز التكلفة Type 1 or more characters for results. حوشه 1 حوشه 2 حوشه 3 حوشه 4 حوشه 5 حوشه 6 حوشه 7 عموم مزرعه حوشه 1 حوشه 2 حوشه 3 حوشه 4 محبس ١ محبس 6 محبس 2 محبس 3 محبس 4 محبس 5 ق3 حوشه 1شوجر حوشه 2شوجر حوشه 3مانش حوشه 4شوجر حوشه 5 مانش حوشه 6شوجر حوشه 1 حوشه 2 حوشه 3 حوشه 4 حوشه 5 حوشه 6 حوشه 7 حوشه 8 حوشه 9 حوشه 10 جرار 1 (45حصان) جرار 2 (30حصان) جرار 3 الاتوميزر 1 الاتوميزر 2 الفرامه مقاطير بتانه بئر1 مزرعة 1 بئر1 مزرعة 2 بئر3 مزرعة 1 بئر2 مزرعة 2 أبوظبي سامح طنطاوي حوشة 1 برايم حوشة 1 فليم حوشة 5 فليم حوشة 6 سبريور شبكة رى سطحى منطقة 1 شبكة رى سطحى منطقة 2 الكود الشخصى Type 1 or more characters for results. ASDA عربي صلاح صلاح اشرف السقا عدي عدي وليد خرده ابومحمود صلاح عميل عميل احمد رمضان محمد زمزم احمد ابوغالب مزرعه شهوان شركه طيبه ترانس فيردج المصريين شركه تبارك الصنفاوي ريجوا 1 شركه شوري شركه الصفوه يحيي موسي ابواحمد الشيخ بدر ربيع احمد عصام ابوالمجد شريف صبحي قاسم حماده ابوطالب ابراهيم محمود عادل اسماعيل - فراولة شركه الكهرباء موردون متن</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Payroll/Employees/Employees.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Payroll/Employees/Employees.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/033-الا-صول-create_document-تسجيل-دخول-ا-صول-ثابتة.png" alt="تسجيل دخول أصول ثابتة" />
+      </div>
+      <div>
+        <h2>الأصول - تسجيل دخول أصول ثابتة</h2>
+        <p><strong>Type:</strong> create_document · <strong>Status:</strong> captured · <strong>Fields:</strong> 15 · <strong>Writable:</strong> 15</p>
+        <p><code>/Assets/Documents/AssetsIn.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin تسجيل دخول أصول ثابتة رقم المستند الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 الفترة المحاسبية 2017 2018 2019 2023 2024 2025 زراعى التاريخ البيان (عربى) البيان (انجليزى) Type 1 or more characters for results. Type 1 or more characters for results. المرفقات حفظ جديد ترحيل حذف © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Assets/Documents/AssetsIn.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Assets/Documents/AssetsIn.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/034-الا-صول-review_or_list-الا-صول-الثابتة.png" alt="الأصول الثابتة" />
+      </div>
+      <div>
+        <h2>الأصول - الأصول الثابتة</h2>
+        <p><strong>Type:</strong> review_or_list · <strong>Status:</strong> captured · <strong>Fields:</strong> 12 · <strong>Writable:</strong> 12</p>
+        <p><code>/Assets/MainData/FixedAssetsList.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin الأصول الثابتة بحث بكود الأصل بحث باسم الأصل بحث بالمسلسل بحث بالمجموعة © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Assets/MainData/FixedAssetsList.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Assets/MainData/FixedAssetsList.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/035-الا-صول-report-حركات-الا-صول-الثابتة.png" alt="حركات الأصول الثابتة" />
+      </div>
+      <div>
+        <h2>الأصول - حركات الأصول الثابتة</h2>
+        <p><strong>Type:</strong> report · <strong>Status:</strong> captured · <strong>Fields:</strong> 23 · <strong>Writable:</strong> 23</p>
+        <p><code>/Assets/Reports/AssetsTransactions.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin حركات الأصول الفروع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1مزرعة وادى النطرون 2 الأصول الثابتة الحسابات الترصيد عرض رصيد ما قبل الفترة من تاريخ حتى تاريخ العلامات العشرية بدونعلامتينأربع علامات © 2025 IT Planet الكل</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Assets/Reports/AssetsTransactions.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/Assets/Reports/AssetsTransactions.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=0f8e4d86-5e6f-4041-a01a-6bafe9ac7283</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=0f8e4d86-5e6f-4041-a01a-6bafe9ac7283</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/036-الا-صول-master_data_or_settings-مجموعات-الا-صول-الثابتة.png" alt="مجموعات الأصول الثابتة" />
+      </div>
+      <div>
+        <h2>الأصول - مجموعات الأصول الثابتة</h2>
+        <p><strong>Type:</strong> master_data_or_settings · <strong>Status:</strong> captured · <strong>Fields:</strong> 22 · <strong>Writable:</strong> 3</p>
+        <p><code>/Assets/MainData/AssetsGroups.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin مجموعات الأصول الثابتة كود المجموعة الاسم العربي الاسم الإنجليزى الأب النوع عام تحليلى حساب الأصل اجهزة ومعدات تجهيزات وديكورات اجهزة كمبيوتر اجهزة كهربائية اثاث مكتبي برامج محاسبيه اراضي مباني ابار شتلات كراسي حديد نت ماتور رش سور المزرعه شبكه الري مولد مقاطير بتانه تكعيبات غرايز سلك خزنه تجهيزات تربه مكينه زراعيه انشاء شبكه التغطيه حساب مجمع الإهلاك اجهزة ومعدات تجهيزات وديكورات اجهزة كمبيوتر اجهزة كهربائية اثاث مكتبي برامج محاسبيه اراضي مباني ابار شتلات كراسي حديد نت ماتور رش سور المزرعه شبكه الري مولد مقاطير بتانه تكعيبات غرايز سلك خزنه تجهيزات تربه مكينه زراعيه انشاء شبكه التغطيه حساب مصروفات الإهلاك معدل الإهلاك طريقة الإهلاك القسط الثابت القسط المتناقص وحدة التشغيل ساعة كيلو متر © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Assets/MainData/AssetsGroups.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Assets/MainData/AssetsGroups.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/037-الموازنات-create_document-انشاء-قيد-موازنة.png" alt="انشاء قيد موازنة" />
+      </div>
+      <div>
+        <h2>الموازنات - انشاء قيد موازنة</h2>
+        <p><strong>Type:</strong> create_document · <strong>Status:</strong> captured · <strong>Fields:</strong> 47 · <strong>Writable:</strong> 43</p>
+        <p><code>/Budget/Documents/BudgetEntries.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin قيد موازنة رقم القيد الفرع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 الفترة المحاسبية 2017 2018 2019 2023 2024 2025 زراعى الموسم الزراعى موسم 2018 موسم ٢٠١٧ موسم 2019 التاريخ العملة جنيه مصرى(ج.م.) دولار أمريكى($) يورو(€) نوع القيد حركة إقفال اليومية البيان البيان الإنجليزى الحساب مركز التكلفة الكود الشخصى البيان مدين دائن Type 1 or more characters for results. Type 1 or more characters for results. Type 1 or more characters for results. ج.م. ج.م. Type 1 or more characters for results. Type 1 or more characters for results. Type 1 or more characters for results. ج.م. ج.م. الإجمالى ج.م. ج.م. الفرق ج.م. ج.م. التوزيع بالمساحات الحساب الحوش مدين (للفدان) دائن (للفدان) المرفقات حفظ جديد ترحيل طباعة حذف © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Budget/Documents/BudgetEntries.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Budget/Documents/BudgetEntries.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/038-الموازنات-review_or_list-قيود-الموازنة.png" alt="قيود الموازنة" />
+      </div>
+      <div>
+        <h2>الموازنات - قيود الموازنة</h2>
+        <p><strong>Type:</strong> review_or_list · <strong>Status:</strong> captured · <strong>Fields:</strong> 8 · <strong>Writable:</strong> 8</p>
+        <p><code>/Budget/Documents/ListBudgetEntries.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin قيود الموازنة بحث بأى جزء من الجملة الكل المرحل الغير مرحل المحذوف لا توجد سجلات © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Budget/Documents/ListBudgetEntries.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Budget/Documents/ListBudgetEntries.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/039-الموازنات-report-انحرافات-كميات-الا-صناف-بمراكز-التكلفة.png" alt="انحرافات كميات الأصناف بمراكز التكلفة" />
+      </div>
+      <div>
+        <h2>الموازنات - انحرافات كميات الأصناف بمراكز التكلفة</h2>
+        <p><strong>Type:</strong> report · <strong>Status:</strong> captured · <strong>Fields:</strong> 24 · <strong>Writable:</strong> 24</p>
+        <p><code>/Budget/Reports/StockBudgetItemsVSPicked.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin انحرافات كميات الأصناف بمراكز التكلفة الفروع فرع نورسوناك فرع النوبارية مزرعة وادى النطرون 1مزرعة وادى النطرون 2 مراكز التكلفة الأصناف نوع العرض إجمالى الانحرافات فقط لا من تاريخ حتى تاريخ العلامات العشرية بدونعلامتينأربع علامات © 2025 IT Planet الكل</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Budget/Reports/StockBudgetItemsVSPicked.aspx</code></td><td>document</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/Budget/Reports/StockBudgetItemsVSPicked.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>302</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=ee364ca9-4f3f-4d88-840f-111a49ab1a33</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/ReportViewer.aspx?RID=ee364ca9-4f3f-4d88-840f-111a49ab1a33</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/040-الا-عدادات-review_or_list-الا-رشيف.png" alt="الأرشيف" />
+      </div>
+      <div>
+        <h2>الإعدادات - الأرشيف</h2>
+        <p><strong>Type:</strong> review_or_list · <strong>Status:</strong> captured · <strong>Fields:</strong> 6 · <strong>Writable:</strong> 6</p>
+        <p><code>/Administration/Company/ListArchiving.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin الأرشيف إنشاء مستند جديد بحث بأى جزء من الجملة الكل المحذوف لا توجد سجلات © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Administration/Company/ListArchiving.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Administration/Company/ListArchiving.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/041-الا-عدادات-report-التقارير-الدورية.png" alt="التقارير الدورية" />
+      </div>
+      <div>
+        <h2>الإعدادات - التقارير الدورية</h2>
+        <p><strong>Type:</strong> report · <strong>Status:</strong> captured · <strong>Fields:</strong> 5 · <strong>Writable:</strong> 5</p>
+        <p><code>/Administration/Company/ScheduledReports.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin التقارير الدورية بحث بأى جزء من الجملة لا توجد سجلات © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Administration/Company/ScheduledReports.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Administration/Company/ScheduledReports.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section><section class="card trace">
+      <div>
+        <img src="e2e-safe-traces/screenshots/042-الا-عدادات-master_data_or_settings-بيانات-الشركة.png" alt="بيانات الشركة" />
+      </div>
+      <div>
+        <h2>الإعدادات - بيانات الشركة</h2>
+        <p><strong>Type:</strong> master_data_or_settings · <strong>Status:</strong> captured · <strong>Fields:</strong> 28 · <strong>Writable:</strong> 28</p>
+        <p><code>/Administration/Company/CompanyData.aspx</code></p>
+        <p><strong>Safety:</strong> No Save/Delete/Post/Approve clicked.</p>
+        <p>admin بيانات الشركة بيانات الشركة الاسم (عربى) الاسم (انجليزى) العنوان (عربى) العنوان (انجليزى) التليفون الفاكس البريد الالكترونى الموقع الالكترونى المسئول (عربى) المسئول (انجليزى) اصدار التقارير العلامات العشرية بالتقارير بدونعلامتينأربع علامات حساب صرف العملة بالمتوسط تسلسل المستندات على مستوى الفرع المتحدة تجارة المتحدة تصنيع المتحدة زراعى المركز الرئيسى فرع النوبارية فرع مستقبل مصر محاصيل فرع مستقبل مصر موالح فرع نورسوناك مزرعة وادى النطرون 1 مزرعة وادى النطرون 2 نايل فارم المسلسلات على مستوى الفترة تعديل ضريبة القيمة المضافة بالمشتريات تعديل ضريبة القيمة المضافة بالمبيعات حساب التكلفة تلقائيا التأثير المحاسبى لخصم الأصناف الافتراضى إضافته للجانب المدين لحساب الإيراد إضافته لحساب الخصم رقم تسجيل القيمة المضافة ملاحظات الفاتورة (عربى) ملاحظات الفاتورة (انجليزى) إضافة اسم الخزينة لبيان الحركة التأثير المحاسبى لأوراق القبض عند الاستلام عند التحصيل © 2025 IT Planet</p>
+        <table>
+          <thead><tr><th>Phase</th><th>Status/Method</th><th>URL</th><th>Type</th></tr></thead>
+          <tbody>
+            <tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/Administration/Company/CompanyData.aspx</code></td><td>document</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>application/json; charset=utf-8</td></tr><tr><td>response</td><td>200</td><td class="ltr"><code>http://194.163.172.42:7007/Administration/Company/CompanyData.aspx</code></td><td>text/html; charset=utf-8</td></tr><tr><td>request</td><td>GET</td><td class="ltr"><code>http://194.163.172.42:7007/api/menu/?userID=1</code></td><td>xhr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

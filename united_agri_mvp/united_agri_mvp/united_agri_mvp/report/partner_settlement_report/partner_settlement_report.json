@@ -1,0 +1,14 @@
+{
+  "doctype": "Report",
+  "name": "Partner Settlement Report",
+  "ref_doctype": "Farm Plot",
+  "report_type": "Script Report",
+  "is_standard": "Yes",
+  "module": "United Agri MVP",
+  "disabled": 0,
+  "roles": [
+    {
+      "role": "System Manager"
+    }
+  ]
+}

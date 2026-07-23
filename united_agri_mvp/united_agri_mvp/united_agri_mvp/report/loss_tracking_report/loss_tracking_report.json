@@ -1,0 +1,14 @@
+{
+  "doctype": "Report",
+  "name": "Loss Tracking Report",
+  "ref_doctype": "Receiving Batch",
+  "report_type": "Script Report",
+  "is_standard": "Yes",
+  "module": "United Agri MVP",
+  "disabled": 0,
+  "roles": [
+    {
+      "role": "System Manager"
+    }
+  ]
+}

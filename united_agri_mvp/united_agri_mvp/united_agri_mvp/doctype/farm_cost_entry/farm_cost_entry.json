@@ -1,0 +1,135 @@
+{
+  "doctype": "DocType",
+  "name": "Farm Cost Entry",
+  "module": "United Agri MVP",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "allow_import": 1,
+  "allow_rename": 1,
+  "naming_rule": "Expression",
+  "autoname": "FCE-.YYYY.-.#####",
+  "title_field": "date",
+  "search_fields": "date",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "date",
+      "label": "Date",
+      "fieldtype": "Date",
+      "default": "Today",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "season",
+      "label": "Season",
+      "fieldtype": "Link",
+      "options": "Agriculture Season",
+      "reqd": 1,
+      "in_standard_filter": 1
+    },
+    {
+      "fieldname": "farm_plot",
+      "label": "Farm Plot",
+      "fieldtype": "Link",
+      "options": "Farm Plot",
+      "reqd": 1,
+      "in_list_view": 1,
+      "in_standard_filter": 1
+    },
+    {
+      "fieldname": "partner",
+      "label": "Partner",
+      "fieldtype": "Link",
+      "options": "Partner",
+      "read_only": 1
+    },
+    {
+      "fieldname": "cost_category",
+      "label": "Cost Category",
+      "fieldtype": "Link",
+      "options": "Cost Category",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "description",
+      "label": "Description",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "amount",
+      "label": "Amount",
+      "fieldtype": "Currency",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "share_type",
+      "label": "Share Type",
+      "fieldtype": "Select",
+      "options": "Company Only\nPartner Only\nShared",
+      "default": "Shared",
+      "reqd": 1
+    },
+    {
+      "fieldname": "company_percent",
+      "label": "Company Percent",
+      "fieldtype": "Percent",
+      "default": 50
+    },
+    {
+      "fieldname": "partner_percent",
+      "label": "Partner Percent",
+      "fieldtype": "Percent",
+      "default": 50
+    },
+    {
+      "fieldname": "company_share_amount",
+      "label": "Company Share Amount",
+      "fieldtype": "Currency",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "partner_share_amount",
+      "label": "Partner Share Amount",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "supplier",
+      "label": "Supplier",
+      "fieldtype": "Link",
+      "options": "Supplier"
+    },
+    {
+      "fieldname": "payment_method",
+      "label": "Payment Method",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "notes",
+      "label": "Notes",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    }
+  ],
+  "actions": [],
+  "links": [],
+  "states": []
+}

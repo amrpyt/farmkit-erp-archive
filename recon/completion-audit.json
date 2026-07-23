@@ -1,0 +1,165 @@
+{
+  "generatedAt": "2026-06-07T17:50:59.940Z",
+  "counts": {
+    "modules": 11,
+    "menuItems": 643,
+    "pages": 641,
+    "page200": 639,
+    "page500": 2,
+    "controls": 6757,
+    "possibleWrites": 4432,
+    "fields": 10729,
+    "selects": 1279,
+    "workflowTraces": 2,
+    "safeE2ETraces": 42,
+    "screenshots": 90
+  },
+  "fileResults": [
+    {
+      "path": "United-Agri-ERP-Rebuild-Dossier.html",
+      "ok": true,
+      "bytes": 294829
+    },
+    {
+      "path": "Button-Action-Inventory.html",
+      "ok": true,
+      "bytes": 3397047
+    },
+    {
+      "path": "Field-Data-Inventory.html",
+      "ok": true,
+      "bytes": 6285017
+    },
+    {
+      "path": "Safe-E2E-Trace-Pack.html",
+      "ok": true,
+      "bytes": 110933
+    },
+    {
+      "path": "E2E-Workflow-Matrix.html",
+      "ok": true,
+      "bytes": 40449
+    },
+    {
+      "path": "Rebuild-Roadmap.html",
+      "ok": true,
+      "bytes": 4796
+    },
+    {
+      "path": "Module-Dependency-Map.html",
+      "ok": true,
+      "bytes": 2609
+    },
+    {
+      "path": "Artifact-Index.html",
+      "ok": true,
+      "bytes": 4936
+    },
+    {
+      "path": "captures/menu.flat.json",
+      "ok": true,
+      "bytes": 198075
+    },
+    {
+      "path": "captures/page-map.http.json",
+      "ok": true,
+      "bytes": 5884744
+    },
+    {
+      "path": "captures/button-map.json",
+      "ok": true,
+      "bytes": 2780297
+    },
+    {
+      "path": "captures/field-map.json",
+      "ok": true,
+      "bytes": 6950159
+    },
+    {
+      "path": "captures/workflow-traces.json",
+      "ok": true,
+      "bytes": 3043
+    },
+    {
+      "path": "captures/workflow-matrix.json",
+      "ok": true,
+      "bytes": 47768
+    },
+    {
+      "path": "captures/module-dependency-map.json",
+      "ok": true,
+      "bytes": 3386
+    },
+    {
+      "path": "e2e-safe-traces/safe-e2e-traces.json",
+      "ok": true,
+      "bytes": 231780
+    }
+  ],
+  "sectionChecks": {
+    "Backend / API Evidence": true,
+    "Field / Data Model Inventory": true,
+    "Button / PostBack Map": true,
+    "DevTools Workflow Traces": true,
+    "DB Impact Confidence": true,
+    "Rebuild-Ready Plan": true,
+    "Full Page Inventory": true
+  },
+  "requirements": [
+    {
+      "item": "screenshots",
+      "ok": true,
+      "evidence": "90 screenshots found"
+    },
+    {
+      "item": "menu/page inventory",
+      "ok": true,
+      "evidence": "11 modules, 643 menu items, 641 pages"
+    },
+    {
+      "item": "backend/API observations",
+      "ok": true,
+      "evidence": "2 DevTools workflow traces plus backend section"
+    },
+    {
+      "item": "inferred business logic",
+      "ok": true,
+      "evidence": "10729 fields, 6757 controls, 11 module workflow matrix rows"
+    },
+    {
+      "item": "risks",
+      "ok": true,
+      "evidence": "DB impact section and 4432 possible write controls flagged"
+    },
+    {
+      "item": "rebuild-ready plan",
+      "ok": true,
+      "evidence": "Roadmap and plan sections exist"
+    },
+    {
+      "item": "RAM-safe resumability",
+      "ok": true,
+      "evidence": "states.yaml exists"
+    },
+    {
+      "item": "safe E2E coverage",
+      "ok": true,
+      "evidence": "42 traces across 11 modules"
+    },
+    {
+      "item": "artifact index",
+      "ok": true,
+      "evidence": "Artifact index exists"
+    }
+  ],
+  "secretScan": {
+    "checkedPatterns": [
+      "plain password value",
+      "ASP.NET session cookie",
+      "ERP auth cookie",
+      "password form field with raw value"
+    ],
+    "note": "Use rg command in final verification; generated audit records latest manual secret check separately."
+  },
+  "complete": true
+}

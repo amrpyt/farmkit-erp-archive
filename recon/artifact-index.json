@@ -1,0 +1,109 @@
+{
+  "generatedAt": "2026-06-07T17:51:00.159Z",
+  "root": "C:\\Users\\Amrem\\Documents\\ERP for United AGRI",
+  "artifacts": [
+    {
+      "title": "Main dossier",
+      "purpose": "Main human-facing reverse-engineering dossier.",
+      "exists": true,
+      "bytes": 294829,
+      "path": "United-Agri-ERP-Rebuild-Dossier.html"
+    },
+    {
+      "title": "Button/action inventory",
+      "purpose": "Searchable map of every extracted button/control/action.",
+      "exists": true,
+      "bytes": 3397047,
+      "path": "Button-Action-Inventory.html"
+    },
+    {
+      "title": "Field/data inventory",
+      "purpose": "Searchable map of every extracted field and inferred data role.",
+      "exists": true,
+      "bytes": 6285017,
+      "path": "Field-Data-Inventory.html"
+    },
+    {
+      "title": "Safe E2E trace pack",
+      "purpose": "42 read-only cross-module E2E traces with screenshots and network summaries.",
+      "exists": true,
+      "bytes": 110933,
+      "path": "Safe-E2E-Trace-Pack.html"
+    },
+    {
+      "title": "Workflow matrix",
+      "purpose": "Per-module workflow coverage and DB proof gaps.",
+      "exists": true,
+      "bytes": 40449,
+      "path": "E2E-Workflow-Matrix.html"
+    },
+    {
+      "title": "Rebuild roadmap",
+      "purpose": "Future rebuild phases, dependencies, and acceptance criteria.",
+      "exists": true,
+      "bytes": 4796,
+      "path": "Rebuild-Roadmap.html"
+    },
+    {
+      "title": "Module dependency map",
+      "purpose": "Recommended module build order and dependency reasoning.",
+      "exists": true,
+      "bytes": 2609,
+      "path": "Module-Dependency-Map.html"
+    },
+    {
+      "title": "Menu inventory JSON",
+      "purpose": "643 menu items across 11 modules.",
+      "exists": true,
+      "bytes": 198075,
+      "path": "captures/menu.flat.json"
+    },
+    {
+      "title": "Page inventory JSON",
+      "purpose": "641 authenticated page captures.",
+      "exists": true,
+      "bytes": 5884744,
+      "path": "captures/page-map.http.json"
+    },
+    {
+      "title": "Button map JSON",
+      "purpose": "6,757 controls/actions.",
+      "exists": true,
+      "bytes": 2780297,
+      "path": "captures/button-map.json"
+    },
+    {
+      "title": "Field map JSON",
+      "purpose": "10,729 fields.",
+      "exists": true,
+      "bytes": 6950159,
+      "path": "captures/field-map.json"
+    },
+    {
+      "title": "Workflow traces JSON",
+      "purpose": "DevTools workflow traces.",
+      "exists": true,
+      "bytes": 3043,
+      "path": "captures/workflow-traces.json"
+    },
+    {
+      "title": "Safe E2E traces JSON",
+      "purpose": "42 safe E2E traces.",
+      "exists": true,
+      "bytes": 231780,
+      "path": "e2e-safe-traces/safe-e2e-traces.json"
+    },
+    {
+      "title": "State file",
+      "purpose": "Resume/progress state for future continuation.",
+      "exists": true,
+      "bytes": 6469,
+      "path": "../states.yaml"
+    }
+  ],
+  "screenshotCounts": {
+    "generalScreenshots": 48,
+    "safeE2eScreenshots": 42,
+    "total": 90
+  }
+}

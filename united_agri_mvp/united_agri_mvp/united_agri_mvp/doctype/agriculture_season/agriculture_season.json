@@ -1,0 +1,66 @@
+{
+  "doctype": "DocType",
+  "name": "Agriculture Season",
+  "module": "United Agri MVP",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "allow_import": 1,
+  "allow_rename": 1,
+  "naming_rule": "By Fieldname",
+  "autoname": "field:season_name",
+  "title_field": "season_name",
+  "search_fields": "season_name",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "season_name",
+      "label": "Season Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "start_date",
+      "label": "Start Date",
+      "fieldtype": "Date",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "end_date",
+      "label": "End Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "crop",
+      "label": "Crop",
+      "fieldtype": "Data",
+      "default": "Strawberry"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Active\nClosed\nDraft",
+      "default": "Active",
+      "in_standard_filter": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    }
+  ],
+  "actions": [],
+  "links": [],
+  "states": []
+}

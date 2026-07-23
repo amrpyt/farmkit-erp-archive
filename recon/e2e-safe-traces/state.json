@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2026-06-07T17:45:11.350Z",
+  "totalTargets": 42,
+  "completed": 42,
+  "remaining": 0,
+  "lastTarget": {
+    "id": "الإعدادات:master_data_or_settings",
+    "module": "الإعدادات",
+    "pageType": "master_data_or_settings",
+    "pageName": "بيانات الشركة",
+    "path": "/Administration/Company/CompanyData.aspx",
+    "fieldCount": 28,
+    "writableFieldCount": 28,
+    "selectCount": 3
+  }
+}

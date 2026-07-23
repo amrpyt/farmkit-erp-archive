@@ -1,0 +1,81 @@
+{
+  "doctype": "Workspace",
+  "name": "United Agri MVP",
+  "label": "United Agri MVP",
+  "title": "United Agri MVP",
+  "module": "United Agri MVP",
+  "type": "Workspace",
+  "public": 1,
+  "is_hidden": 0,
+  "icon": "agriculture",
+  "content": "[{\"id\": \"shortcut-0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Agriculture Season\", \"col\": 3}}, {\"id\": \"shortcut-1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Farm Plot\", \"col\": 3}}, {\"id\": \"shortcut-2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Partner\", \"col\": 3}}, {\"id\": \"shortcut-3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Farm Cost Entry\", \"col\": 3}}, {\"id\": \"shortcut-4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Farm Revenue Entry\", \"col\": 3}}, {\"id\": \"shortcut-5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Receiving Batch\", \"col\": 3}}, {\"id\": \"shortcut-6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Manufacturing Run\", \"col\": 3}}, {\"id\": \"shortcut-7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Simple Cash Transaction\", \"col\": 3}}, {\"id\": \"shortcut-8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Partner Settlement Report\", \"col\": 3}}, {\"id\": \"shortcut-9\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Farm Profitability Report\", \"col\": 3}}, {\"id\": \"shortcut-10\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Loss Tracking Report\", \"col\": 3}}]",
+  "shortcuts": [
+    {
+      "label": "Agriculture Season",
+      "type": "DocType",
+      "link_to": "Agriculture Season"
+    },
+    {
+      "label": "Farm Plot",
+      "type": "DocType",
+      "link_to": "Farm Plot"
+    },
+    {
+      "label": "Partner",
+      "type": "DocType",
+      "link_to": "Partner"
+    },
+    {
+      "label": "Farm Cost Entry",
+      "type": "DocType",
+      "link_to": "Farm Cost Entry"
+    },
+    {
+      "label": "Farm Revenue Entry",
+      "type": "DocType",
+      "link_to": "Farm Revenue Entry"
+    },
+    {
+      "label": "Receiving Batch",
+      "type": "DocType",
+      "link_to": "Receiving Batch"
+    },
+    {
+      "label": "Manufacturing Run",
+      "type": "DocType",
+      "link_to": "Manufacturing Run"
+    },
+    {
+      "label": "Simple Cash Transaction",
+      "type": "DocType",
+      "link_to": "Simple Cash Transaction"
+    },
+    {
+      "label": "Partner Settlement Report",
+      "type": "Report",
+      "link_to": "Partner Settlement Report",
+      "doc_view": "Report"
+    },
+    {
+      "label": "Farm Profitability Report",
+      "type": "Report",
+      "link_to": "Farm Profitability Report",
+      "doc_view": "Report"
+    },
+    {
+      "label": "Loss Tracking Report",
+      "type": "Report",
+      "link_to": "Loss Tracking Report",
+      "doc_view": "Report"
+    }
+  ],
+  "links": [],
+  "charts": [],
+  "number_cards": [],
+  "quick_lists": [],
+  "roles": [
+    {
+      "role": "System Manager"
+    }
+  ]
+}

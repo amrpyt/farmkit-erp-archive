@@ -1,0 +1,1 @@
+frappe.query_reports["Partner Settlement Report"] = { filters: [{fieldname:"season", label:__("Season"), fieldtype:"Link", options:"Agriculture Season"}, {fieldname:"farm_plot", label:__("Farm Plot"), fieldtype:"Link", options:"Farm Plot"}, {fieldname:"partner", label:__("Partner"), fieldtype:"Link", options:"Partner"}] };

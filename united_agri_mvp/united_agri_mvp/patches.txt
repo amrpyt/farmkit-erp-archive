@@ -1,0 +1,4 @@
+[pre_model_sync]
+
+[post_model_sync]
+united_agri_mvp.patches.v1_0.seed_demo_data

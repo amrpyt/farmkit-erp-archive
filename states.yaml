@@ -1,0 +1,207 @@
+project: "United Agri ERP rebuild"
+source_app:
+  url: "http://194.163.172.42:7007/"
+  known_login:
+    username: "admin"
+    password_note: "Provided by user in chat. Do not print again in reports."
+  observed_stack:
+    app_name: "Farm Kit / فارم كيت"
+    backend_style: "ASP.NET WebForms"
+    evidence:
+      - "Login.aspx uses __VIEWSTATE and __EVENTVALIDATION."
+      - "Main app loads menu from /api/menu/?userID=1."
+      - "Dashboard includes iframes and Arabic RTL UI."
+memory_and_tooling_rules:
+  ram_safe_mode: true
+  reason: "Laptop froze after heavy Chrome/Playwright crawl filled RAM."
+  browser_strategy:
+    primary_ui: "agent-browser CLI or Browser plugin for visible interaction."
+    deep_capture: "Small batched HTTP captures. Avoid Chrome for mass crawl."
+    batch_size_limit: 20
+    save_after_each_batch: true
+    avoid:
+      - "Full 641-page crawl in one browser process."
+      - "Multiple Chrome instances."
+      - "Large in-memory network/body arrays."
+  progress_file: "states.yaml"
+open_spec:
+  initialized: true
+  note: "openspec init --tools codex --profile core succeeded. expanded profile unavailable in installed OpenSpec 1.4.0."
+captures:
+  folder: "recon/captures"
+  files_seen:
+    - "browser-dashboard.png"
+    - "chrome-dashboard.png"
+    - "dashboard.png"
+    - "menu.flat.json"
+    - "menu.raw.json"
+    - "network.initial.json"
+    - "page-map.json"
+    - "page-map.partial.json"
+  screenshot_folder: "recon/screenshots"
+  screenshot_manifest: "recon/screenshots/manifest.json"
+  screenshots_done:
+    - "000-login.png"
+    - "001-dashboard.png"
+    - "078-journalentries-toolbar.png"
+    - "11 module sample screenshots captured in manifest.json"
+  known_counts:
+    menu_modules: 11
+    menu_items: 643
+    unique_menu_paths: 641
+    module_counts:
+      "الحسابات": 116
+      "الزراعة": 83
+      "المخازن": 60
+      "التعبئة": 96
+      "التصدير": 54
+      "المبيعات": 69
+      "المشتريات": 47
+      "الموارد البشرية": 70
+      "الأصول": 21
+      "الموازنات": 13
+      "الإعدادات": 14
+current_status:
+  phase: "recon"
+  last_safe_step: "RAM-safe HTTP crawler captured first 20 pages successfully."
+  active_crawler: "tools/recon/farmkit-crawl.mjs"
+  active_crawler_output: "recon/captures/page-map.http.json"
+  crawler_progress:
+    completed_paths: 641
+    total_paths: 641
+    remaining_paths: 0
+    last_statuses:
+      "200": 639
+      "500": 2
+    source_500_pages:
+      - path: "/Packing/Documents/SortRecord.aspx"
+        error: "System.FormatException: Input string was not in a correct format."
+      - path: "/Payroll/Documents/RewardsIncentives.aspx"
+        error: "System.NullReferenceException: Object reference not set to an instance of an object."
+  button_map:
+    file: "recon/captures/button-map.json"
+    html_inventory: "recon/Button-Action-Inventory.html"
+    completed_pages: 641
+    total_controls: 6757
+    possible_db_write_controls: 4432
+    by_kind:
+      unknown: 1849
+      save_or_create: 160
+      post_or_approve: 4015
+      search_or_filter: 212
+      export: 108
+      print: 153
+      delete: 243
+      update: 14
+      cancel_or_back: 3
+  field_map:
+    file: "recon/captures/field-map.json"
+    html_inventory: "recon/Field-Data-Inventory.html"
+    completed_pages: 641
+    total_fields: 10729
+    writable_fields: 10360
+    readonly_fields: 369
+    select_lookup_fields: 1279
+    by_page_type:
+      create_document: 73
+      document: 16
+      review_or_list: 103
+      master_data_or_settings: 108
+      report: 337
+      unknown: 4
+  workflow_traces:
+    file: "recon/captures/workflow-traces.json"
+    captured:
+      - "login-dashboard"
+      - "packing-pallets-balance-to-detail"
+    devtools_screenshots:
+      - "recon/screenshots/devtools-dashboard.png"
+      - "recon/screenshots/workflow-pallets-detail.png"
+    devtools_network_evidence:
+      - "recon/captures/devtools-menu.network-response"
+      - "recon/captures/devtools-calendar-source.network-response"
+      - "recon/captures/devtools-keepalive.network-response"
+      - "recon/captures/devtools-pallets-detail.network-response"
+      - "recon/captures/devtools-pallets-filter.network-response"
+      - "recon/captures/devtools-pallets-filter.network-request.network-request.safe"
+  workflow_matrix:
+    json: "recon/captures/workflow-matrix.json"
+    html: "recon/E2E-Workflow-Matrix.html"
+    modules: 11
+    purpose: "Shows per-module workflow coverage, static evidence, missing E2E traces, and DB proof needed."
+  safe_e2e_trace_pack:
+    json: "recon/e2e-safe-traces/safe-e2e-traces.json"
+    html: "recon/Safe-E2E-Trace-Pack.html"
+    screenshot_folder: "recon/e2e-safe-traces/screenshots"
+    traces: 42
+    modules: 11
+    safety: "Read-only navigation traces only. No Save/Delete/Post/Approve clicked."
+  safe_readonly_inspection:
+    session: "agent-browser default"
+    page: "/Accounting/Documents/JournalEntries.aspx"
+    safety: "Read-only live inspection. No save/post/delete clicked."
+    findings:
+      - >
+        Save link href ->
+        javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions("ctl00$cContent$DocumentsToolbar1$btnSave", "", true, "", "", false, true))
+      - >
+        New link href ->
+        javascript:__doPostBack('ctl00$cContent$DocumentsToolbar1$btnNew','')
+      - >
+        Post link onclick -> confirm('تأكيد الترحيل؟')
+      - >
+        Delete link onclick -> confirm('تأكيد الحذف؟')
+      - >
+        Excel export link -> kit.excel.showExcel()
+  report_trace_customer_statement:
+    page: "/POS/Reports/CustomerStatement.aspx"
+    redirect: "/ReportViewer.aspx?RID=fffdc786-8a6c-4c77-9709-475d087f4c2e"
+    safety: "Read-only report load. No database mutation."
+    findings:
+      - "Report viewer loads Reserved.ReportViewerWebControl.axd resources."
+      - "Report viewer loads ScriptResource.axd and WebResource.axd dependencies."
+      - "KeepSessionAlive.ashx runs during the report session."
+      - "Button 'عرض التقرير' posts back via ctl00$cContent$btnShowReport."
+  module_report_trace_matrix:
+    json: "recon/captures/module-report-trace-matrix.json"
+    html: "recon/Module-Report-Trace-Matrix.html"
+    modules: 11
+    reportviewer_redirect_modules: 10
+    direct_render_modules: 1
+    live_validated_modules: 1
+    note: "System-wide per-module trace coverage built from authenticated HTTP capture. Sales customer statement also live-validated in browser."
+  latest_reports:
+    dossier: "recon/United-Agri-ERP-Rebuild-Dossier.html"
+    button_inventory: "recon/Button-Action-Inventory.html"
+    field_inventory: "recon/Field-Data-Inventory.html"
+    workflow_matrix: "recon/E2E-Workflow-Matrix.html"
+    rebuild_roadmap: "recon/Rebuild-Roadmap.html"
+    module_dependency_map: "recon/Module-Dependency-Map.html"
+    safe_e2e_trace_pack: "recon/Safe-E2E-Trace-Pack.html"
+    module_report_trace_matrix: "recon/Module-Report-Trace-Matrix.html"
+    artifact_index: "recon/Artifact-Index.html"
+    completion_audit: "recon/Completion-Audit.html"
+  artifact_safety:
+    secret_scan_status: "passed"
+    note: "Redacted txtPassword, ViewState/EventValidation, and session cookie evidence from saved network files."
+  stale_or_bad_files:
+    - "recon/captures/page-map.json has 641 ERR rows from failed Node scope crawl; do not use as truth."
+    - "recon/captures/page-map.partial.json has 100 rows from heavy Chrome crawl; useful but prefer HTTP crawler."
+  next_steps:
+    - "Check partial page-map count."
+    - "Use agent-browser CLI with one session to inspect key workflows."
+    - "Convert recon into HTML report and OpenSpec research."
+    - "Choose modern rebuild stack after live official docs research."
+    - "Build MVP shell: auth, RTL layout, module menu, dashboard, shared CRUD/page engine."
+verification:
+  completed:
+    - "Login page opened."
+    - "Admin login succeeded."
+    - "Dashboard screenshots saved."
+    - "Menu API captured."
+  pending:
+    - "Workflow-level feature mapping."
+    - "More screenshots for high-value workflows/forms."
+    - "Database model inference."
+    - "Rebuild implementation."
+    - "Runtime verification of rebuilt app."

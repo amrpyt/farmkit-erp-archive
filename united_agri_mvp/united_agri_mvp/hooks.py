@@ -1,0 +1,9 @@
+app_name = "united_agri_mvp"
+app_title = "United Agri MVP"
+app_publisher = "United Agri"
+app_description = "Minimal strawberry agriculture ERP demo"
+app_email = "admin@example.com"
+app_license = "MIT"
+required_apps = ["frappe", "erpnext"]
+after_install = "united_agri_mvp.setup.demo_data.install_demo_data"
+fixtures = []

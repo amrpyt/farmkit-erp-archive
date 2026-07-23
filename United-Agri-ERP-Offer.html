@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>عرض سعر مبدئي لتنفيذ نظام ERP مخصص - United Agri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #17322d;
+      --muted: #63716d;
+      --line: #d9e2df;
+      --soft: #f4f8f6;
+      --paper: #ffffff;
+      --accent: #1f7a4d;
+      --accent-2: #c9942f;
+      --danger: #9a3f2f;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #eaf0ed;
+      color: var(--ink);
+      font-family: "Tajawal", "Segoe UI", Tahoma, Arial, sans-serif;
+      line-height: 1.85;
+      -webkit-text-size-adjust: 100%;
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      align-items: center;
+      padding: 12px;
+      background: rgba(255,255,255,.88);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(10px);
+    }
+    .toolbar button {
+      border: 0;
+      border-radius: 6px;
+      padding: 10px 16px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .toolbar .hint { color: var(--muted); font-size: 13px; }
+    .page {
+      width: min(1100px, calc(100% - 32px));
+      margin: 26px auto;
+      background: var(--paper);
+      box-shadow: 0 24px 70px rgba(19, 51, 42, .16);
+      border: 1px solid var(--line);
+    }
+    .cover {
+      min-height: 520px;
+      display: grid;
+      align-content: center;
+      gap: 28px;
+      padding: 64px clamp(24px, 6vw, 74px);
+      background:
+        linear-gradient(135deg, rgba(31,122,77,.94), rgba(20,50,45,.95)),
+        linear-gradient(45deg, #1f7a4d, #c9942f);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover:after {
+      content: "";
+      position: absolute;
+      inset-inline-start: -90px;
+      bottom: -90px;
+      width: 260px;
+      height: 260px;
+      border: 34px solid rgba(255,255,255,.12);
+      border-radius: 50%;
+    }
+    .brand-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      align-items: start;
+      position: relative;
+      z-index: 1;
+    }
+    .brand-mark {
+      width: 164px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 18px 35px rgba(9, 31, 22, .16);
+      background: #fff;
+    }
+    .brand-mark img { display: block; width: 100%; height: auto; }
+    .doc-label { text-align: left; color: rgba(255,255,255,.82); font-size: 14px; }
+    .cover h1 {
+      max-width: 820px;
+      margin: 0;
+      font-size: clamp(34px, 5.4vw, 64px);
+      line-height: 1.18;
+      letter-spacing: 0;
+      position: relative;
+      z-index: 1;
+    }
+    .cover .subtitle {
+      margin: -12px 0 0;
+      font-size: clamp(22px, 3vw, 34px);
+      color: #f5d889;
+      font-weight: 800;
+      position: relative;
+      z-index: 1;
+    }
+    .summary-cards {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      position: relative;
+      z-index: 1;
+    }
+    .summary-card {
+      padding: 16px;
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.22);
+      border-radius: 8px;
+    }
+    .summary-card span { display: block; color: rgba(255,255,255,.78); font-size: 13px; }
+    .summary-card strong { display: block; margin-top: 6px; font-size: 20px; line-height: 1.35; }
+    .summary-card.featured {
+      background: rgba(245,216,137,.18);
+      border-color: rgba(245,216,137,.55);
+    }
+    .quick-summary {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 18px;
+      padding: 34px clamp(20px, 5vw, 58px);
+      background: var(--soft);
+      border-bottom: 1px solid var(--line);
+    }
+    .panel {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .panel.priority {
+      border-color: #d6bf7b;
+      background: linear-gradient(180deg, #fffaf0, #ffffff 72%);
+    }
+    .panel h2, .panel h3 { margin: 0 0 14px; line-height: 1.35; }
+    .kpi-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+    .kpi { padding: 12px; background: var(--soft); border-radius: 8px; border: 1px solid var(--line); }
+    .kpi span { display: block; color: var(--muted); font-size: 12px; }
+    .kpi strong { font-size: 18px; }
+    .kpi.old strong,
+    .old-price {
+      color: #7b8682;
+      text-decoration: line-through;
+      text-decoration-thickness: 2px;
+      text-decoration-color: var(--danger);
+    }
+    .custom-note {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border: 1px solid #cce5d7;
+      border-radius: 8px;
+      background: #f1faf5;
+      color: #173b2b;
+      font-weight: 700;
+    }
+    .value-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .value-strip div {
+      padding: 12px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #e7d59b;
+      font-weight: 700;
+    }
+    table { width: 100%; border-collapse: collapse; overflow: hidden; border-radius: 8px; }
+    th, td { padding: 11px 12px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; }
+    th { background: #eef5f1; color: var(--ink); font-size: 13px; }
+    td:last-child, th:last-child { text-align: left; white-space: nowrap; }
+    .content { padding: 38px clamp(20px, 5vw, 58px) 64px; }
+    .section {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--line);
+      break-inside: avoid;
+    }
+    .section:last-child { border-bottom: 0; }
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .section-title span {
+      flex: 0 0 auto;
+      background: #e6f2ec;
+      color: var(--accent);
+      border: 1px solid #cce5d7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-weight: 800;
+      font-size: 13px;
+    }
+    h2 { margin: 0; font-size: 27px; line-height: 1.4; color: var(--ink); }
+    h3 {
+      margin: 24px 0 8px;
+      padding: 10px 14px;
+      background: #f6f9f8;
+      border-right: 4px solid var(--accent);
+      border-radius: 6px;
+      font-size: 19px;
+    }
+    p { margin: 10px 0; color: #263f39; }
+    .lead { font-size: 18px; color: var(--ink); font-weight: 700; }
+    .mini-heading { font-weight: 800; color: var(--accent); margin-top: 16px; }
+    .clean-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 14px;
+      padding: 0;
+      margin: 12px 0 2px;
+      list-style: none;
+    }
+    .clean-list li {
+      position: relative;
+      padding: 10px 34px 10px 12px;
+      background: #fbfdfc;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      break-inside: avoid;
+    }
+    .clean-list li:before {
+      content: "✓";
+      position: absolute;
+      right: 12px;
+      top: 10px;
+      color: var(--accent);
+      font-weight: 900;
+    }
+    .module-grid {
+      counter-reset: item;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      padding: 0;
+      margin: 18px 0 4px;
+      list-style: none;
+    }
+    .module-grid li {
+      counter-increment: item;
+      padding: 13px 46px 13px 12px;
+      min-height: 58px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      position: relative;
+      font-weight: 700;
+    }
+    .module-grid li.featured {
+      background: #fff8e5;
+      border-color: #d6bf7b;
+      box-shadow: inset 0 0 0 1px rgba(201,148,47,.18);
+    }
+    .module-grid li.featured:before { background: var(--accent-2); }
+    .module-grid li:before {
+      content: counter(item);
+      position: absolute;
+      right: 12px;
+      top: 13px;
+      width: 24px;
+      height: 24px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: #fff;
+      background: var(--accent);
+      font-size: 12px;
+    }
+    .amount-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 14px;
+      margin: 8px 0;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfdfc;
+    }
+    .amount-line.total {
+      border-color: #d6bf7b;
+      background: #fff9e8;
+      color: #5d4310;
+      font-size: 18px;
+    }
+    .amount-line.struck strong {
+      color: #7b8682;
+      text-decoration: line-through;
+      text-decoration-thickness: 2px;
+      text-decoration-color: var(--danger);
+    }
+    .amount-line.discount {
+      border-color: #cce5d7;
+      background: #f1faf5;
+      color: #0f5b3b;
+    }
+    .partnership-spotlight {
+      margin: 28px 0 14px;
+      padding: 22px;
+      border-radius: 10px;
+      border: 1px solid #d6bf7b;
+      background:
+        linear-gradient(135deg, #fff8e5, #ffffff 72%);
+      box-shadow: 0 14px 34px rgba(130, 93, 18, .10);
+      break-inside: avoid;
+    }
+    .partnership-spotlight span {
+      display: inline-block;
+      margin-bottom: 8px;
+      color: #8c6415;
+      font-size: 13px;
+      font-weight: 900;
+    }
+    .partnership-spotlight h3 {
+      margin: 0 0 10px;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      font-size: 24px;
+      color: #15382a;
+    }
+    .partnership-spotlight p {
+      margin: 0;
+      font-weight: 700;
+    }
+    .featured-module li {
+      border-color: #e7d59b;
+      background: #fffdf6;
+    }
+    .finance-section {
+      border: 1px solid #d6bf7b;
+      border-radius: 10px;
+      padding: 24px;
+      margin-top: 22px;
+      background: linear-gradient(180deg, #fffaf0, #ffffff 46%);
+    }
+    .comparison-card {
+      margin: 16px 0;
+      padding: 18px;
+      border: 1px solid #cce5d7;
+      border-radius: 8px;
+      background: #f1faf5;
+    }
+    .comparison-card h3 {
+      margin-top: 0;
+      background: transparent;
+      border: 0;
+      padding: 0;
+      color: #0f5b3b;
+    }
+    .signature-row {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 18px;
+      align-items: end;
+      margin-top: 22px;
+      max-width: 540px;
+    }
+    .signature-row b { border-bottom: 1px dotted #73817d; height: 28px; display: block; }
+    .footer-note {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+    @media (max-width: 820px) {
+      .quick-summary, .summary-cards, .module-grid, .clean-list, .value-strip { grid-template-columns: 1fr; }
+      .kpi-row { grid-template-columns: 1fr; }
+      .brand-row { display: block; }
+      .doc-label { text-align: right; margin-top: 16px; }
+    }
+    @media (max-width: 640px) {
+      body { background: #fff; line-height: 1.72; }
+      .toolbar {
+        position: static;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+      }
+      .toolbar button { width: 100%; }
+      .toolbar .hint { text-align: center; }
+      .page {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        box-shadow: none;
+      }
+      .cover {
+        min-height: auto;
+        padding: 34px 18px;
+        gap: 20px;
+      }
+      .brand-mark { width: 132px; }
+      .cover h1 { font-size: 32px; }
+      .cover .subtitle { font-size: 21px; }
+      .quick-summary, .content { padding: 22px 14px; }
+      .panel { padding: 16px; overflow-x: auto; }
+      table { min-width: 540px; }
+      .section-title { display: block; }
+      .section-title h2 { margin-top: 8px; font-size: 22px; }
+      .clean-list li { padding: 9px 32px 9px 10px; }
+      .amount-line { display: block; }
+      .amount-line strong { display: block; margin-top: 4px; }
+      .partnership-spotlight { padding: 16px; }
+      .partnership-spotlight h3 { font-size: 21px; }
+    }
+    @page { size: A4; margin: 12mm; }
+    @media print {
+      body { background: #fff; font-size: 12px; line-height: 1.55; }
+      .toolbar { display: none; }
+      .page { width: 100%; margin: 0; box-shadow: none; border: 0; }
+      .cover { min-height: 250mm; page-break-after: always; }
+      .quick-summary { page-break-after: always; padding: 0 0 18px; background: #fff; }
+      .content { padding: 0; }
+      .section { padding: 14px 0; page-break-inside: avoid; }
+      .clean-list, .module-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      h2 { font-size: 20px; }
+      h3 { font-size: 15px; margin: 14px 0 6px; padding: 7px 10px; }
+      .clean-list li, .module-grid li { padding-top: 7px; padding-bottom: 7px; min-height: auto; }
+      .panel { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button onclick="window.print()">تحميل PDF / طباعة</button>
+    <span class="hint">من نافذة الطباعة اختار Save as PDF</span>
+  </div>
+  <main class="page">
+    <header class="cover">
+      <div class="brand-row">
+        <div class="brand-mark" aria-label="UAS logo">
+          <img src="uas-logo.jpg" alt="UAS logo">
+        </div>
+        <div class="doc-label">عرض رسمي مبدئي<br>تاريخ التجهيز: 2026-06-07</div>
+      </div>
+      <div>
+        <h1>نظام ERP مخصص بالكامل لشركة United Agri</h1>
+        <p class="subtitle">تفصيل على دورة عمل الشركة، وليس منتجًا عامًا جاهزًا</p>
+      </div>
+      <div class="summary-cards">
+        <div class="summary-card"><span>العرض المالي</span><strong>في آخر المستند</strong></div>
+        <div class="summary-card featured"><span>طبيعة النظام</span><strong>مفصل باسم United Agri</strong></div>
+        <div class="summary-card featured"><span>أولوية خاصة</span><strong>الشراكات الزراعية</strong></div>
+        <div class="summary-card"><span>مدة التنفيذ المتوقعة</span><strong>خلال 3 شهور</strong></div>
+      </div>
+    </header>
+
+    <section class="quick-summary">
+      <div class="panel">
+        <h2>ملخص تنفيذي</h2>
+        <p>تنفيذ نظام ERP مخصص لشركة United Agri لإدارة الحسابات، المخازن، المبيعات، المشتريات، الزراعة، الشراكات، محطة التعبئة، التصدير، الموارد البشرية، الأصول، الموازنات، الصلاحيات، والتقارير.</p>
+        <div class="custom-note">النظام سيتم تحليله وبناؤه على احتياج United Agri بالضبط: أسماء الشاشات، الصلاحيات، دورة الشراكات، التقارير، ومراكز التكلفة ستكون مناسبة لطريقة عمل الشركة، وليس قالبًا عامًا يتم إجبار الشركة على التكيف معه.</div>
+        <div class="kpi-row">
+          <div class="kpi"><span>المدة</span><strong>خلال 3 شهور</strong></div>
+          <div class="kpi"><span>الاستخدام</span><strong>كمبيوتر وموبايل</strong></div>
+          <div class="kpi"><span>السعر</span><strong>في آخر العرض</strong></div>
+        </div>
+      </div>
+      <div class="panel priority">
+        <h3>قيمة اقتصادية واضحة</h3>
+        <p>العرض مصمم كبديل اقتصادي أهدأ من شراء حل زراعي جاهز مثل FarmKit ثم دفع تخصيصات أو تكاليف تشغيل لاحقة. المقارنة المالية التفصيلية موجودة في آخر المستند بعد شرح النطاق، والنظام باسم United Agri، والنطاق مبني حول احتياجها الحقيقي.</p>
+        <div class="value-strip">
+          <div>تكلفة ثابتة واضحة</div>
+          <div>بدون قالب عام مفروض</div>
+          <div>تخصيص الشراكات من البداية</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="content">
+      <p>السادة / شركة United Agri</p>
+<p>تحية طيبة وبعد،</p>
+<p>بناءً على المناقشات السابقة بخصوص احتياج الشركة إلى نظام ERP متكامل ومخصص لطبيعة العمل الزراعي والتجاري والتشغيلي بالشركة، يشرفني تقديم عرض سعر مبدئي لتنفيذ نظام برمجي شامل يتم تفصيله لشركة United Agri تحديدًا، باسمها، وبحسب دورة عملها، ومراكز تكلفتها، وطريقة إدارتها للشراكات الزراعية، وليس كمنتج عام جاهز.</p>
+<p>يهدف النظام إلى تقليل الاعتماد على الشيتات والتسجيل اليدوي المتكرر، وربط العمليات المختلفة ببعضها بشكل مباشر، بحيث يتم تسجيل الحركة مرة واحدة في مكانها الصحيح وينتج عنها التأثير المطلوب على الحسابات، المخازن، مراكز التكلفة، الشركاء، العملاء، الموردين، والتقارير.</p>
+<section class='section'>
+<div class='section-title'><span>أولًا</span><h2>نطاق العمل العام</h2></div>
+<p>سيتم تنفيذ نظام Web Application يعمل من خلال المتصفح، ويكون قابلًا للاستخدام من الكمبيوتر والموبايل حسب طبيعة كل شاشة، مع صلاحيات مختلفة لكل مستخدم حسب دوره داخل الشركة.</p>
+<p class='lead'>يشمل النظام الموديولات التالية:</p>
+<ol class='module-grid'>
+<li>النظام الأساسي والصلاحيات</li>
+<li>الحسابات العامة</li>
+<li>المبيعات والعملاء</li>
+<li>المشتريات والموردين</li>
+<li>المخازن</li>
+<li>الزراعة والعمليات الفنية</li>
+<li class="featured">الشراكات الزراعية وتوزيع التكاليف والإيرادات</li>
+<li>محطة التعبئة والتشغيل والتتبع</li>
+<li>الباركود والتكويد والتتبع</li>
+<li>التصدير والشحن</li>
+<li>الموارد البشرية والمرتبات</li>
+<li>الأصول الثابتة</li>
+<li>الموازنات التقديرية</li>
+<li>التقارير ولوحات المتابعة</li>
+<li>تجهيز الربط مع الفاتورة الإلكترونية عند الحاجة</li>
+</ol>
+</section>
+<section class='section'>
+<div class='section-title'><span>ثانيًا</span><h2>تفاصيل الموديولات</h2></div>
+<h3>النظام الأساسي والصلاحيات</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>إنشاء نظام مركزي يعمل من خلال المتصفح.</li>
+<li>إدارة المستخدمين.</li>
+<li>تحديد صلاحيات المستخدمين حسب الدور الوظيفي.</li>
+<li>تحديد صلاحيات على مستوى الشاشات والإجراءات.</li>
+<li>إدارة الفروع أو المواقع أو المزارع.</li>
+<li>إدارة مراكز التكلفة.</li>
+<li>إدارة المواسم الزراعية.</li>
+<li>إدارة الإعدادات العامة للنظام.</li>
+<li>لوحة تحكم رئيسية Dashboard.</li>
+<li>تصدير التقارير إلى Excel / PDF حسب الحاجة.</li>
+<li>سجل متابعة للعمليات المهمة داخل النظام.</li>
+</ul>
+<h3>موديول الحسابات العامة</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>شجرة الحسابات.</li>
+<li>القيود اليومية.</li>
+<li>الخزائن والعهد.</li>
+<li>البنوك.</li>
+<li>الشيكات وأوراق القبض والدفع.</li>
+<li>حسابات العملاء.</li>
+<li>حسابات الموردين.</li>
+<li>تسويات الحسابات.</li>
+<li>مراكز التكلفة.</li>
+<li>ربط الحركات المحاسبية بالموديولات الأخرى.</li>
+<li>تقارير الأستاذ العام.</li>
+<li>كشف حساب عميل.</li>
+<li>كشف حساب مورد.</li>
+<li>ميزان المراجعة.</li>
+<li>قائمة الدخل.</li>
+<li>المركز المالي.</li>
+<li>تقارير الأرباح والخسائر حسب مركز التكلفة.</li>
+<li>متابعة التأثير المحاسبي للزراعة والمخازن والمبيعات والمشتريات ومحطة التعبئة والتصدير.</li>
+</ul>
+<h3>موديول المبيعات والعملاء</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>تسجيل بيانات العملاء.</li>
+<li>عروض الأسعار.</li>
+<li>أوامر البيع.</li>
+<li>فواتير البيع.</li>
+<li>مرتجعات البيع.</li>
+<li>تحصيلات العملاء.</li>
+<li>تسويات العملاء.</li>
+<li>متابعة مديونيات العملاء.</li>
+<li>تقارير أعمار الديون.</li>
+<li>تقارير المبيعات حسب العميل، الصنف، الفترة، والموقع.</li>
+<li>تقارير ربحية العملاء والفواتير.</li>
+<li>ربط المبيعات بالحسابات والمخازن والتصدير.</li>
+</ul>
+<h3>موديول المشتريات والموردين</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>تسجيل بيانات الموردين.</li>
+<li>طلبات الشراء.</li>
+<li>أوامر التوريد.</li>
+<li>فواتير الشراء.</li>
+<li>مرتجعات الشراء.</li>
+<li>مدفوعات الموردين.</li>
+<li>تسويات الموردين.</li>
+<li>متابعة مديونيات الموردين.</li>
+<li>تقارير المشتريات حسب المورد والصنف والفترة.</li>
+<li>ربط المشتريات بالمخازن والحسابات ومراكز التكلفة.</li>
+</ul>
+<h3>موديول المخازن</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>تعريف الأصناف.</li>
+<li>تعريف وحدات القياس.</li>
+<li>إدارة المخازن.</li>
+<li>أذون الإضافة.</li>
+<li>أذون الصرف.</li>
+<li>التحويلات بين المخازن.</li>
+<li>التسويات المخزنية.</li>
+<li>الجرد.</li>
+<li>متابعة الرصيد الحالي.</li>
+<li>متابعة تكلفة المخزون.</li>
+<li>تقارير حركة الصنف.</li>
+<li>تقارير أرصدة المخازن.</li>
+<li>تقارير حد الطلب والحد الأدنى.</li>
+<li>ربط المخازن بالمشتريات والمبيعات والزراعة ومحطة التعبئة.</li>
+<li>صرف مستلزمات الزراعة على المزارع أو الحوش أو مراكز التكلفة.</li>
+</ul>
+<h3>موديول الزراعة والعمليات الفنية</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>تعريف الأراضي والمزارع والحوش.</li>
+<li>تعريف المحاصيل والأصناف.</li>
+<li>تعريف الموسم الزراعي.</li>
+<li>تسجيل العمليات الزراعية.</li>
+<li>عمليات الري.</li>
+<li>عمليات التسميد.</li>
+<li>عمليات المكافحة.</li>
+<li>عمليات الخدمة والميكنة.</li>
+<li>عمليات الشتلات.</li>
+<li>عمليات العمالة.</li>
+<li>تسجيل التوصيات الفنية.</li>
+<li>تسجيل المقاولين والعمالة.</li>
+<li>متابعة تكاليف كل أرض أو حوشة أو محصول.</li>
+<li>تسجيل الحصاد.</li>
+<li>حساب تكلفة الفدان.</li>
+<li>حساب تكلفة الكيلو.</li>
+<li>مقارنة التكاليف والإنتاجية بين الأراضي والمواسم.</li>
+<li>ربط العمليات الزراعية بالمخازن والحسابات ومراكز التكلفة.</li>
+</ul>
+<div class="partnership-spotlight">
+<span>أهم موديول لاحتياج United Agri</span>
+<h3>موديول الشراكات الزراعية وتوزيع التكاليف والإيرادات</h3>
+<p>هذا الجزء سيتم تفصيله بعناية لأنه يمس أكثر نقطة حساسة في التشغيل: من دفع؟ من عليه تكلفة؟ من له نصيب في الإيراد؟ وكيف تظهر الحسابات والتقارير لكل شريك بوضوح.</p>
+</div>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list featured-module'>
+<li>تعريف الشركاء.</li>
+<li>ربط الشريك بأرض أو حوشة أو موسم.</li>
+<li>تحديد بنود التكلفة الخاصة بالشركة.</li>
+<li>تحديد بنود التكلفة الخاصة بالشريك.</li>
+<li>تحديد البنود المشتركة بين الشركة والشريك.</li>
+<li>إمكانية اختلاف نسب المشاركة من أرض لأرض.</li>
+<li>إمكانية اختلاف البنود المشتركة من شريك لشريك.</li>
+<li>توزيع التكاليف حسب الاتفاق.</li>
+<li>توزيع الإيرادات حسب الاتفاق.</li>
+<li>استخراج كشف حساب للشريك.</li>
+<li>استخراج تقرير تفصيلي لتكلفة كل شريك.</li>
+<li>استخراج تقرير نصيب الشركة ونصيب الشريك.</li>
+<li>متابعة المسحوبات أو المستحقات الخاصة بالشريك.</li>
+<li>ربط الشراكات بالحسابات ومراكز التكلفة.</li>
+<li>دعم سيناريوهات وجود أكثر من شريك أو مورد داخل نفس الموقع حسب ما يتم اعتماده في مرحلة التحليل.</li>
+</ul>
+<h3>موديول استلام الخام والحصاد</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>تسجيل كميات الحصاد من الأرض.</li>
+<li>تسجيل الخام الخارج من كل أرض أو مورد.</li>
+<li>تسجيل بيانات السيارة.</li>
+<li>تسجيل تاريخ ووقت الاستلام.</li>
+<li>تسجيل الموقع أو المصنع أو محطة الاستلام.</li>
+<li>تسجيل الوزن القائم والوزن الفارغ والصافي.</li>
+<li>تسجيل عدد العبوات أو البرانيك أو وحدات التداول حسب طبيعة التشغيل.</li>
+<li>حساب صافي الكمية.</li>
+<li>متابعة نسب الفقد.</li>
+<li>مقارنة الكمية المستلمة بالكمية المرسلة.</li>
+<li>ربط الخام بالزراعة أو المورد أو الشريك.</li>
+<li>ربط الاستلام بمحطة التعبئة أو التصنيع أو البيع المباشر.</li>
+</ul>
+<h3>موديول محطة التعبئة والتشغيل والتتبع</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>استلام الخام من المزارع أو الموردين.</li>
+<li>تسجيل بيانات الفحص والجودة.</li>
+<li>تسجيل عمليات التشغيل.</li>
+<li>تسجيل المنتج النهائي.</li>
+<li>متابعة الفرزة والهالك.</li>
+<li>متابعة نسب الفقد.</li>
+<li>تكوين البالتات.</li>
+<li>تسجيل بيانات العبوات.</li>
+<li>تسجيل بيانات التشغيل حسب الوردية أو الخط أو المشرف.</li>
+<li>متابعة إنتاجية العمال والمشرفين.</li>
+<li>تقارير تشغيل المحطة.</li>
+<li>تقارير الفاقد والهالك.</li>
+<li>ربط محطة التعبئة بالمخازن والحسابات والتصدير.</li>
+<li>تتبع المنتج من المصدر حتى الشحن.</li>
+</ul>
+<h3>موديول الباركود والتكويد والتتبع</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>إنشاء أكواد تعريفية للعمليات المهمة.</li>
+<li>إنشاء كود لمحاضر الاستلام أو الفحص.</li>
+<li>تقليل احتمالات تكرار الأكواد.</li>
+<li>تجهيز بيانات قابلة للطباعة على باركود أو QR Code حسب المتطلبات.</li>
+<li>تكويد العبوات أو البالتات.</li>
+<li>تتبع البالتات والعبوات.</li>
+<li>ربط الكود بالمصدر، التاريخ، الموقع، الصنف، الكمية، والعملية.</li>
+<li>دعم طباعة الباركود في حالة توفير الطابعات المناسبة من طرف العميل.</li>
+</ul>
+<h3>موديول التصدير والشحن</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>تسجيل العملاء الخارجيين.</li>
+<li>أوامر التصدير.</li>
+<li>جداول الشحن.</li>
+<li>تجهيز بيانات الشحنات.</li>
+<li>تسجيل الحاويات.</li>
+<li>تسجيل مصروفات الشحنة.</li>
+<li>تسجيل الفواتير الخاصة بالشحن.</li>
+<li>متابعة الشحن والوصول.</li>
+<li>متابعة حالة الشحنة.</li>
+<li>حساب ربحية كل شحنة.</li>
+<li>تقارير الشحن والتصدير.</li>
+<li>ربط التصدير بالحسابات والمبيعات ومحطة التعبئة.</li>
+</ul>
+<h3>موديول التسعير والإيرادات الزراعية</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>تسجيل أسعار البيع حسب التاريخ.</li>
+<li>تسجيل أسعار البيع حسب الصنف.</li>
+<li>تسجيل أسعار البيع حسب نوع البيع.</li>
+<li>دعم البيع المحلي.</li>
+<li>دعم البيع لشركة United Agri داخليًا لأغراض تقييم الزراعة.</li>
+<li>دعم البيع الخارجي للتجار.</li>
+<li>دعم البيع العربي والأوروبي حسب ما يتم اعتماده في التحليل.</li>
+<li>دعم وجود أكثر من صنف داخل نفس عملية البيع.</li>
+<li>دعم تأجيل تسعير بعض الكميات لحين تحديد السعر النهائي.</li>
+<li>دعم تسجيل خصومات أو نسب تسوية لاحقة.</li>
+<li>إمكانية إعادة توزيع التسويات على الفترات أو الأيام أو الكميات حسب القاعدة المعتمدة في مرحلة التحليل.</li>
+<li>تقارير الإيرادات حسب الأرض، الشريك، العميل، الصنف، والتاريخ.</li>
+</ul>
+<h3>موديول الموارد البشرية والمرتبات</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>ملف وظيفي لكل موظف.</li>
+<li>بيانات التعيين.</li>
+<li>بيانات المرتب.</li>
+<li>السلف والخصومات والمكافآت.</li>
+<li>بيانات الحضور والانصراف بصورة مبسطة حسب المتفق عليه.</li>
+<li>كشوف المرتبات.</li>
+<li>أرصدة الإجازات.</li>
+<li>تقارير الموظفين.</li>
+<li>تقارير المرتبات.</li>
+<li>ربط المرتبات بالحسابات ومراكز التكلفة.</li>
+</ul>
+<h3>موديول الأصول الثابتة</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>تعريف الأصول.</li>
+<li>مجموعات الأصول.</li>
+<li>تسجيل الإضافات.</li>
+<li>تسجيل الاستبعادات.</li>
+<li>متابعة المسؤول عن الأصل.</li>
+<li>حساب الإهلاك.</li>
+<li>جرد الأصول.</li>
+<li>تقارير الأصول.</li>
+<li>ربط الأصول بالحسابات.</li>
+</ul>
+<h3>موديول الموازنات التقديرية</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>تسجيل الموازنات المتوقعة.</li>
+<li>موازنات مالية حسب الحساب ومركز التكلفة.</li>
+<li>موازنات مخزنية حسب الأصناف.</li>
+<li>مقارنة الفعلي بالمخطط.</li>
+<li>تقارير الانحرافات.</li>
+<li>متابعة الانحرافات على مستوى الموسم أو مركز التكلفة أو البند.</li>
+</ul>
+<h3>التقارير ولوحات المتابعة</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>تقارير الحسابات.</li>
+<li>تقارير العملاء.</li>
+<li>تقارير الموردين.</li>
+<li>تقارير الخزائن والبنوك.</li>
+<li>تقارير المخازن.</li>
+<li>تقارير الزراعة.</li>
+<li>تقارير الشراكات.</li>
+<li>تقارير تكلفة الفدان.</li>
+<li>تقارير تكلفة الكيلو.</li>
+<li>تقارير الحصاد.</li>
+<li>تقارير الفقد.</li>
+<li>تقارير محطة التعبئة.</li>
+<li>تقارير التصدير.</li>
+<li>تقارير الموارد البشرية.</li>
+<li>تقارير الأصول.</li>
+<li>تقارير الموازنات.</li>
+<li>لوحة متابعة للإدارة حسب البيانات المتاحة.</li>
+<li>إمكانية تصدير التقارير إلى Excel / PDF.</li>
+</ul>
+<h3>تجهيز الربط مع الفاتورة الإلكترونية</h3>
+<p class='mini-heading'>يشمل:</p>
+<ul class='clean-list'>
+<li>تجهيز هيكل فواتير البيع ومردودات البيع والتسويات بما يسمح بالربط مع منظومة الفاتورة الإلكترونية عند الحاجة.</li>
+<li>يتم تنفيذ الربط الفعلي بعد توفير بيانات الشركة الرسمية، وحسابات الربط، والشهادات أو التوكنات المطلوبة من طرف العميل.</li>
+<li>أي رسوم حكومية أو تكلفة شهادات أو توكنات أو اشتراكات خارجية لا تدخل ضمن قيمة العرض.</li>
+</ul>
+</section>
+<section class='section'>
+<div class='section-title'><span>ثالثًا</span><h2>مدة التنفيذ</h2></div>
+<p>مدة التنفيذ المتوقعة خلال 3 شهور من تاريخ التعاقد واستلام الدفعة الأولى، بشرط توفير البيانات المطلوبة واعتماد المتطلبات في المواعيد المتفق عليها.</p>
+<p>يتم التنفيذ على مراحل، ويتم مراجعة كل مرحلة واعتمادها قبل الانتقال للمرحلة التالية.</p>
+</section>
+<section class='section'>
+<div class='section-title'><span>رابعًا</span><h2>مرحلة تحليل المتطلبات</h2></div>
+<p>تبدأ المرحلة الأولى بتحليل وتوثيق متطلبات العمل لمدة من 2 إلى 3 أسابيع، وتشمل:</p>
+<ul class='clean-list'>
+<li>فهم دورة العمل الحالية.</li>
+<li>مراجعة الشيتات والتقارير المستخدمة حاليًا.</li>
+<li>توثيق الموديولات المطلوبة.</li>
+<li>توثيق قواعد الحسابات والتكاليف والشراكات.</li>
+<li>توثيق قواعد التسعير والإيرادات والتسويات.</li>
+<li>تحديد الشاشات الأساسية.</li>
+<li>تحديد التقارير الأساسية.</li>
+<li>اعتماد نطاق العمل النهائي قبل بدء التنفيذ الكامل.</li>
+</ul>
+<p>أي طلبات أو تعديلات جوهرية تظهر بعد اعتماد نطاق العمل النهائي يتم تسعيرها منفصلة قبل تنفيذها.</p>
+</section>
+<section class='section'>
+<div class='section-title'><span>خامسًا</span><h2>التدريب والدعم</h2></div>
+<p class='mini-heading'>يشمل العرض:</p>
+<ul class='clean-list'>
+<li>تدريب المستخدمين الأساسيين على النظام.</li>
+<li>تدريب الإدارة على التقارير ولوحات المتابعة.</li>
+<li>دعم فني لمدة 3 شهور بعد التشغيل الفعلي.</li>
+<li>إصلاح الأخطاء البرمجية التي تظهر أثناء فترة الدعم.</li>
+<li>متابعة التشغيل التجريبي ومساعدة فريق العمل على استخدام النظام.</li>
+</ul>
+</section>
+<section class='section'>
+<div class='section-title'><span>سادسًا</span><h2>الضمان</h2></div>
+<p>يشمل العرض ضمانًا لمدة 6 شهور على الأخطاء البرمجية وعيوب التنفيذ بداية من تاريخ التسليم النهائي.</p>
+<p class='mini-heading'>الضمان يشمل:</p>
+<ul class='clean-list'>
+<li>إصلاح الأخطاء البرمجية.</li>
+<li>معالجة مشاكل الحفظ أو الحساب أو ظهور البيانات الناتجة عن خطأ برمجي.</li>
+<li>ضبط التقارير المتفق عليها إذا ظهر بها خطأ في التنفيذ.</li>
+</ul>
+<p class='mini-heading'>الضمان لا يشمل:</p>
+<ul class='clean-list'>
+<li>إضافة شاشات جديدة غير متفق عليها.</li>
+<li>إضافة تقارير جديدة غير متفق عليها.</li>
+<li>تغيير قواعد الحساب بعد اعتمادها.</li>
+<li>تغيير دورة العمل بعد اعتمادها.</li>
+<li>مشاكل ناتجة عن إدخال بيانات غير صحيحة.</li>
+<li>مشاكل ناتجة عن أجهزة أو شبكة أو استضافة لا تخص مقدم الخدمة.</li>
+<li>أي تكامل خارجي يتوقف بسبب جهة خارجية.</li>
+</ul>
+</section>
+<section class='section'>
+<div class='section-title'><span>سابعًا</span><h2>البنود غير المشمولة في العرض</h2></div>
+<p class='mini-heading'>العرض لا يشمل:</p>
+<ul class='clean-list'>
+<li>تكلفة السيرفر أو الاستضافة.</li>
+<li>تكلفة أجهزة الكمبيوتر.</li>
+<li>تكلفة طابعات الباركود.</li>
+<li>تكلفة أجهزة الباركود أو الهاند هيلد.</li>
+<li>تكلفة الإنترنت أو الشبكات الداخلية.</li>
+<li>تكلفة أي أجهزة وزن أو موازين.</li>
+<li>أي رسوم حكومية أو اشتراكات خارجية.</li>
+<li>أي شهادات أو توكنات خاصة بالفاتورة الإلكترونية.</li>
+<li>إدخال البيانات التاريخية بالكامل إلا إذا تم الاتفاق على ذلك.</li>
+<li>أي استشارات محاسبية أو قانونية خارج تنفيذ النظام البرمجي.</li>
+<li>أي تطويرات أو تعديلات خارج نطاق العمل المعتمد.</li>
+</ul>
+</section>
+<section class='section'>
+<div class='section-title'><span>ثامنًا</span><h2>الضرائب والاستقطاعات</h2></div>
+<p>يتم التعامل مع مقدم الخدمة كمقدم خدمة مستقل وليس كشركة مسجلة بضريبة القيمة المضافة.</p>
+<p>السعر المذكور لا يشمل أي ضرائب أو رسوم أو استقطاعات قانونية إن وجدت.</p>
+<p>في حالة وجود أي استقطاع أو إجراء ضريبي من طرف الشركة، يتم توضيحه والاتفاق عليه قبل التعاقد بما لا يؤثر على صافي قيمة الدفعات المتفق عليها.</p>
+</section>
+<section class='section'>
+<div class='section-title'><span>تاسعًا</span><h2>ملكية النظام والكود المصدري</h2></div>
+<p>يحق للعميل استخدام النظام داخل شركة United Agri بعد سداد كامل قيمة المشروع.</p>
+<p>تسليم الكود المصدري أو نقل ملكيته بالكامل لا يدخل ضمن قيمة العرض، ويتم الاتفاق عليه في بند منفصل إذا طلب العميل ذلك.</p>
+<p>يحق لمقدم الخدمة استخدام المكونات العامة غير الخاصة ببيانات أو أسرار الشركة في أعمال تطوير مستقبلية، مع الالتزام الكامل بسرية بيانات العميل وعدم مشاركتها مع أي طرف آخر.</p>
+</section>
+<section class='section'>
+<div class='section-title'><span>عاشرًا</span><h2>سرية البيانات</h2></div>
+<p>يلتزم مقدم الخدمة بالحفاظ على سرية جميع البيانات والمستندات والتقارير وقواعد العمل الخاصة بشركة United Agri، وعدم مشاركتها أو استخدامها خارج نطاق تنفيذ المشروع.</p>
+</section>
+<section class='section'>
+<div class='section-title'><span>الحادي عشر</span><h2>شروط عامة</h2></div>
+<ul class='clean-list'>
+<li>يتم تثبيت نطاق العمل النهائي بعد مرحلة تحليل المتطلبات.</li>
+<li>أي طلبات إضافية خارج النطاق يتم الاتفاق على تكلفتها ومدة تنفيذها قبل البدء فيها.</li>
+<li>تأخر اعتماد المتطلبات أو توفير البيانات من طرف العميل قد يؤدي إلى مد مدة التنفيذ.</li>
+<li>يتم تسليم النظام على مراحل وليس دفعة واحدة.</li>
+<li>لا يتم اعتبار أي مرحلة مسلمة نهائيًا إلا بعد مراجعتها واعتمادها من الطرفين.</li>
+<li>صلاحية هذا العرض 15 يومًا من تاريخه.</li>
+</ul>
+</section>
+<section class='section finance-section'>
+<div class='section-title'><span>الثاني عشر</span><h2>العرض المالي وطريقة الدفع</h2></div>
+<p>تم وضع العرض المالي في نهاية المستند بعد شرح النطاق حتى تكون القيمة مفهومة في سياقها الصحيح.</p>
+<div class='amount-line struck'><span>إجمالي التقدير قبل الخصم</span><strong>1,135,000 جنيه</strong></div>
+<div class='amount-line discount'><span>خصم خاص على المشروع</span><strong>260,000 جنيه</strong></div>
+<div class='amount-line total'><span>الإجمالي النهائي بعد الخصم</span><strong>875,000 جنيه مصري</strong></div>
+<div class='comparison-card'>
+<h3>مقارنة سعرية مختصرة مع Farm Kit</h3>
+<p>حسب عرض Farm Kit المرفق، السعر الأساسي للبنود الظاهرة = 773,000 جنيه مصري قبل ضريبة القيمة المضافة. وبعد احتساب ضريبة قيمة مضافة بنسبة 14% يصبح الإجمالي التقريبي 881,220 جنيه مصري.</p>
+<div class='amount-line struck'><span>Farm Kit بعد احتساب VAT 14%</span><strong>881,220 جنيه</strong></div>
+<div class='amount-line total'><span>عرض United Agri الحالي</span><strong>875,000 جنيه</strong></div>
+<div class='amount-line discount'><span>فرق أقل لصالح United Agri</span><strong>6,220 جنيه</strong></div>
+<p>بجانب فرق السعر، هذا العرض يعطي United Agri نظامًا مخصصًا باسمها، مع بناء موديول الشراكات الزراعية حسب طريقة عملها، وتخصيص التقارير والصلاحيات بدل الاعتماد على منتج عام جاهز.</p>
+</div>
+<p>تقسيم السعر تقديريًا حسب الموديولات:</p>
+<ul class='clean-list'>
+<li>النظام الأساسي والصلاحيات وقاعدة البيانات: 75,000 جنيه</li>
+<li>الحسابات العامة: 180,000 جنيه</li>
+<li>المبيعات والمشتريات: 80,000 جنيه</li>
+<li>المخازن: 65,000 جنيه</li>
+<li>الزراعة والعمليات الفنية: 145,000 جنيه</li>
+<li>الشراكات الزراعية وتوزيع التكاليف والإيرادات: 70,000 جنيه</li>
+<li>محطة التعبئة والتشغيل والتتبع والباركود: 175,000 جنيه</li>
+<li>التصدير والشحن: 65,000 جنيه</li>
+<li>الموارد البشرية والمرتبات: 65,000 جنيه</li>
+<li>الأصول الثابتة: 45,000 جنيه</li>
+<li>الموازنات التقديرية: 40,000 جنيه</li>
+<li>تجهيز الربط مع الفاتورة الإلكترونية: 35,000 جنيه</li>
+<li>التقارير والتدريب والتشغيل التجريبي: 95,000 جنيه</li>
+</ul>
+<p class='mini-heading'>طريقة الدفع:</p>
+<ul class='clean-list'>
+<li>30% عند التعاقد وبدء مرحلة التحليل والتنفيذ: 262,500 جنيه</li>
+<li>20% عند اعتماد تحليل المتطلبات وتسليم التصميم العام للنظام: 175,000 جنيه</li>
+<li>20% عند تسليم موديولات الحسابات والمبيعات والمشتريات والمخازن: 175,000 جنيه</li>
+<li>15% عند تسليم موديولات الزراعة والشراكات ومحطة التعبئة والتصدير: 131,250 جنيه</li>
+<li>10% عند تسليم الموارد البشرية والأصول والموازنات والتقارير: 87,500 جنيه</li>
+<li>5% بعد التشغيل التجريبي واعتماد التسليم النهائي: 43,750 جنيه</li>
+</ul>
+</section>
+<section class='section'>
+<p>وتفضلوا بقبول فائق الاحترام والتقدير.</p>
+<div class='signature-row'><span>مقدم العرض:</span><b></b></div>
+<div class='signature-row'><span>التاريخ:</span><b></b></div>
+</section>
+
+      <div class="footer-note">هذا المستند عرض سعر مبدئي، ويثبت النطاق النهائي بعد مرحلة تحليل المتطلبات واعتماده من الطرفين.</div>
+    </div>
+  </main>
+</body>
+</html>

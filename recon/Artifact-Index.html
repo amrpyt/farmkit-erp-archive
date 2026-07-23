@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FarmKit Recon Artifact Index</title>
+  <style>
+    body{margin:0;background:#f6f7f4;color:#172019;font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+    header{padding:30px 38px;background:#fff;border-bottom:1px solid #d9dfd5}
+    main{padding:24px 38px;max-width:1300px;margin:auto}
+    h1{margin:0 0 8px;font-size:32px}p{color:#667066}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px}
+    .card{background:#fff;border:1px solid #d9dfd5;border-radius:8px;padding:16px;box-shadow:0 10px 28px rgba(25,35,25,.07)}
+    .stat{font-size:28px;font-weight:750;color:#2f7d44}.label{color:#667066}
+    table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d9dfd5}th,td{border-bottom:1px solid #e2e7de;padding:10px;text-align:right;vertical-align:top;font-size:13px}th{background:#e8ede5}
+    code{direction:ltr;unicode-bidi:isolate;background:#eef1ec;border:1px solid #d9dfd5;border-radius:5px;padding:1px 5px}
+    .ok{color:#2f7d44}.bad{color:#a33a2b}@media(max-width:900px){.grid{grid-template-columns:1fr}main,header{padding:20px}}
+  </style>
+</head>
+<body>
+  <header><h1>FarmKit Recon Artifact Index</h1><p>مدخل واحد لكل ملفات التخطيط والـ reverse engineering.</p></header>
+  <main>
+    <section class="grid">
+      <div class="card"><div class="stat">14</div><div class="label">Tracked artifacts</div></div>
+      <div class="card"><div class="stat">90</div><div class="label">Screenshots</div></div>
+      <div class="card"><div class="stat">14/14</div><div class="label">Files present</div></div>
+    </section>
+    <table>
+      <thead><tr><th>Status</th><th>Artifact</th><th>Purpose</th><th>Path</th><th>Bytes</th></tr></thead>
+      <tbody>
+        <tr><td class="ok">OK</td><td>Main dossier</td><td>Main human-facing reverse-engineering dossier.</td><td><a href="United-Agri-ERP-Rebuild-Dossier.html"><code>United-Agri-ERP-Rebuild-Dossier.html</code></a></td><td>294829</td></tr><tr><td class="ok">OK</td><td>Button/action inventory</td><td>Searchable map of every extracted button/control/action.</td><td><a href="Button-Action-Inventory.html"><code>Button-Action-Inventory.html</code></a></td><td>3397047</td></tr><tr><td class="ok">OK</td><td>Field/data inventory</td><td>Searchable map of every extracted field and inferred data role.</td><td><a href="Field-Data-Inventory.html"><code>Field-Data-Inventory.html</code></a></td><td>6285017</td></tr><tr><td class="ok">OK</td><td>Safe E2E trace pack</td><td>42 read-only cross-module E2E traces with screenshots and network summaries.</td><td><a href="Safe-E2E-Trace-Pack.html"><code>Safe-E2E-Trace-Pack.html</code></a></td><td>110933</td></tr><tr><td class="ok">OK</td><td>Workflow matrix</td><td>Per-module workflow coverage and DB proof gaps.</td><td><a href="E2E-Workflow-Matrix.html"><code>E2E-Workflow-Matrix.html</code></a></td><td>40449</td></tr><tr><td class="ok">OK</td><td>Rebuild roadmap</td><td>Future rebuild phases, dependencies, and acceptance criteria.</td><td><a href="Rebuild-Roadmap.html"><code>Rebuild-Roadmap.html</code></a></td><td>4796</td></tr><tr><td class="ok">OK</td><td>Module dependency map</td><td>Recommended module build order and dependency reasoning.</td><td><a href="Module-Dependency-Map.html"><code>Module-Dependency-Map.html</code></a></td><td>2609</td></tr><tr><td class="ok">OK</td><td>Menu inventory JSON</td><td>643 menu items across 11 modules.</td><td><a href="captures/menu.flat.json"><code>captures/menu.flat.json</code></a></td><td>198075</td></tr><tr><td class="ok">OK</td><td>Page inventory JSON</td><td>641 authenticated page captures.</td><td><a href="captures/page-map.http.json"><code>captures/page-map.http.json</code></a></td><td>5884744</td></tr><tr><td class="ok">OK</td><td>Button map JSON</td><td>6,757 controls/actions.</td><td><a href="captures/button-map.json"><code>captures/button-map.json</code></a></td><td>2780297</td></tr><tr><td class="ok">OK</td><td>Field map JSON</td><td>10,729 fields.</td><td><a href="captures/field-map.json"><code>captures/field-map.json</code></a></td><td>6950159</td></tr><tr><td class="ok">OK</td><td>Workflow traces JSON</td><td>DevTools workflow traces.</td><td><a href="captures/workflow-traces.json"><code>captures/workflow-traces.json</code></a></td><td>3043</td></tr><tr><td class="ok">OK</td><td>Safe E2E traces JSON</td><td>42 safe E2E traces.</td><td><a href="e2e-safe-traces/safe-e2e-traces.json"><code>e2e-safe-traces/safe-e2e-traces.json</code></a></td><td>231780</td></tr><tr><td class="ok">OK</td><td>State file</td><td>Resume/progress state for future continuation.</td><td><a href="../states.yaml"><code>../states.yaml</code></a></td><td>6469</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

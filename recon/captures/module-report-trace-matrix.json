@@ -1,0 +1,772 @@
+[
+  {
+    "moduleKey": "accounting",
+    "moduleLabel": "الحسابات",
+    "pageName": "كشف حساب بنك",
+    "path": "/Accounting/Reports/BankStatement.aspx",
+    "sourcePath": "/Accounting/Reports/BankStatement.aspx",
+    "title": "كشف حساب البنك",
+    "finalUrl": "http://194.163.172.42:7007/ReportViewer.aspx?RID=b4666f37-5c59-43ea-8271-ce499e6e1a8c",
+    "status": 200,
+    "pageType": "report",
+    "reportViewerRedirect": true,
+    "reportId": "b4666f37-5c59-43ea-8271-ce499e6e1a8c",
+    "showReport": {
+      "id": "cContent_btnShowReport",
+      "name": "ctl00$cContent$btnShowReport",
+      "value": "عرض التقرير"
+    },
+    "reportViewerConfigErrorSeen": true,
+    "filterHints": [
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "btnNoAction",
+        "name": "ctl00$btnNoAction",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl08_drpValue",
+        "name": "ctl00$cContent$ctl08$drpValue",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl11_txtDate",
+        "name": "ctl00$cContent$ctl11$txtDate",
+        "value": "01/07/2025",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl14_txtDate",
+        "name": "ctl00$cContent$ctl14$txtDate",
+        "value": "30/06/2026",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_btnShowReport",
+        "name": "ctl00$cContent$btnShowReport",
+        "value": "عرض التقرير",
+        "placeholder": ""
+      }
+    ],
+    "safeTraceScreenshot": "recon/e2e-safe-traces/screenshots/003-الحسابات-report-اجمالى-ارصدة-الا-شخاص-عملة.png",
+    "safeTracePath": "/Accounting/Reports/PersonalCodesBalanceCurrency.aspx",
+    "safeTraceTitle": "اجمالى ارصدة الأشخاص - عملة",
+    "liveValidated": false,
+    "liveScreenshots": [],
+    "liveNote": null,
+    "evidenceLevel": "authenticated_http_capture",
+    "note": "Authenticated capture shows report-style handoff into ReportViewer.aspx with RID."
+  },
+  {
+    "moduleKey": "agriculture",
+    "moduleLabel": "الزراعة",
+    "pageName": "سجل تعريف المزرعة",
+    "path": "/Agriculture/Reports/FarmInfo.aspx",
+    "sourcePath": "/Agriculture/Reports/FarmInfo.aspx",
+    "title": "سجل تعريف المزرعة",
+    "finalUrl": "http://194.163.172.42:7007/ReportViewer.aspx?RID=a1cbb799-16cb-4d57-a75a-52a056634bc8",
+    "status": 200,
+    "pageType": "report",
+    "reportViewerRedirect": true,
+    "reportId": "a1cbb799-16cb-4d57-a75a-52a056634bc8",
+    "showReport": null,
+    "reportViewerConfigErrorSeen": true,
+    "filterHints": [
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "btnNoAction",
+        "name": "ctl00$btnNoAction",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_btnPrint",
+        "name": "ctl00$cContent$btnPrint",
+        "value": "طباعة",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "ctl00_cContent_ReportViewer1_ctl05_ctl00_CurrentPage",
+        "name": "ctl00$cContent$ReportViewer1$ctl05$ctl00$CurrentPage",
+        "value": "",
+        "placeholder": ""
+      }
+    ],
+    "safeTraceScreenshot": "recon/e2e-safe-traces/screenshots/007-الزراعة-report-ا-نشاء-تقرير-استشارى.png",
+    "safeTracePath": "/Agriculture/Documents/ConsultantDocument.aspx",
+    "safeTraceTitle": "تقرير الاستشارى",
+    "liveValidated": false,
+    "liveScreenshots": [],
+    "liveNote": null,
+    "evidenceLevel": "authenticated_http_capture",
+    "note": "Authenticated capture shows report-style handoff into ReportViewer.aspx with RID."
+  },
+  {
+    "moduleKey": "inventory",
+    "moduleLabel": "المخازن",
+    "pageName": "أرصدة الأصناف بالمخازن",
+    "path": "/POS/Reports/ItemsBalance.aspx",
+    "sourcePath": "/POS/Reports/ItemsBalance.aspx",
+    "title": "أرصدة الأصناف بالمخازن",
+    "finalUrl": "http://194.163.172.42:7007/ReportViewer.aspx?RID=76eeb01f-6aea-42a0-b25e-4cbc366ffcdd",
+    "status": 200,
+    "pageType": "report",
+    "reportViewerRedirect": true,
+    "reportId": "76eeb01f-6aea-42a0-b25e-4cbc366ffcdd",
+    "showReport": {
+      "id": "cContent_btnShowReport",
+      "name": "ctl00$cContent$btnShowReport",
+      "value": "عرض التقرير"
+    },
+    "reportViewerConfigErrorSeen": false,
+    "filterHints": [
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "btnNoAction",
+        "name": "ctl00$btnNoAction",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl02_lstBoxValues",
+        "name": "ctl00$cContent$ctl02$lstBoxValues",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl05_lstItems",
+        "name": "ctl00$cContent$ctl05$lstItems",
+        "value": "",
+        "placeholder": "الكل"
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_ctl05_btnPopupResult",
+        "name": "ctl00$cContent$ctl05$btnPopupResult",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl08_drpValue",
+        "name": "ctl00$cContent$ctl08$drpValue",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl11_drpValue",
+        "name": "ctl00$cContent$ctl11$drpValue",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl14_txtDate",
+        "name": "ctl00$cContent$ctl14$txtDate",
+        "value": "07/06/2026",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_btnShowReport",
+        "name": "ctl00$cContent$btnShowReport",
+        "value": "عرض التقرير",
+        "placeholder": ""
+      }
+    ],
+    "safeTraceScreenshot": "recon/e2e-safe-traces/screenshots/015-المخازن-report-الا-صناف-المنصرفة.png",
+    "safeTracePath": "/POS/Reports/ItemsPicked.aspx",
+    "safeTraceTitle": "الأصناف المنصرفة",
+    "liveValidated": false,
+    "liveScreenshots": [],
+    "liveNote": null,
+    "evidenceLevel": "authenticated_http_capture",
+    "note": "Authenticated capture shows report-style handoff into ReportViewer.aspx with RID."
+  },
+  {
+    "moduleKey": "packing",
+    "moduleLabel": "التعبئة",
+    "pageName": "كشف حساب مورد تعبئة",
+    "path": "/Packing/Reports/PackhouseVendorStatement.aspx",
+    "sourcePath": "/Packing/Reports/PackhouseVendorStatement.aspx",
+    "title": "كشف حساب مورد تعبئة",
+    "finalUrl": "http://194.163.172.42:7007/ReportViewer.aspx?RID=b5167532-f2b9-4401-9f4f-b68aad85015c",
+    "status": 200,
+    "pageType": "report",
+    "reportViewerRedirect": true,
+    "reportId": "b5167532-f2b9-4401-9f4f-b68aad85015c",
+    "showReport": {
+      "id": "cContent_btnShowReport",
+      "name": "ctl00$cContent$btnShowReport",
+      "value": "عرض التقرير"
+    },
+    "reportViewerConfigErrorSeen": true,
+    "filterHints": [
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "btnNoAction",
+        "name": "ctl00$btnNoAction",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl02_lstItems",
+        "name": "ctl00$cContent$ctl02$lstItems",
+        "value": "",
+        "placeholder": "الكل"
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_ctl02_btnPopupResult",
+        "name": "ctl00$cContent$ctl02$btnPopupResult",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl05_txtDate",
+        "name": "ctl00$cContent$ctl05$txtDate",
+        "value": "01/07/2025",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl08_txtDate",
+        "name": "ctl00$cContent$ctl08$txtDate",
+        "value": "30/06/2026",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_btnShowReport",
+        "name": "ctl00$cContent$btnShowReport",
+        "value": "عرض التقرير",
+        "placeholder": ""
+      }
+    ],
+    "safeTraceScreenshot": "recon/e2e-safe-traces/screenshots/019-التعبي-ة-report-البالتات-المعاد-تدويرها.png",
+    "safeTracePath": "/Packing/Reports/ReproducedPallets.aspx",
+    "safeTraceTitle": "البالتات المعاد تدويرها",
+    "liveValidated": false,
+    "liveScreenshots": [],
+    "liveNote": null,
+    "evidenceLevel": "authenticated_http_capture",
+    "note": "Authenticated capture shows report-style handoff into ReportViewer.aspx with RID."
+  },
+  {
+    "moduleKey": "export",
+    "moduleLabel": "التصدير",
+    "pageName": "تفاصيل الشحنات",
+    "path": "/Export/Reports/ShipmentsDetails.aspx",
+    "sourcePath": "/Export/Reports/ShipmentsDetails.aspx",
+    "title": "تفاصيل الشحنات",
+    "finalUrl": "http://194.163.172.42:7007/ReportViewer.aspx?RID=ded873fb-dfc4-4adf-8eb5-a5b8019d68b5",
+    "status": 200,
+    "pageType": "report",
+    "reportViewerRedirect": true,
+    "reportId": "ded873fb-dfc4-4adf-8eb5-a5b8019d68b5",
+    "showReport": {
+      "id": "cContent_btnShowReport",
+      "name": "ctl00$cContent$btnShowReport",
+      "value": "عرض التقرير"
+    },
+    "reportViewerConfigErrorSeen": true,
+    "filterHints": [
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "btnNoAction",
+        "name": "ctl00$btnNoAction",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl11_txtDate",
+        "name": "ctl00$cContent$ctl11$txtDate",
+        "value": "01/07/2025",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl14_txtDate",
+        "name": "ctl00$cContent$ctl14$txtDate",
+        "value": "07/06/2026",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_btnShowReport",
+        "name": "ctl00$cContent$btnShowReport",
+        "value": "عرض التقرير",
+        "placeholder": ""
+      }
+    ],
+    "safeTraceScreenshot": "recon/e2e-safe-traces/screenshots/011-التصدير-report-تفاصيل-الشحنات.png",
+    "safeTracePath": "/Export/Reports/ShipmentsDetails.aspx",
+    "safeTraceTitle": "تفاصيل الشحنات",
+    "liveValidated": false,
+    "liveScreenshots": [],
+    "liveNote": null,
+    "evidenceLevel": "authenticated_http_capture",
+    "note": "Authenticated capture shows report-style handoff into ReportViewer.aspx with RID."
+  },
+  {
+    "moduleKey": "sales",
+    "moduleLabel": "المبيعات",
+    "pageName": "كشف حساب عميل",
+    "path": "/POS/Reports/CustomerStatement.aspx",
+    "sourcePath": "/POS/Reports/CustomerStatement.aspx",
+    "title": "كشف حساب عميل",
+    "finalUrl": "http://194.163.172.42:7007/ReportViewer.aspx?RID=6f3562cb-ed52-4937-9adc-8c36638839b9",
+    "status": 200,
+    "pageType": "report",
+    "reportViewerRedirect": true,
+    "reportId": "6f3562cb-ed52-4937-9adc-8c36638839b9",
+    "showReport": {
+      "id": "cContent_btnShowReport",
+      "name": "ctl00$cContent$btnShowReport",
+      "value": "عرض التقرير"
+    },
+    "reportViewerConfigErrorSeen": true,
+    "filterHints": [
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "btnNoAction",
+        "name": "ctl00$btnNoAction",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl08_drpValue",
+        "name": "ctl00$cContent$ctl08$drpValue",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl11_drpValue",
+        "name": "ctl00$cContent$ctl11$drpValue",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl14_txtDate",
+        "name": "ctl00$cContent$ctl14$txtDate",
+        "value": "01/07/2025",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl17_txtDate",
+        "name": "ctl00$cContent$ctl17$txtDate",
+        "value": "30/06/2026",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_btnShowReport",
+        "name": "ctl00$cContent$btnShowReport",
+        "value": "عرض التقرير",
+        "placeholder": ""
+      }
+    ],
+    "safeTraceScreenshot": "recon/e2e-safe-traces/screenshots/023-المبيعات-report-ا-جمالى-ا-رصدة-العملاء.png",
+    "safeTracePath": "/POS/Reports/CustomersBalance.aspx",
+    "safeTraceTitle": "إجمالى أرصدة العملاء",
+    "liveValidated": true,
+    "liveScreenshots": [
+      "recon/screenshots/079-customer-statement-page.png",
+      "recon/screenshots/080-customer-statement-reportviewer.png"
+    ],
+    "liveNote": "Live agent-browser trace confirmed current redirect to ReportViewer.aspx and current report viewer resource loading.",
+    "evidenceLevel": "live_plus_http_capture",
+    "note": "Authenticated capture shows report-style handoff into ReportViewer.aspx with RID."
+  },
+  {
+    "moduleKey": "purchases",
+    "moduleLabel": "المشتريات",
+    "pageName": "كشف حساب مورد",
+    "path": "/POS/Reports/VendorStatement.aspx",
+    "sourcePath": "/POS/Reports/VendorStatement.aspx",
+    "title": "كشف حساب مورد",
+    "finalUrl": "http://194.163.172.42:7007/ReportViewer.aspx?RID=5b9f9001-56b8-4497-93de-b79b9ebb6f5d",
+    "status": 200,
+    "pageType": "report",
+    "reportViewerRedirect": true,
+    "reportId": "5b9f9001-56b8-4497-93de-b79b9ebb6f5d",
+    "showReport": {
+      "id": "cContent_btnShowReport",
+      "name": "ctl00$cContent$btnShowReport",
+      "value": "عرض التقرير"
+    },
+    "reportViewerConfigErrorSeen": true,
+    "filterHints": [
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "btnNoAction",
+        "name": "ctl00$btnNoAction",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl05_lstBoxValues",
+        "name": "ctl00$cContent$ctl05$lstBoxValues",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl08_drpValue",
+        "name": "ctl00$cContent$ctl08$drpValue",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl11_drpValue",
+        "name": "ctl00$cContent$ctl11$drpValue",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl14_txtDate",
+        "name": "ctl00$cContent$ctl14$txtDate",
+        "value": "01/07/2025",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl17_txtDate",
+        "name": "ctl00$cContent$ctl17$txtDate",
+        "value": "30/06/2026",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_btnShowReport",
+        "name": "ctl00$cContent$btnShowReport",
+        "value": "عرض التقرير",
+        "placeholder": ""
+      }
+    ],
+    "safeTraceScreenshot": "recon/e2e-safe-traces/screenshots/027-المشتريات-report-ا-جمالى-ا-رصدة-الموردين.png",
+    "safeTracePath": "/POS/Reports/VendorsBalance.aspx",
+    "safeTraceTitle": "إجمالى أرصدة الموردين",
+    "liveValidated": false,
+    "liveScreenshots": [],
+    "liveNote": null,
+    "evidenceLevel": "authenticated_http_capture",
+    "note": "Authenticated capture shows report-style handoff into ReportViewer.aspx with RID."
+  },
+  {
+    "moduleKey": "hr",
+    "moduleLabel": "الموارد البشرية",
+    "pageName": "كشف المرتبات للبنك",
+    "path": "/Payroll/Reports/PayrollSheetBank.aspx",
+    "sourcePath": "/Payroll/Reports/PayrollSheetBank.aspx",
+    "title": "كشف المرتبات للبنك",
+    "finalUrl": "http://194.163.172.42:7007/ReportViewer.aspx?RID=f96c0b6b-faeb-47b5-b4d3-5da1b8e41cc6",
+    "status": 200,
+    "pageType": "report",
+    "reportViewerRedirect": true,
+    "reportId": "f96c0b6b-faeb-47b5-b4d3-5da1b8e41cc6",
+    "showReport": {
+      "id": "cContent_btnShowReport",
+      "name": "ctl00$cContent$btnShowReport",
+      "value": "عرض التقرير"
+    },
+    "reportViewerConfigErrorSeen": true,
+    "filterHints": [
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "btnNoAction",
+        "name": "ctl00$btnNoAction",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_btnShowReport",
+        "name": "ctl00$cContent$btnShowReport",
+        "value": "عرض التقرير",
+        "placeholder": ""
+      }
+    ],
+    "safeTraceScreenshot": "recon/e2e-safe-traces/screenshots/031-الموارد-البشرية-report-كشف-مرتبات-البنك.png",
+    "safeTracePath": "/Payroll/Reports/PayrollSheetBankAnnual.aspx",
+    "safeTraceTitle": "كشف مرتبات البنك من الملف السنوى",
+    "liveValidated": false,
+    "liveScreenshots": [],
+    "liveNote": null,
+    "evidenceLevel": "authenticated_http_capture",
+    "note": "Authenticated capture shows report-style handoff into ReportViewer.aspx with RID."
+  },
+  {
+    "moduleKey": "assets",
+    "moduleLabel": "الأصول",
+    "pageName": "كارت أصل",
+    "path": "/Assets/Reports/AssetCard.aspx",
+    "sourcePath": "/Assets/Reports/AssetCard.aspx",
+    "title": "كارت أصل",
+    "finalUrl": "http://194.163.172.42:7007/ReportViewer.aspx?RID=4142d588-6e6b-4d02-aa78-d260a2aa56f5",
+    "status": 200,
+    "pageType": "report",
+    "reportViewerRedirect": true,
+    "reportId": "4142d588-6e6b-4d02-aa78-d260a2aa56f5",
+    "showReport": {
+      "id": "cContent_btnShowReport",
+      "name": "ctl00$cContent$btnShowReport",
+      "value": "عرض التقرير"
+    },
+    "reportViewerConfigErrorSeen": true,
+    "filterHints": [
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "btnNoAction",
+        "name": "ctl00$btnNoAction",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl05_lstItems",
+        "name": "ctl00$cContent$ctl05$lstItems",
+        "value": "",
+        "placeholder": "الكل"
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_ctl05_btnPopupResult",
+        "name": "ctl00$cContent$ctl05$btnPopupResult",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl08_drpValue",
+        "name": "ctl00$cContent$ctl08$drpValue",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl11_txtDate",
+        "name": "ctl00$cContent$ctl11$txtDate",
+        "value": "01/07/2025",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl14_txtDate",
+        "name": "ctl00$cContent$ctl14$txtDate",
+        "value": "30/06/2026",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_btnShowReport",
+        "name": "ctl00$cContent$btnShowReport",
+        "value": "عرض التقرير",
+        "placeholder": ""
+      }
+    ],
+    "safeTraceScreenshot": "recon/e2e-safe-traces/screenshots/035-الا-صول-report-حركات-الا-صول-الثابتة.png",
+    "safeTracePath": "/Assets/Reports/AssetsTransactions.aspx",
+    "safeTraceTitle": "حركات الأصول",
+    "liveValidated": false,
+    "liveScreenshots": [],
+    "liveNote": null,
+    "evidenceLevel": "authenticated_http_capture",
+    "note": "Authenticated capture shows report-style handoff into ReportViewer.aspx with RID."
+  },
+  {
+    "moduleKey": "budgets",
+    "moduleLabel": "الموازنات",
+    "pageName": "انحرافات الموازنة",
+    "path": "/Budget/Reports/BudgetVariations.aspx",
+    "sourcePath": "/Budget/Reports/BudgetVariations.aspx",
+    "title": "انحرافات الموازنة",
+    "finalUrl": "http://194.163.172.42:7007/ReportViewer.aspx?RID=d6cd0902-54f5-4387-b402-fccde88074f3",
+    "status": 200,
+    "pageType": "report",
+    "reportViewerRedirect": true,
+    "reportId": "d6cd0902-54f5-4387-b402-fccde88074f3",
+    "showReport": {
+      "id": "cContent_btnShowReport",
+      "name": "ctl00$cContent$btnShowReport",
+      "value": "عرض التقرير"
+    },
+    "reportViewerConfigErrorSeen": false,
+    "filterHints": [
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "btnNoAction",
+        "name": "ctl00$btnNoAction",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "SELECT",
+        "type": "",
+        "id": "cContent_ctl05_lstItems",
+        "name": "ctl00$cContent$ctl05$lstItems",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_ctl05_btnPopupResult",
+        "name": "ctl00$cContent$ctl05$btnPopupResult",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "cContent_ctl08_txtValue",
+        "name": "ctl00$cContent$ctl08$txtValue",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_btnShowReport",
+        "name": "ctl00$cContent$btnShowReport",
+        "value": "عرض التقرير",
+        "placeholder": ""
+      }
+    ],
+    "safeTraceScreenshot": "recon/e2e-safe-traces/screenshots/039-الموازنات-report-انحرافات-كميات-الا-صناف-بمراكز-التكلفة.png",
+    "safeTracePath": "/Budget/Reports/StockBudgetItemsVSPicked.aspx",
+    "safeTraceTitle": "انحرافات كميات الأصناف بمراكز التكلفة",
+    "liveValidated": false,
+    "liveScreenshots": [],
+    "liveNote": null,
+    "evidenceLevel": "authenticated_http_capture",
+    "note": "Authenticated capture shows report-style handoff into ReportViewer.aspx with RID."
+  },
+  {
+    "moduleKey": "administration",
+    "moduleLabel": "الإعدادات",
+    "pageName": "التقارير الدورية",
+    "path": "/Administration/Company/ScheduledReports.aspx",
+    "sourcePath": "/Administration/Company/ScheduledReports.aspx",
+    "title": "التقارير الدورية",
+    "finalUrl": "http://194.163.172.42:7007/Administration/Company/ScheduledReports.aspx",
+    "status": 200,
+    "pageType": "report",
+    "reportViewerRedirect": false,
+    "reportId": null,
+    "showReport": null,
+    "reportViewerConfigErrorSeen": false,
+    "filterHints": [
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "btnNoAction",
+        "name": "ctl00$btnNoAction",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "submit",
+        "id": "cContent_qGrdArchiving_btnFilter",
+        "name": "ctl00$cContent$qGrdArchiving$btnFilter",
+        "value": "",
+        "placeholder": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "txtFromDate",
+        "name": "",
+        "value": "",
+        "placeholder": "من"
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "txtToDate",
+        "name": "",
+        "value": "",
+        "placeholder": "حتى"
+      }
+    ],
+    "safeTraceScreenshot": "recon/e2e-safe-traces/screenshots/041-الا-عدادات-report-التقارير-الدورية.png",
+    "safeTracePath": "/Administration/Company/ScheduledReports.aspx",
+    "safeTraceTitle": "التقارير الدورية",
+    "liveValidated": false,
+    "liveScreenshots": [],
+    "liveNote": null,
+    "evidenceLevel": "authenticated_http_capture",
+    "note": "Authenticated capture shows direct page render without ReportViewer redirect."
+  }
+]

@@ -1,0 +1,140 @@
+{
+  "doctype": "DocType",
+  "name": "Farm Revenue Entry",
+  "module": "United Agri MVP",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "allow_import": 1,
+  "allow_rename": 1,
+  "naming_rule": "Expression",
+  "autoname": "FRE-.YYYY.-.#####",
+  "title_field": "date",
+  "search_fields": "date",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "date",
+      "label": "Date",
+      "fieldtype": "Date",
+      "default": "Today",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "season",
+      "label": "Season",
+      "fieldtype": "Link",
+      "options": "Agriculture Season",
+      "reqd": 1,
+      "in_standard_filter": 1
+    },
+    {
+      "fieldname": "farm_plot",
+      "label": "Farm Plot",
+      "fieldtype": "Link",
+      "options": "Farm Plot",
+      "reqd": 1,
+      "in_list_view": 1,
+      "in_standard_filter": 1
+    },
+    {
+      "fieldname": "partner",
+      "label": "Partner",
+      "fieldtype": "Link",
+      "options": "Partner",
+      "read_only": 1
+    },
+    {
+      "fieldname": "sales_channel",
+      "label": "Sales Channel",
+      "fieldtype": "Select",
+      "options": "Arabic Carton\nEuropean Carton\nLocal Sale\nUnited Company Internal Sale\nOther",
+      "reqd": 1
+    },
+    {
+      "fieldname": "customer",
+      "label": "Customer",
+      "fieldtype": "Link",
+      "options": "Customer"
+    },
+    {
+      "fieldname": "variety",
+      "label": "Variety",
+      "fieldtype": "Select",
+      "options": "Festival\nSensation\nMixed\nOther",
+      "default": "Festival"
+    },
+    {
+      "fieldname": "quantity_kg",
+      "label": "Quantity KG",
+      "fieldtype": "Float",
+      "reqd": 1
+    },
+    {
+      "fieldname": "unit_price",
+      "label": "Unit Price",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "total_amount",
+      "label": "Total Amount",
+      "fieldtype": "Currency",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "company_percent",
+      "label": "Company Percent",
+      "fieldtype": "Percent",
+      "default": 50
+    },
+    {
+      "fieldname": "partner_percent",
+      "label": "Partner Percent",
+      "fieldtype": "Percent",
+      "default": 50
+    },
+    {
+      "fieldname": "company_share_amount",
+      "label": "Company Share Amount",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "partner_share_amount",
+      "label": "Partner Share Amount",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "price_status",
+      "label": "Price Status",
+      "fieldtype": "Select",
+      "options": "Final Price\nEstimated Price\nPending Final Price",
+      "default": "Final Price"
+    },
+    {
+      "fieldname": "notes",
+      "label": "Notes",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    }
+  ],
+  "actions": [],
+  "links": [],
+  "states": []
+}

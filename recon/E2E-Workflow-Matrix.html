@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FarmKit E2E Workflow Matrix</title>
+  <style>
+    body{margin:0;background:#f6f7f4;color:#172019;font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+    header{padding:28px 36px;background:#fff;border-bottom:1px solid #d9dfd5}
+    h1{margin:0 0 8px;font-size:30px} h2{margin:28px 0 12px}
+    p{margin:0;color:#667066}.wrap{padding:24px 36px;max-width:1420px;margin:auto}
+    .card{background:#fff;border:1px solid #d9dfd5;border-radius:8px;padding:16px;margin-bottom:16px;box-shadow:0 10px 28px rgba(25,35,25,.07)}
+    .meta{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.pill{border-radius:999px;padding:4px 9px;background:#e8f3e8;color:#2f7d44;border:1px solid #c9e2c7;font-size:12px}
+    table{width:100%;border-collapse:collapse;margin-top:10px} th,td{border-bottom:1px solid #e2e7de;padding:8px 10px;text-align:right;vertical-align:top;font-size:13px}
+    th{background:#e8ede5}.danger{color:#a33a2b}.warn{color:#966b20}.ok{color:#2f7d44}
+    code{direction:ltr;unicode-bidi:isolate;background:#eef1ec;border:1px solid #d9dfd5;border-radius:5px;padding:1px 5px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FarmKit E2E Workflow Matrix</h1>
+    <p>مصفوفة ما نعرفه وما يحتاج trace فعلي. لا تعتبر DB mutations مثبتة إلا بوجود workflow trace أو DB snapshot.</p>
+  </header>
+  <main class="wrap">
+    <section class="card">
+      <h2>الحسابات</h2>
+      <div class="meta">
+        <span class="pill">116 pages</span>
+        <span class="pill">2163 fields</span>
+        <span class="pill">858 possible writes</span>
+      </div>
+      <p><strong>Entity hints:</strong> JournalEntries, ExchangeEntry, CreateClosingJournal, CashPayments, CashReceipts, BoxBoxTransfers, BoxBankTransfers, CashTicket, CheckPayments, BankDeposit, BankBoxTransfers, BankBankTransfers, LetterOfGuarantee, BankTransfer, CurrenciesReevaluation, NotesReceivableReceipt, NotesReceivableTransfer, NotesReceivableCollection</p>
+      <table>
+        <thead><tr><th>Workflow</th><th>Evidence now</th><th>Status</th><th>Sample pages/actions</th><th>DB proof needed</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Create document / master record</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_safe_transaction_trace</td>
+            <td>انشاء قيد محـاسبى | إنشاء قيد تحويل عملة | إنشاء قيد الإقفال | انشاء صرف نقدية | انشاء تحصيل نقدية | انشاء تحويل نقدية بين الخزائن</td>
+            <td>Create sample record in controlled data, capture POST, verify created row/list/report effect.</td>
+          </tr><tr>
+            <td>Review/list existing documents</td>
+            <td>static_list_captured</td>
+            <td class="warn">mostly_read_trace_needed</td>
+            <td>القيود المحاسبية | قيود تحويل العملة | توزيع المصروفات الغير مباشرة | صرف النقدية | تحصيل النقدية | تحويل نقدية بين الخزائن</td>
+            <td>Open list, filter/search, open row detail, compare request params and rendered rows.</td>
+          </tr><tr>
+            <td>Report/filter/export/print</td>
+            <td>static_report_captured</td>
+            <td class="warn">read_trace_needed</td>
+            <td>دفتر استاذ | دفتر أستاذ - عملة | دفتر أستاذ - تفصيلى | دفتر أستاذ - تفصيلى - عملة | دفتر أستاذ (عام) | حركات مراكز التكلفة</td>
+            <td>Run filter and export/print where safe; record POST/query and output behavior.</td>
+          </tr><tr>
+            <td>Settings/master data</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_controlled_write_trace</td>
+            <td>دليل الحسابات | مراكز التكلفة | الاكواد الشخصية | الضرائب | ثوابت الحسابات | مجموعات الحسابات</td>
+            <td>Use disposable test value if allowed; otherwise document fields only.</td>
+          </tr><tr>
+            <td>Delete/cancel/post/approve</td>
+            <td>static_button_captured</td>
+            <td class="danger">danger_needs_explicit_approval_or_db_snapshot</td>
+            <td>إضافة البيانات @ /Accounting/Documents/JournalEntries.aspx | إضافة حساب @ /Accounting/Documents/JournalEntries.aspx | تسجيل خروج @ /Accounting/Documents/JournalEntries.aspx | تغيير كلمة المرور @ /Accounting/Documents/JournalEntries.aspx | English @ /Accounting/Documents/JournalEntries.aspx | إضافة الملفات @ /Accounting/Documents/JournalEntries.aspx | حفظ @ /Accounting/Documents/JournalEntries.aspx | جديد @ /Accounting/Documents/JournalEntries.aspx</td>
+            <td>Requires explicit permission, backup/sandbox, or direct DB snapshot before/after.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section><section class="card">
+      <h2>الزراعة</h2>
+      <div class="meta">
+        <span class="pill">82 pages</span>
+        <span class="pill">1331 fields</span>
+        <span class="pill">656 possible writes</span>
+      </div>
+      <p><strong>Entity hints:</strong> AgriOperationDocument, PesticideDocument, WateringDocument, AgriDailyPayroll, TestingCropDocument, SampleInspection, VermonahTrapsFollowing, FertilizingEquation, DiseasesAssessmentDocument, ConsultantDocument, AgriSortRecord, NurseryAgriculture, NurseryFollowing, PreHarvestCheck, HarvestingDocument, VarietyPlan, BlockFertilizationPlan, ListAgriOperationDocument</p>
+      <table>
+        <thead><tr><th>Workflow</th><th>Evidence now</th><th>Status</th><th>Sample pages/actions</th><th>DB proof needed</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Create document / master record</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_safe_transaction_trace</td>
+            <td>إنشاء مستند عملية زراعية | إنشاء أمر شغل مكافحة | إنشاء أمر شغل رى وتسميد | تسجيل عمالة المزرعة اليومية | إنشاء سجل تفتيش على محصول | إنشاء تحليل المبيدات</td>
+            <td>Create sample record in controlled data, capture POST, verify created row/list/report effect.</td>
+          </tr><tr>
+            <td>Review/list existing documents</td>
+            <td>static_list_captured</td>
+            <td class="warn">mostly_read_trace_needed</td>
+            <td>نتائج المعادلة السمادية | مستند عملية زراعية | أمر شغل مكافحة | أمر شغل رى وتسميد | تصفية العمالة اليومية | سجل التفتيش على المحصول</td>
+            <td>Open list, filter/search, open row detail, compare request params and rendered rows.</td>
+          </tr><tr>
+            <td>Report/filter/export/print</td>
+            <td>static_report_captured</td>
+            <td class="warn">read_trace_needed</td>
+            <td>إنشاء تقرير استشارى | تقرير استشارى | تاريخ حوشة الزراعى | سجل تعريف المزرعة | تقرير إجمالى المعاملات | مقارنة صرف الأصناف بين الزراعة والمخازن</td>
+            <td>Run filter and export/print where safe; record POST/query and output behavior.</td>
+          </tr><tr>
+            <td>Settings/master data</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_controlled_write_trace</td>
+            <td>إنشاء خطة صنف | القطع الزراعية | العمليات الزراعية | المراحل الفسيولوجية | المراحل الزراعية | الخدمات الزراعية</td>
+            <td>Use disposable test value if allowed; otherwise document fields only.</td>
+          </tr><tr>
+            <td>Delete/cancel/post/approve</td>
+            <td>static_button_captured</td>
+            <td class="danger">danger_needs_explicit_approval_or_db_snapshot</td>
+            <td>إضافة البيانات @ /Agriculture/Documents/AgriOperationDocument.aspx | طباعة الإجماليات @ /Agriculture/Documents/AgriOperationDocument.aspx | إضافة خدمة @ /Agriculture/Documents/AgriOperationDocument.aspx | إضافة بند @ /Agriculture/Documents/AgriOperationDocument.aspx | تسجيل خروج @ /Agriculture/Documents/AgriOperationDocument.aspx | تغيير كلمة المرور @ /Agriculture/Documents/AgriOperationDocument.aspx | English @ /Agriculture/Documents/AgriOperationDocument.aspx | حفظ @ /Agriculture/Documents/AgriOperationDocument.aspx</td>
+            <td>Requires explicit permission, backup/sandbox, or direct DB snapshot before/after.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section><section class="card">
+      <h2>المخازن</h2>
+      <div class="meta">
+        <span class="pill">60 pages</span>
+        <span class="pill">1016 fields</span>
+        <span class="pill">457 possible writes</span>
+      </div>
+      <p><strong>Entity hints:</strong> GoodsReceipt, PickingOrder, Stocktaking, StockAdjustment, ListGoodsReceipts, ListPickingOrders, ListStocktaking, ListStockAdjustments, ItemsList, ItemsGroups, Units, ItemsCategories, Sizes, ItemsStock, ItemsStockData, ItemsBarcode, Stores, StoreKeepers</p>
+      <table>
+        <thead><tr><th>Workflow</th><th>Evidence now</th><th>Status</th><th>Sample pages/actions</th><th>DB proof needed</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Create document / master record</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_safe_transaction_trace</td>
+            <td>إنشاء إذن اضافة | إنشاء إذن صرف | إنشاء مستند جرد المخزون | إنشاء تسوية مخزنية</td>
+            <td>Create sample record in controlled data, capture POST, verify created row/list/report effect.</td>
+          </tr><tr>
+            <td>Review/list existing documents</td>
+            <td>static_list_captured</td>
+            <td class="warn">mostly_read_trace_needed</td>
+            <td>إذون الإضافة | إذون الصرف | مستندات جرد المخزون | التسويات المخزنية | الاصناف</td>
+            <td>Open list, filter/search, open row detail, compare request params and rendered rows.</td>
+          </tr><tr>
+            <td>Report/filter/export/print</td>
+            <td>static_report_captured</td>
+            <td class="warn">read_trace_needed</td>
+            <td>أرصدة الأصناف بالمخازن | اجمالى أرصدة الأصناف بالمخازن | كارت حركة صنف (كمية) | كارت حركة صنف (بالقيمة) | كارت حركة صنف (رقم الشحنة) | قـائمة الأصنـاف</td>
+            <td>Run filter and export/print where safe; record POST/query and output behavior.</td>
+          </tr><tr>
+            <td>Settings/master data</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_controlled_write_trace</td>
+            <td>مجموعات الاصناف | وحدات القياس | تصنيفات الأصناف | الأحجام | الرصيد الافتتاحى للأصناف | البيانات المخزنية للأصناف</td>
+            <td>Use disposable test value if allowed; otherwise document fields only.</td>
+          </tr><tr>
+            <td>Delete/cancel/post/approve</td>
+            <td>static_button_captured</td>
+            <td class="danger">danger_needs_explicit_approval_or_db_snapshot</td>
+            <td>اضافة @ /POS/Documents/GoodsReceipt.aspx | إضافة البيانات @ /POS/Documents/GoodsReceipt.aspx | تسجيل خروج @ /POS/Documents/GoodsReceipt.aspx | تغيير كلمة المرور @ /POS/Documents/GoodsReceipt.aspx | English @ /POS/Documents/GoodsReceipt.aspx | إضافة الملفات @ /POS/Documents/GoodsReceipt.aspx | post_or_approve @ /POS/Documents/GoodsReceipt.aspx | حفظ @ /POS/Documents/GoodsReceipt.aspx</td>
+            <td>Requires explicit permission, backup/sandbox, or direct DB snapshot before/after.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section><section class="card">
+      <h2>التعبئة</h2>
+      <div class="meta">
+        <span class="pill">96 pages</span>
+        <span class="pill">1618 fields</span>
+        <span class="pill">621 possible writes</span>
+      </div>
+      <p><strong>Entity hints:</strong> RawItemsReceipt, RawDeliveryOrder, GateInquiry, ScaleNote, DistributeRawTransportationCost, ProductionOrder, SortRecord, ProductionOrderPicking, ProductionForOthers, Pallets, PalletsReceiptApproval, PalletCooling, ShippingPolicy, BulkUpdateRawItemsReceiptsPrice, BulkUpdateFarmRawItemsReceiptsPrice, PackhouseAttendance, PackhouseLaborDocument, ListRawItemsReceipt</p>
+      <table>
+        <thead><tr><th>Workflow</th><th>Evidence now</th><th>Status</th><th>Sample pages/actions</th><th>DB proof needed</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Create document / master record</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_safe_transaction_trace</td>
+            <td>استقبال و فحص الخام | إنشاء أمر توريد خام | إنشاء استعلام بوابة | إنشاء علم وزن | نوزيع تكلفة نقل الخام | أمر تشغيل</td>
+            <td>Create sample record in controlled data, capture POST, verify created row/list/report effect.</td>
+          </tr><tr>
+            <td>Review/list existing documents</td>
+            <td>static_list_captured</td>
+            <td class="warn">mostly_read_trace_needed</td>
+            <td>استقبال و فحص الخام | أوامر توريد الخام | استعلام بوابة | علم وزن | التشغيلات | سجل الفرزة</td>
+            <td>Open list, filter/search, open row detail, compare request params and rendered rows.</td>
+          </tr><tr>
+            <td>Report/filter/export/print</td>
+            <td>static_report_captured</td>
+            <td class="warn">read_trace_needed</td>
+            <td>تتبع استلامة | إجمالى استلامات الحوش | تفاصيل استلامات الحوش | الاستلامات اليومية بالأصناف | معدلات تشغيل الاستلامات | أسعار الاستلامات</td>
+            <td>Run filter and export/print where safe; record POST/query and output behavior.</td>
+          </tr><tr>
+            <td>Settings/master data</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_controlled_write_trace</td>
+            <td>عبوات استقبال الخام | صناديق الجمع | باليتات الجمع | خدمات استقبال الخام | مكونات الاصناف | المشرفون</td>
+            <td>Use disposable test value if allowed; otherwise document fields only.</td>
+          </tr><tr>
+            <td>Delete/cancel/post/approve</td>
+            <td>static_button_captured</td>
+            <td class="danger">danger_needs_explicit_approval_or_db_snapshot</td>
+            <td>إضافة البيانات @ /Packing/Documents/RawItemsReceipt.aspx | قراءة الوزن @ /Packing/Documents/RawItemsReceipt.aspx | + @ /Packing/Documents/RawItemsReceipt.aspx | قراءة الوزن @ /Packing/Documents/RawItemsReceipt.aspx | قراءة الوزن @ /Packing/Documents/RawItemsReceipt.aspx | طباعة استيكر @ /Packing/Documents/RawItemsReceipt.aspx | تسجيل خروج @ /Packing/Documents/RawItemsReceipt.aspx | تغيير كلمة المرور @ /Packing/Documents/RawItemsReceipt.aspx</td>
+            <td>Requires explicit permission, backup/sandbox, or direct DB snapshot before/after.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section><section class="card">
+      <h2>التصدير</h2>
+      <div class="meta">
+        <span class="pill">54 pages</span>
+        <span class="pill">797 fields</span>
+        <span class="pill">336 possible writes</span>
+      </div>
+      <p><strong>Entity hints:</strong> ShippingInvoice, CustomerOrder, PackingMaterialsAssignment, Shipment, ExportCertificate, ExportPlan, ListShippingInvoice, ListCustomerOrder, CertificatesPolicies, ListShipments, ListExportCertificate, ListExportPlan, Cartons, AgriPeriods, AgriPeriodItems, AgriPeriodCustomers, CustomerItems, CustomerCartons</p>
+      <table>
+        <thead><tr><th>Workflow</th><th>Evidence now</th><th>Status</th><th>Sample pages/actions</th><th>DB proof needed</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Create document / master record</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_safe_transaction_trace</td>
+            <td>إنشاء فاتورة شحن | إنشاء طلبية عميل | توجيه خامات الشحنات | إنشاء شحنة | إنشاء شهادة صادر | إنشاء خطة تصدير</td>
+            <td>Create sample record in controlled data, capture POST, verify created row/list/report effect.</td>
+          </tr><tr>
+            <td>Review/list existing documents</td>
+            <td>static_list_captured</td>
+            <td class="warn">mostly_read_trace_needed</td>
+            <td>فواتير الشحن | طلبيات العملاء | شهادات الصادر والبوالص | الشحنات | شهادات الصادر | خطط التصدير</td>
+            <td>Open list, filter/search, open row detail, compare request params and rendered rows.</td>
+          </tr><tr>
+            <td>Report/filter/export/print</td>
+            <td>static_report_captured</td>
+            <td class="warn">read_trace_needed</td>
+            <td>تقرير شحنات العملاء | تقرير شحنات العملاء بالأصناف | إجمالى الأوزان المصدرة للعملاء | إجمالى العبوات المصدرة للعملاء | تقرير شحنات العملاء بالبلاد | تقرير شحنات العملاء بالأصناف بالبلاد</td>
+            <td>Run filter and export/print where safe; record POST/query and output behavior.</td>
+          </tr><tr>
+            <td>Settings/master data</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_controlled_write_trace</td>
+            <td>العبوات | المواسم الزراعية | أصناف الموسم الزراعى | عملاء الموسم الزراعى | أصناف العملاء | عبوات العميل</td>
+            <td>Use disposable test value if allowed; otherwise document fields only.</td>
+          </tr><tr>
+            <td>Delete/cancel/post/approve</td>
+            <td>static_button_captured</td>
+            <td class="danger">danger_needs_explicit_approval_or_db_snapshot</td>
+            <td>إضافة البيانات @ /POS/Documents/ShippingInvoice.aspx | تسوية حساب العميل @ /POS/Documents/ShippingInvoice.aspx | اضافة كرتونة @ /POS/Documents/ShippingInvoice.aspx | انشاء فاتورة مبيعات @ /POS/Documents/ShippingInvoice.aspx | طباعة الحاويات @ /POS/Documents/ShippingInvoice.aspx | تسجيل خروج @ /POS/Documents/ShippingInvoice.aspx | تغيير كلمة المرور @ /POS/Documents/ShippingInvoice.aspx | English @ /POS/Documents/ShippingInvoice.aspx</td>
+            <td>Requires explicit permission, backup/sandbox, or direct DB snapshot before/after.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section><section class="card">
+      <h2>المبيعات</h2>
+      <div class="meta">
+        <span class="pill">69 pages</span>
+        <span class="pill">1452 fields</span>
+        <span class="pill">452 possible writes</span>
+      </div>
+      <p><strong>Entity hints:</strong> Quotation, SalesOrder, SalesInvoice, SalesReturn, CreditNote, ListQuotation, ListSalesOrder, ListSalesInvoice, ListSalesReturn, ListCreditNote, ListCustomers, CustomerTypes, Supermarkets, Salesmen, SalesMethods, ListPriceLists, ItemsPrices, SalesExpenses</p>
+      <table>
+        <thead><tr><th>Workflow</th><th>Evidence now</th><th>Status</th><th>Sample pages/actions</th><th>DB proof needed</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Create document / master record</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_safe_transaction_trace</td>
+            <td>إنشاء أمر بيع | إنشاء فاتورة مبيعات | إنشاء مردودة مبيعات | انشاء تسوية حساب عميل</td>
+            <td>Create sample record in controlled data, capture POST, verify created row/list/report effect.</td>
+          </tr><tr>
+            <td>Review/list existing documents</td>
+            <td>static_list_captured</td>
+            <td class="warn">mostly_read_trace_needed</td>
+            <td>إنشاء عرض أسعار | عروض الأسعار | أوامر البيع | فواتير المبيعات | مردودات المبيعات | تسويات حساب العملاء</td>
+            <td>Open list, filter/search, open row detail, compare request params and rendered rows.</td>
+          </tr><tr>
+            <td>Report/filter/export/print</td>
+            <td>static_report_captured</td>
+            <td class="warn">read_trace_needed</td>
+            <td>كشف حساب عميل | كشف حساب عميل بالعملة | كشف حساب عميل بترتيب الفواتير - عملة | كشف حساب عميل بصافى الفواتير - عملة | إجمالى أرصدة العملاء | مبيعات العملاء من الأصناف</td>
+            <td>Run filter and export/print where safe; record POST/query and output behavior.</td>
+          </tr><tr>
+            <td>Settings/master data</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_controlled_write_trace</td>
+            <td>أنواع العملاء | السوبرماركت | البائعون | طرق البيع | أسعار الأصناف | خصومات المبيعات</td>
+            <td>Use disposable test value if allowed; otherwise document fields only.</td>
+          </tr><tr>
+            <td>Delete/cancel/post/approve</td>
+            <td>static_button_captured</td>
+            <td class="danger">danger_needs_explicit_approval_or_db_snapshot</td>
+            <td>إضافة البيانات @ /POS/Documents/Quotation.aspx | تسجيل خروج @ /POS/Documents/Quotation.aspx | تغيير كلمة المرور @ /POS/Documents/Quotation.aspx | English @ /POS/Documents/Quotation.aspx | حفظ @ /POS/Documents/Quotation.aspx | جديد @ /POS/Documents/Quotation.aspx | ترحيل @ /POS/Documents/Quotation.aspx | حذف @ /POS/Documents/Quotation.aspx</td>
+            <td>Requires explicit permission, backup/sandbox, or direct DB snapshot before/after.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section><section class="card">
+      <h2>المشتريات</h2>
+      <div class="meta">
+        <span class="pill">47 pages</span>
+        <span class="pill">901 fields</span>
+        <span class="pill">352 possible writes</span>
+      </div>
+      <p><strong>Entity hints:</strong> PurchaseRequest, RequestForQuotation, VendorQuotation, PurchaseCommittee, PurchaseRequisition, PurchaseInvoice, PurchaseReturn, VendorAdjustment, TaxNote, ListPurchaseRequests, ListRequestForQuotations, ListVendorQuotations, ListPurchaseCommittee, ListPurchaseRequisitions, ListPurchaseInvoice, ListPurchaseReturn, ListVendorAdjustment, ListTaxNote</p>
+      <table>
+        <thead><tr><th>Workflow</th><th>Evidence now</th><th>Status</th><th>Sample pages/actions</th><th>DB proof needed</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Create document / master record</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_safe_transaction_trace</td>
+            <td>إنشاء طلب شراء | إنشاء لجنة شراء | إنشاء أمر توريد | إنشاء فاتورة مشتريات | إنشاء مردودة مشتريات | إنشاء تسوية حساب مورد</td>
+            <td>Create sample record in controlled data, capture POST, verify created row/list/report effect.</td>
+          </tr><tr>
+            <td>Review/list existing documents</td>
+            <td>static_list_captured</td>
+            <td class="warn">mostly_read_trace_needed</td>
+            <td>إنشاء طلب عرض أسعار | إنشاء عرض أسعار من مورد | طلبات الشراء | طلبات عروض الأسعار | عروض أسعار من مورد | لجان الشراء</td>
+            <td>Open list, filter/search, open row detail, compare request params and rendered rows.</td>
+          </tr><tr>
+            <td>Report/filter/export/print</td>
+            <td>static_report_captured</td>
+            <td class="warn">read_trace_needed</td>
+            <td>كشف حساب مورد | كشف حساب مورد بالعملة | بيان حركة مورد | إجمالى أرصدة الموردين | مشتريات مورد من الأصناف | إجمالى مشتريات مورد</td>
+            <td>Run filter and export/print where safe; record POST/query and output behavior.</td>
+          </tr><tr>
+            <td>Settings/master data</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_controlled_write_trace</td>
+            <td>أنواع الموردين | مصروفات المشتريات | مندوبين الشراء | حالات أوامر التوريد</td>
+            <td>Use disposable test value if allowed; otherwise document fields only.</td>
+          </tr><tr>
+            <td>Delete/cancel/post/approve</td>
+            <td>static_button_captured</td>
+            <td class="danger">danger_needs_explicit_approval_or_db_snapshot</td>
+            <td>إضافة البيانات @ /POS/Documents/PurchaseRequest.aspx | تسجيل خروج @ /POS/Documents/PurchaseRequest.aspx | تغيير كلمة المرور @ /POS/Documents/PurchaseRequest.aspx | English @ /POS/Documents/PurchaseRequest.aspx | حفظ @ /POS/Documents/PurchaseRequest.aspx | جديد @ /POS/Documents/PurchaseRequest.aspx | ترحيل @ /POS/Documents/PurchaseRequest.aspx | حذف @ /POS/Documents/PurchaseRequest.aspx</td>
+            <td>Requires explicit permission, backup/sandbox, or direct DB snapshot before/after.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section><section class="card">
+      <h2>الموارد البشرية</h2>
+      <div class="meta">
+        <span class="pill">70 pages</span>
+        <span class="pill">833 fields</span>
+        <span class="pill">371 possible writes</span>
+      </div>
+      <p><strong>Entity hints:</strong> RewardsIncentives, DiscountsSanctions, Loans, Training, RegularMeeting, Vacation, Employees, GeneratePayroll, PostPayroll, BranchesManPower.aspx?ID=1, EmployeesAttendance.aspx?ID=0, ListRewardsIncentives, ListDiscountsSanctions, ListLoans, ListTraining, ListRegularMeetings, ListVacations, EmployeesList</p>
+      <table>
+        <thead><tr><th>Workflow</th><th>Evidence now</th><th>Status</th><th>Sample pages/actions</th><th>DB proof needed</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Create document / master record</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_safe_transaction_trace</td>
+            <td>إنشاء مكافآت وحوافز | إنشاء خصومات وجزاءات | إنشاء سلف | إنشاء دورة تدريبة | إنشاء اجتماع دورى | إنشاء أجازة</td>
+            <td>Create sample record in controlled data, capture POST, verify created row/list/report effect.</td>
+          </tr><tr>
+            <td>Review/list existing documents</td>
+            <td>static_list_captured</td>
+            <td class="warn">mostly_read_trace_needed</td>
+            <td>المكافآت والحوافز | الخصومات والجزاءات | متابعة السلف | الدورات التدريبية | الاجتماعات الدورية | الأجازات</td>
+            <td>Open list, filter/search, open row detail, compare request params and rendered rows.</td>
+          </tr><tr>
+            <td>Report/filter/export/print</td>
+            <td>static_report_captured</td>
+            <td class="warn">read_trace_needed</td>
+            <td>الموظفين حسب الوظائف | الموظفين العاملين أكثر من فترة | تواريخ إنتهاء تحقيق الشخصية | شهادات الموظفين | وثائق التعيين المتاحة | الموظفين المعينين خلال فترة</td>
+            <td>Run filter and export/print where safe; record POST/query and output behavior.</td>
+          </tr><tr>
+            <td>Settings/master data</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_controlled_write_trace</td>
+            <td>إنشاء بيانات الموظفين | حساب المرتبات لجميع الموظفين | ترحيل المرتبات للملف السنوى | الوظائف المطلوبة بالفروع | تسجيل حضور الموظفين | متغيرات الموظفين الشهرية</td>
+            <td>Use disposable test value if allowed; otherwise document fields only.</td>
+          </tr><tr>
+            <td>Delete/cancel/post/approve</td>
+            <td>static_button_captured</td>
+            <td class="danger">danger_needs_explicit_approval_or_db_snapshot</td>
+            <td>إضافة البيانات @ /Payroll/Documents/DiscountsSanctions.aspx | تسجيل خروج @ /Payroll/Documents/DiscountsSanctions.aspx | تغيير كلمة المرور @ /Payroll/Documents/DiscountsSanctions.aspx | English @ /Payroll/Documents/DiscountsSanctions.aspx | حفظ @ /Payroll/Documents/DiscountsSanctions.aspx | جديد @ /Payroll/Documents/DiscountsSanctions.aspx | ترحيل @ /Payroll/Documents/DiscountsSanctions.aspx | حذف @ /Payroll/Documents/DiscountsSanctions.aspx</td>
+            <td>Requires explicit permission, backup/sandbox, or direct DB snapshot before/after.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section><section class="card">
+      <h2>الأصول</h2>
+      <div class="meta">
+        <span class="pill">21 pages</span>
+        <span class="pill">266 fields</span>
+        <span class="pill">129 possible writes</span>
+      </div>
+      <p><strong>Entity hints:</strong> AssetsOut, AssetsIn, AssetsStocktaking, AssetsMaintenance, AssetsDepreciation, ListAssetsOut, ListAssetsIn, ListAssetsStocktaking, ListAssetsMaintenance, ListAssetsDepreciation, AssetsGroups, FixedAssetsList, ListMaintenanceStandards, AssetsTransactions, AssetCard, PersonalCodesAssets, AssetsLicenseExpiry, AssetsRequiredMaintenance</p>
+      <table>
+        <thead><tr><th>Workflow</th><th>Evidence now</th><th>Status</th><th>Sample pages/actions</th><th>DB proof needed</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Create document / master record</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_safe_transaction_trace</td>
+            <td>تسجيل خروج أصول ثابتة | تسجيل دخول أصول ثابتة | تسجيل جرد الأصول الثابتة | اهلاك الاصول الثابتة</td>
+            <td>Create sample record in controlled data, capture POST, verify created row/list/report effect.</td>
+          </tr><tr>
+            <td>Review/list existing documents</td>
+            <td>static_list_captured</td>
+            <td class="warn">mostly_read_trace_needed</td>
+            <td>خروج أصول ثابتة | دخول أصول ثابتة | جرد الأصول الثابتة | صيانة أصول ثابتة | اهلاك الاصول الثابتة | الأصول الثابتة</td>
+            <td>Open list, filter/search, open row detail, compare request params and rendered rows.</td>
+          </tr><tr>
+            <td>Report/filter/export/print</td>
+            <td>static_report_captured</td>
+            <td class="warn">read_trace_needed</td>
+            <td>قائمة الأصول | حركات الأصول الثابتة | كارت أصل | الأصول الثابتة على كود شخصى | تواريخ انتهاء التراخيص | الصيانة المطلوبة للأصول</td>
+            <td>Run filter and export/print where safe; record POST/query and output behavior.</td>
+          </tr><tr>
+            <td>Settings/master data</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_controlled_write_trace</td>
+            <td>تسجيل صيانة أصول ثابتة | مجموعات الأصول الثابتة</td>
+            <td>Use disposable test value if allowed; otherwise document fields only.</td>
+          </tr><tr>
+            <td>Delete/cancel/post/approve</td>
+            <td>static_button_captured</td>
+            <td class="danger">danger_needs_explicit_approval_or_db_snapshot</td>
+            <td>إضافة الاختيار @ /Assets/Documents/AssetsOut.aspx | إضافة البيانات @ /Assets/Documents/AssetsOut.aspx | تسجيل خروج @ /Assets/Documents/AssetsOut.aspx | تغيير كلمة المرور @ /Assets/Documents/AssetsOut.aspx | English @ /Assets/Documents/AssetsOut.aspx | إضافة الملفات @ /Assets/Documents/AssetsOut.aspx | حفظ @ /Assets/Documents/AssetsOut.aspx | جديد @ /Assets/Documents/AssetsOut.aspx</td>
+            <td>Requires explicit permission, backup/sandbox, or direct DB snapshot before/after.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section><section class="card">
+      <h2>الموازنات</h2>
+      <div class="meta">
+        <span class="pill">13 pages</span>
+        <span class="pill">274 fields</span>
+        <span class="pill">89 possible writes</span>
+      </div>
+      <p><strong>Entity hints:</strong> BudgetEntries, StockBudget, ListBudgetEntries, ListStockBudgets, BudgetVariations, MonthlyVariationsPerAccounts, MonthlyVariationAccounts, MonthlyVariationAccountsCostCenters, MonthlyVariationCostCentersAccounts, CostCentersVariations, CostCentersAccountsVariations, StockBudgetRequestedItems, StockBudgetItemsVSPicked</p>
+      <table>
+        <thead><tr><th>Workflow</th><th>Evidence now</th><th>Status</th><th>Sample pages/actions</th><th>DB proof needed</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Create document / master record</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_safe_transaction_trace</td>
+            <td>انشاء قيد موازنة | إنشاء موازنة مخازن</td>
+            <td>Create sample record in controlled data, capture POST, verify created row/list/report effect.</td>
+          </tr><tr>
+            <td>Review/list existing documents</td>
+            <td>static_list_captured</td>
+            <td class="warn">mostly_read_trace_needed</td>
+            <td>قيود الموازنة | موازنات المخازن</td>
+            <td>Open list, filter/search, open row detail, compare request params and rendered rows.</td>
+          </tr><tr>
+            <td>Report/filter/export/print</td>
+            <td>static_report_captured</td>
+            <td class="warn">read_trace_needed</td>
+            <td>انحرافات الموازنة | إنحرافات الحسابات خلال الشهور | إنحرافات الشهور بالحسابات | إنحرافات الحسابات بمراكز التكلفة خلال الشهور | إنحرافات مراكز التكلفة بالحسابات خلال الشهور | إنحرافات مراكز التكلفة</td>
+            <td>Run filter and export/print where safe; record POST/query and output behavior.</td>
+          </tr><tr>
+            <td>Settings/master data</td>
+            <td>missing_or_not_applicable</td>
+            <td class="ok">not_found</td>
+            <td></td>
+            <td>Use disposable test value if allowed; otherwise document fields only.</td>
+          </tr><tr>
+            <td>Delete/cancel/post/approve</td>
+            <td>static_button_captured</td>
+            <td class="danger">danger_needs_explicit_approval_or_db_snapshot</td>
+            <td>delete @ /Budget/Documents/BudgetEntries.aspx | delete @ /Budget/Documents/BudgetEntries.aspx | إضافة بند @ /Budget/Documents/BudgetEntries.aspx | توزيع @ /Budget/Documents/BudgetEntries.aspx | إضافة البيانات @ /Budget/Documents/BudgetEntries.aspx | تسجيل خروج @ /Budget/Documents/BudgetEntries.aspx | تغيير كلمة المرور @ /Budget/Documents/BudgetEntries.aspx | English @ /Budget/Documents/BudgetEntries.aspx</td>
+            <td>Requires explicit permission, backup/sandbox, or direct DB snapshot before/after.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section><section class="card">
+      <h2>الإعدادات</h2>
+      <div class="meta">
+        <span class="pill">14 pages</span>
+        <span class="pill">80 fields</span>
+        <span class="pill">121 possible writes</span>
+      </div>
+      <p><strong>Entity hints:</strong> CompanyData, Branches, ScheduledReports, ListArchiving, Countries, GeographicalDistribution, AccountsPeriods, Currencies, DocumentsSerial, UnPostDocument, DocumentDelete, PostBulkDocuments, Users, Levels</p>
+      <table>
+        <thead><tr><th>Workflow</th><th>Evidence now</th><th>Status</th><th>Sample pages/actions</th><th>DB proof needed</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Create document / master record</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_safe_transaction_trace</td>
+            <td>العملات | مسلسلات المستندات | إلغاء ترحيل مستند | حذف مستند بشكل تام | ترحيل مستندات مجمعة</td>
+            <td>Create sample record in controlled data, capture POST, verify created row/list/report effect.</td>
+          </tr><tr>
+            <td>Review/list existing documents</td>
+            <td>static_list_captured</td>
+            <td class="warn">mostly_read_trace_needed</td>
+            <td>الأرشيف</td>
+            <td>Open list, filter/search, open row detail, compare request params and rendered rows.</td>
+          </tr><tr>
+            <td>Report/filter/export/print</td>
+            <td>static_report_captured</td>
+            <td class="warn">read_trace_needed</td>
+            <td>التقارير الدورية</td>
+            <td>Run filter and export/print where safe; record POST/query and output behavior.</td>
+          </tr><tr>
+            <td>Settings/master data</td>
+            <td>static_form_captured</td>
+            <td class="ok">needs_controlled_write_trace</td>
+            <td>بيانات الشركة | الفترات المحاسبية | المستخدمون | مستويات الاستخدام</td>
+            <td>Use disposable test value if allowed; otherwise document fields only.</td>
+          </tr><tr>
+            <td>Delete/cancel/post/approve</td>
+            <td>static_button_captured</td>
+            <td class="danger">danger_needs_explicit_approval_or_db_snapshot</td>
+            <td>حفظ @ /Administration/Company/CompanyData.aspx | تسجيل خروج @ /Administration/Company/CompanyData.aspx | تغيير كلمة المرور @ /Administration/Company/CompanyData.aspx | English @ /Administration/Company/CompanyData.aspx | تسجيل خروج @ /Administration/Company/Branches.aspx | تغيير كلمة المرور @ /Administration/Company/Branches.aspx | English @ /Administration/Company/Branches.aspx | إضافة فرع جديد @ /Administration/Company/Branches.aspx</td>
+            <td>Requires explicit permission, backup/sandbox, or direct DB snapshot before/after.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

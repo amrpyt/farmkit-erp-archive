@@ -1,0 +1,1322 @@
+[
+  {
+    "module": "الحسابات",
+    "pages": 116,
+    "menuItems": 116,
+    "fieldCount": 2163,
+    "writeControls": 858,
+    "readControls": 469,
+    "pageTypes": {
+      "create_document": 19,
+      "document": 1,
+      "review_or_list": 22,
+      "master_data_or_settings": 11,
+      "report": 63
+    },
+    "entityHints": [
+      "JournalEntries",
+      "ExchangeEntry",
+      "CreateClosingJournal",
+      "CashPayments",
+      "CashReceipts",
+      "BoxBoxTransfers",
+      "BoxBankTransfers",
+      "CashTicket",
+      "CheckPayments",
+      "BankDeposit",
+      "BankBoxTransfers",
+      "BankBankTransfers",
+      "LetterOfGuarantee",
+      "BankTransfer",
+      "CurrenciesReevaluation",
+      "NotesReceivableReceipt",
+      "NotesReceivableTransfer",
+      "NotesReceivableCollection",
+      "NotesReceivableReturn",
+      "NotesReceivableEndorsement",
+      "ListJournalEntries",
+      "ListExchangeEntry",
+      "DistributeIndirectExpenses",
+      "ListCashPayments",
+      "ListCashReceipts",
+      "ListBoxBoxTransfers",
+      "ListBoxBankTransfers",
+      "ListCashTickets",
+      "ListCheckPayments",
+      "ListBankDeposits",
+      "ListBankBoxTransfers",
+      "ListBankBankTransfers",
+      "ListLetterOfGuarantee",
+      "ListBankTransfers",
+      "NotesPayable",
+      "ListNotesReceivableReceipt",
+      "ListNotesReceivableTransfer",
+      "ListNotesReceivableCollection",
+      "ListNotesReceivableReturn",
+      "ListNotesReceivableEndorsement"
+    ],
+    "workflowNeeds": [
+      {
+        "workflow": "Create document / master record",
+        "evidence": "static_form_captured",
+        "status": "needs_safe_transaction_trace",
+        "samplePages": [
+          "انشاء قيد محـاسبى",
+          "إنشاء قيد تحويل عملة",
+          "إنشاء قيد الإقفال",
+          "انشاء صرف نقدية",
+          "انشاء تحصيل نقدية",
+          "انشاء تحويل نقدية بين الخزائن"
+        ],
+        "dbProofNeeded": "Create sample record in controlled data, capture POST, verify created row/list/report effect."
+      },
+      {
+        "workflow": "Review/list existing documents",
+        "evidence": "static_list_captured",
+        "status": "mostly_read_trace_needed",
+        "samplePages": [
+          "القيود المحاسبية",
+          "قيود تحويل العملة",
+          "توزيع المصروفات الغير مباشرة",
+          "صرف النقدية",
+          "تحصيل النقدية",
+          "تحويل نقدية بين الخزائن"
+        ],
+        "dbProofNeeded": "Open list, filter/search, open row detail, compare request params and rendered rows."
+      },
+      {
+        "workflow": "Report/filter/export/print",
+        "evidence": "static_report_captured",
+        "status": "read_trace_needed",
+        "samplePages": [
+          "دفتر استاذ",
+          "دفتر أستاذ - عملة",
+          "دفتر أستاذ - تفصيلى",
+          "دفتر أستاذ - تفصيلى - عملة",
+          "دفتر أستاذ (عام)",
+          "حركات مراكز التكلفة"
+        ],
+        "dbProofNeeded": "Run filter and export/print where safe; record POST/query and output behavior."
+      },
+      {
+        "workflow": "Settings/master data",
+        "evidence": "static_form_captured",
+        "status": "needs_controlled_write_trace",
+        "samplePages": [
+          "دليل الحسابات",
+          "مراكز التكلفة",
+          "الاكواد الشخصية",
+          "الضرائب",
+          "ثوابت الحسابات",
+          "مجموعات الحسابات"
+        ],
+        "dbProofNeeded": "Use disposable test value if allowed; otherwise document fields only."
+      },
+      {
+        "workflow": "Delete/cancel/post/approve",
+        "evidence": "static_button_captured",
+        "status": "danger_needs_explicit_approval_or_db_snapshot",
+        "samplePages": [
+          "إضافة البيانات @ /Accounting/Documents/JournalEntries.aspx",
+          "إضافة حساب @ /Accounting/Documents/JournalEntries.aspx",
+          "تسجيل خروج @ /Accounting/Documents/JournalEntries.aspx",
+          "تغيير كلمة المرور @ /Accounting/Documents/JournalEntries.aspx",
+          "English @ /Accounting/Documents/JournalEntries.aspx",
+          "إضافة الملفات @ /Accounting/Documents/JournalEntries.aspx",
+          "حفظ @ /Accounting/Documents/JournalEntries.aspx",
+          "جديد @ /Accounting/Documents/JournalEntries.aspx"
+        ],
+        "dbProofNeeded": "Requires explicit permission, backup/sandbox, or direct DB snapshot before/after."
+      }
+    ]
+  },
+  {
+    "module": "الزراعة",
+    "pages": 82,
+    "menuItems": 83,
+    "fieldCount": 1331,
+    "writeControls": 656,
+    "readControls": 330,
+    "pageTypes": {
+      "create_document": 14,
+      "review_or_list": 18,
+      "report": 36,
+      "master_data_or_settings": 14
+    },
+    "entityHints": [
+      "AgriOperationDocument",
+      "PesticideDocument",
+      "WateringDocument",
+      "AgriDailyPayroll",
+      "TestingCropDocument",
+      "SampleInspection",
+      "VermonahTrapsFollowing",
+      "FertilizingEquation",
+      "DiseasesAssessmentDocument",
+      "ConsultantDocument",
+      "AgriSortRecord",
+      "NurseryAgriculture",
+      "NurseryFollowing",
+      "PreHarvestCheck",
+      "HarvestingDocument",
+      "VarietyPlan",
+      "BlockFertilizationPlan",
+      "ListAgriOperationDocument",
+      "ListPesticideDocument",
+      "ListWateringDocument",
+      "AgriDailyPayrollPayment",
+      "ListTestingCropDocument",
+      "ListSampleInspections",
+      "ListVermonahTrapsFollowing",
+      "ListDiseasesAssessmentDocument",
+      "ListConsultantDocument",
+      "ListAgriSortRecord",
+      "ListNurseryAgriculture",
+      "ListNurseryFollowing",
+      "ListPreHarvestChecks",
+      "ListHarvestingDocuments",
+      "ListVarietyPlan",
+      "Blocks",
+      "Operations",
+      "PhysiologicalStages",
+      "AgriStages",
+      "AgriServices",
+      "AgriPeriods",
+      "Consultants",
+      "AgriSupervisors"
+    ],
+    "workflowNeeds": [
+      {
+        "workflow": "Create document / master record",
+        "evidence": "static_form_captured",
+        "status": "needs_safe_transaction_trace",
+        "samplePages": [
+          "إنشاء مستند عملية زراعية",
+          "إنشاء أمر شغل مكافحة",
+          "إنشاء أمر شغل رى وتسميد",
+          "تسجيل عمالة المزرعة اليومية",
+          "إنشاء سجل تفتيش على محصول",
+          "إنشاء تحليل المبيدات"
+        ],
+        "dbProofNeeded": "Create sample record in controlled data, capture POST, verify created row/list/report effect."
+      },
+      {
+        "workflow": "Review/list existing documents",
+        "evidence": "static_list_captured",
+        "status": "mostly_read_trace_needed",
+        "samplePages": [
+          "نتائج المعادلة السمادية",
+          "مستند عملية زراعية",
+          "أمر شغل مكافحة",
+          "أمر شغل رى وتسميد",
+          "تصفية العمالة اليومية",
+          "سجل التفتيش على المحصول"
+        ],
+        "dbProofNeeded": "Open list, filter/search, open row detail, compare request params and rendered rows."
+      },
+      {
+        "workflow": "Report/filter/export/print",
+        "evidence": "static_report_captured",
+        "status": "read_trace_needed",
+        "samplePages": [
+          "إنشاء تقرير استشارى",
+          "تقرير استشارى",
+          "تاريخ حوشة الزراعى",
+          "سجل تعريف المزرعة",
+          "تقرير إجمالى المعاملات",
+          "مقارنة صرف الأصناف بين الزراعة والمخازن"
+        ],
+        "dbProofNeeded": "Run filter and export/print where safe; record POST/query and output behavior."
+      },
+      {
+        "workflow": "Settings/master data",
+        "evidence": "static_form_captured",
+        "status": "needs_controlled_write_trace",
+        "samplePages": [
+          "إنشاء خطة صنف",
+          "القطع الزراعية",
+          "العمليات الزراعية",
+          "المراحل الفسيولوجية",
+          "المراحل الزراعية",
+          "الخدمات الزراعية"
+        ],
+        "dbProofNeeded": "Use disposable test value if allowed; otherwise document fields only."
+      },
+      {
+        "workflow": "Delete/cancel/post/approve",
+        "evidence": "static_button_captured",
+        "status": "danger_needs_explicit_approval_or_db_snapshot",
+        "samplePages": [
+          "إضافة البيانات @ /Agriculture/Documents/AgriOperationDocument.aspx",
+          "طباعة الإجماليات @ /Agriculture/Documents/AgriOperationDocument.aspx",
+          "إضافة خدمة @ /Agriculture/Documents/AgriOperationDocument.aspx",
+          "إضافة بند @ /Agriculture/Documents/AgriOperationDocument.aspx",
+          "تسجيل خروج @ /Agriculture/Documents/AgriOperationDocument.aspx",
+          "تغيير كلمة المرور @ /Agriculture/Documents/AgriOperationDocument.aspx",
+          "English @ /Agriculture/Documents/AgriOperationDocument.aspx",
+          "حفظ @ /Agriculture/Documents/AgriOperationDocument.aspx"
+        ],
+        "dbProofNeeded": "Requires explicit permission, backup/sandbox, or direct DB snapshot before/after."
+      }
+    ]
+  },
+  {
+    "module": "المخازن",
+    "pages": 60,
+    "menuItems": 60,
+    "fieldCount": 1016,
+    "writeControls": 457,
+    "readControls": 225,
+    "pageTypes": {
+      "create_document": 4,
+      "review_or_list": 5,
+      "master_data_or_settings": 12,
+      "report": 39
+    },
+    "entityHints": [
+      "GoodsReceipt",
+      "PickingOrder",
+      "Stocktaking",
+      "StockAdjustment",
+      "ListGoodsReceipts",
+      "ListPickingOrders",
+      "ListStocktaking",
+      "ListStockAdjustments",
+      "ItemsList",
+      "ItemsGroups",
+      "Units",
+      "ItemsCategories",
+      "Sizes",
+      "ItemsStock",
+      "ItemsStockData",
+      "ItemsBarcode",
+      "Stores",
+      "StoreKeepers",
+      "StoresGroups",
+      "UpdatePickingPrices",
+      "ModifyInventoryPrices",
+      "ItemsBalance",
+      "ItemsTotalBalance",
+      "ItemCard",
+      "ItemCardValue",
+      "ItemStockCard",
+      "TotalItemsReceipt",
+      "ItemsPicked",
+      "ItemsReceived",
+      "ItemsReceivedCost",
+      "ItemsPickedPeriods",
+      "ItemsPickedMonths",
+      "ItemsTransferred",
+      "CustomerAcceptedQty",
+      "TotalItemsOutAccount",
+      "ItemsOutCostCenters",
+      "TotalItemsOutCostCenters",
+      "TotalItemsOutCostCentersRange",
+      "TotalItemsGroupsOutCostCenters",
+      "PersonalCodesStock"
+    ],
+    "workflowNeeds": [
+      {
+        "workflow": "Create document / master record",
+        "evidence": "static_form_captured",
+        "status": "needs_safe_transaction_trace",
+        "samplePages": [
+          "إنشاء إذن اضافة",
+          "إنشاء إذن صرف",
+          "إنشاء مستند جرد المخزون",
+          "إنشاء تسوية مخزنية"
+        ],
+        "dbProofNeeded": "Create sample record in controlled data, capture POST, verify created row/list/report effect."
+      },
+      {
+        "workflow": "Review/list existing documents",
+        "evidence": "static_list_captured",
+        "status": "mostly_read_trace_needed",
+        "samplePages": [
+          "إذون الإضافة",
+          "إذون الصرف",
+          "مستندات جرد المخزون",
+          "التسويات المخزنية",
+          "الاصناف"
+        ],
+        "dbProofNeeded": "Open list, filter/search, open row detail, compare request params and rendered rows."
+      },
+      {
+        "workflow": "Report/filter/export/print",
+        "evidence": "static_report_captured",
+        "status": "read_trace_needed",
+        "samplePages": [
+          "أرصدة الأصناف بالمخازن",
+          "اجمالى أرصدة الأصناف بالمخازن",
+          "كارت حركة صنف (كمية)",
+          "كارت حركة صنف (بالقيمة)",
+          "كارت حركة صنف (رقم الشحنة)",
+          "قـائمة الأصنـاف"
+        ],
+        "dbProofNeeded": "Run filter and export/print where safe; record POST/query and output behavior."
+      },
+      {
+        "workflow": "Settings/master data",
+        "evidence": "static_form_captured",
+        "status": "needs_controlled_write_trace",
+        "samplePages": [
+          "مجموعات الاصناف",
+          "وحدات القياس",
+          "تصنيفات الأصناف",
+          "الأحجام",
+          "الرصيد الافتتاحى للأصناف",
+          "البيانات المخزنية للأصناف"
+        ],
+        "dbProofNeeded": "Use disposable test value if allowed; otherwise document fields only."
+      },
+      {
+        "workflow": "Delete/cancel/post/approve",
+        "evidence": "static_button_captured",
+        "status": "danger_needs_explicit_approval_or_db_snapshot",
+        "samplePages": [
+          "اضافة @ /POS/Documents/GoodsReceipt.aspx",
+          "إضافة البيانات @ /POS/Documents/GoodsReceipt.aspx",
+          "تسجيل خروج @ /POS/Documents/GoodsReceipt.aspx",
+          "تغيير كلمة المرور @ /POS/Documents/GoodsReceipt.aspx",
+          "English @ /POS/Documents/GoodsReceipt.aspx",
+          "إضافة الملفات @ /POS/Documents/GoodsReceipt.aspx",
+          "post_or_approve @ /POS/Documents/GoodsReceipt.aspx",
+          "حفظ @ /POS/Documents/GoodsReceipt.aspx"
+        ],
+        "dbProofNeeded": "Requires explicit permission, backup/sandbox, or direct DB snapshot before/after."
+      }
+    ]
+  },
+  {
+    "module": "التعبئة",
+    "pages": 96,
+    "menuItems": 96,
+    "fieldCount": 1618,
+    "writeControls": 621,
+    "readControls": 306,
+    "pageTypes": {
+      "document": 9,
+      "create_document": 8,
+      "unknown": 1,
+      "review_or_list": 14,
+      "master_data_or_settings": 14,
+      "report": 50
+    },
+    "entityHints": [
+      "RawItemsReceipt",
+      "RawDeliveryOrder",
+      "GateInquiry",
+      "ScaleNote",
+      "DistributeRawTransportationCost",
+      "ProductionOrder",
+      "SortRecord",
+      "ProductionOrderPicking",
+      "ProductionForOthers",
+      "Pallets",
+      "PalletsReceiptApproval",
+      "PalletCooling",
+      "ShippingPolicy",
+      "BulkUpdateRawItemsReceiptsPrice",
+      "BulkUpdateFarmRawItemsReceiptsPrice",
+      "PackhouseAttendance",
+      "PackhouseLaborDocument",
+      "ListRawItemsReceipt",
+      "ListRawDeliveryOrders",
+      "ListGateInquiries",
+      "ListScaleNotes",
+      "ListProductionOrder",
+      "ListSortRecord",
+      "ListProductionOrderPicking",
+      "ListProductionForOthers",
+      "ListPallets",
+      "ListPalletsTransfers",
+      "ListShippingPolicy",
+      "ListPackhouseLaborDocument",
+      "ItemsRawReceiptUnits",
+      "PackingBoxes",
+      "ReceiptPallets",
+      "RawReceiptServices",
+      "ItemContents.aspx?ID=1",
+      "Supervisors",
+      "ProductionLines",
+      "Fridges",
+      "ProductionUnits",
+      "Packhouses",
+      "ProductionStages"
+    ],
+    "workflowNeeds": [
+      {
+        "workflow": "Create document / master record",
+        "evidence": "static_form_captured",
+        "status": "needs_safe_transaction_trace",
+        "samplePages": [
+          "استقبال و فحص الخام",
+          "إنشاء أمر توريد خام",
+          "إنشاء استعلام بوابة",
+          "إنشاء علم وزن",
+          "نوزيع تكلفة نقل الخام",
+          "أمر تشغيل"
+        ],
+        "dbProofNeeded": "Create sample record in controlled data, capture POST, verify created row/list/report effect."
+      },
+      {
+        "workflow": "Review/list existing documents",
+        "evidence": "static_list_captured",
+        "status": "mostly_read_trace_needed",
+        "samplePages": [
+          "استقبال و فحص الخام",
+          "أوامر توريد الخام",
+          "استعلام بوابة",
+          "علم وزن",
+          "التشغيلات",
+          "سجل الفرزة"
+        ],
+        "dbProofNeeded": "Open list, filter/search, open row detail, compare request params and rendered rows."
+      },
+      {
+        "workflow": "Report/filter/export/print",
+        "evidence": "static_report_captured",
+        "status": "read_trace_needed",
+        "samplePages": [
+          "تتبع استلامة",
+          "إجمالى استلامات الحوش",
+          "تفاصيل استلامات الحوش",
+          "الاستلامات اليومية بالأصناف",
+          "معدلات تشغيل الاستلامات",
+          "أسعار الاستلامات"
+        ],
+        "dbProofNeeded": "Run filter and export/print where safe; record POST/query and output behavior."
+      },
+      {
+        "workflow": "Settings/master data",
+        "evidence": "static_form_captured",
+        "status": "needs_controlled_write_trace",
+        "samplePages": [
+          "عبوات استقبال الخام",
+          "صناديق الجمع",
+          "باليتات الجمع",
+          "خدمات استقبال الخام",
+          "مكونات الاصناف",
+          "المشرفون"
+        ],
+        "dbProofNeeded": "Use disposable test value if allowed; otherwise document fields only."
+      },
+      {
+        "workflow": "Delete/cancel/post/approve",
+        "evidence": "static_button_captured",
+        "status": "danger_needs_explicit_approval_or_db_snapshot",
+        "samplePages": [
+          "إضافة البيانات @ /Packing/Documents/RawItemsReceipt.aspx",
+          "قراءة الوزن @ /Packing/Documents/RawItemsReceipt.aspx",
+          "+ @ /Packing/Documents/RawItemsReceipt.aspx",
+          "قراءة الوزن @ /Packing/Documents/RawItemsReceipt.aspx",
+          "قراءة الوزن @ /Packing/Documents/RawItemsReceipt.aspx",
+          "طباعة استيكر @ /Packing/Documents/RawItemsReceipt.aspx",
+          "تسجيل خروج @ /Packing/Documents/RawItemsReceipt.aspx",
+          "تغيير كلمة المرور @ /Packing/Documents/RawItemsReceipt.aspx"
+        ],
+        "dbProofNeeded": "Requires explicit permission, backup/sandbox, or direct DB snapshot before/after."
+      }
+    ]
+  },
+  {
+    "module": "التصدير",
+    "pages": 54,
+    "menuItems": 54,
+    "fieldCount": 797,
+    "writeControls": 336,
+    "readControls": 149,
+    "pageTypes": {
+      "create_document": 6,
+      "review_or_list": 6,
+      "master_data_or_settings": 16,
+      "report": 26
+    },
+    "entityHints": [
+      "ShippingInvoice",
+      "CustomerOrder",
+      "PackingMaterialsAssignment",
+      "Shipment",
+      "ExportCertificate",
+      "ExportPlan",
+      "ListShippingInvoice",
+      "ListCustomerOrder",
+      "CertificatesPolicies",
+      "ListShipments",
+      "ListExportCertificate",
+      "ListExportPlan",
+      "Cartons",
+      "AgriPeriods",
+      "AgriPeriodItems",
+      "AgriPeriodCustomers",
+      "CustomerItems",
+      "CustomerCartons",
+      "CustomerProducts",
+      "ShippingPallets",
+      "ShippingPorts",
+      "CropsCartons",
+      "CropsCustomers",
+      "ShippingLines",
+      "CustomsItems",
+      "CartonBrands",
+      "ExportPeriods",
+      "PriceClasses",
+      "CustomersDeparture",
+      "CustomersDepartureVariety",
+      "CustomersExportedTons",
+      "CustomersExportedCartons",
+      "CustomersDepartureCountry",
+      "CustomersDepartureVarietyCountry",
+      "CustomersDepartureWeek",
+      "CustomersDepartureWeekTotal",
+      "CustomersDepartureWeekVarieties",
+      "ShippedVarietesWeeks",
+      "ShipmentsDetails",
+      "DelayedShipmentDetails"
+    ],
+    "workflowNeeds": [
+      {
+        "workflow": "Create document / master record",
+        "evidence": "static_form_captured",
+        "status": "needs_safe_transaction_trace",
+        "samplePages": [
+          "إنشاء فاتورة شحن",
+          "إنشاء طلبية عميل",
+          "توجيه خامات الشحنات",
+          "إنشاء شحنة",
+          "إنشاء شهادة صادر",
+          "إنشاء خطة تصدير"
+        ],
+        "dbProofNeeded": "Create sample record in controlled data, capture POST, verify created row/list/report effect."
+      },
+      {
+        "workflow": "Review/list existing documents",
+        "evidence": "static_list_captured",
+        "status": "mostly_read_trace_needed",
+        "samplePages": [
+          "فواتير الشحن",
+          "طلبيات العملاء",
+          "شهادات الصادر والبوالص",
+          "الشحنات",
+          "شهادات الصادر",
+          "خطط التصدير"
+        ],
+        "dbProofNeeded": "Open list, filter/search, open row detail, compare request params and rendered rows."
+      },
+      {
+        "workflow": "Report/filter/export/print",
+        "evidence": "static_report_captured",
+        "status": "read_trace_needed",
+        "samplePages": [
+          "تقرير شحنات العملاء",
+          "تقرير شحنات العملاء بالأصناف",
+          "إجمالى الأوزان المصدرة للعملاء",
+          "إجمالى العبوات المصدرة للعملاء",
+          "تقرير شحنات العملاء بالبلاد",
+          "تقرير شحنات العملاء بالأصناف بالبلاد"
+        ],
+        "dbProofNeeded": "Run filter and export/print where safe; record POST/query and output behavior."
+      },
+      {
+        "workflow": "Settings/master data",
+        "evidence": "static_form_captured",
+        "status": "needs_controlled_write_trace",
+        "samplePages": [
+          "العبوات",
+          "المواسم الزراعية",
+          "أصناف الموسم الزراعى",
+          "عملاء الموسم الزراعى",
+          "أصناف العملاء",
+          "عبوات العميل"
+        ],
+        "dbProofNeeded": "Use disposable test value if allowed; otherwise document fields only."
+      },
+      {
+        "workflow": "Delete/cancel/post/approve",
+        "evidence": "static_button_captured",
+        "status": "danger_needs_explicit_approval_or_db_snapshot",
+        "samplePages": [
+          "إضافة البيانات @ /POS/Documents/ShippingInvoice.aspx",
+          "تسوية حساب العميل @ /POS/Documents/ShippingInvoice.aspx",
+          "اضافة كرتونة @ /POS/Documents/ShippingInvoice.aspx",
+          "انشاء فاتورة مبيعات @ /POS/Documents/ShippingInvoice.aspx",
+          "طباعة الحاويات @ /POS/Documents/ShippingInvoice.aspx",
+          "تسجيل خروج @ /POS/Documents/ShippingInvoice.aspx",
+          "تغيير كلمة المرور @ /POS/Documents/ShippingInvoice.aspx",
+          "English @ /POS/Documents/ShippingInvoice.aspx"
+        ],
+        "dbProofNeeded": "Requires explicit permission, backup/sandbox, or direct DB snapshot before/after."
+      }
+    ]
+  },
+  {
+    "module": "المبيعات",
+    "pages": 69,
+    "menuItems": 69,
+    "fieldCount": 1452,
+    "writeControls": 452,
+    "readControls": 278,
+    "pageTypes": {
+      "review_or_list": 8,
+      "create_document": 4,
+      "master_data_or_settings": 6,
+      "report": 51
+    },
+    "entityHints": [
+      "Quotation",
+      "SalesOrder",
+      "SalesInvoice",
+      "SalesReturn",
+      "CreditNote",
+      "ListQuotation",
+      "ListSalesOrder",
+      "ListSalesInvoice",
+      "ListSalesReturn",
+      "ListCreditNote",
+      "ListCustomers",
+      "CustomerTypes",
+      "Supermarkets",
+      "Salesmen",
+      "SalesMethods",
+      "ListPriceLists",
+      "ItemsPrices",
+      "SalesExpenses",
+      "CustomerStatement",
+      "CustomerStatementCurrency",
+      "CustomerStatementInvoicesCurrency",
+      "CustomerStatementNetInvoicesCurrency",
+      "CustomersBalance",
+      "CustomersVarietiesSales",
+      "CustomersCartonsSales",
+      "CustomersCartonsSalesCurrency",
+      "CustomersCostCentersTotalNet",
+      "CountriesTotalSales",
+      "CustomersSalesExpenses",
+      "ListCustomers.aspx?Print=true",
+      "CustomersCollections",
+      "AgedReceivables",
+      "CustomersProfit",
+      "CustomersSalesMonths",
+      "CustomerStatementAgriPeriod",
+      "SalesmenReports",
+      "SalesMethodsReport",
+      "SalesGeoDistReport",
+      "BranchesReport",
+      "ItemsReport"
+    ],
+    "workflowNeeds": [
+      {
+        "workflow": "Create document / master record",
+        "evidence": "static_form_captured",
+        "status": "needs_safe_transaction_trace",
+        "samplePages": [
+          "إنشاء أمر بيع",
+          "إنشاء فاتورة مبيعات",
+          "إنشاء مردودة مبيعات",
+          "انشاء تسوية حساب عميل"
+        ],
+        "dbProofNeeded": "Create sample record in controlled data, capture POST, verify created row/list/report effect."
+      },
+      {
+        "workflow": "Review/list existing documents",
+        "evidence": "static_list_captured",
+        "status": "mostly_read_trace_needed",
+        "samplePages": [
+          "إنشاء عرض أسعار",
+          "عروض الأسعار",
+          "أوامر البيع",
+          "فواتير المبيعات",
+          "مردودات المبيعات",
+          "تسويات حساب العملاء"
+        ],
+        "dbProofNeeded": "Open list, filter/search, open row detail, compare request params and rendered rows."
+      },
+      {
+        "workflow": "Report/filter/export/print",
+        "evidence": "static_report_captured",
+        "status": "read_trace_needed",
+        "samplePages": [
+          "كشف حساب عميل",
+          "كشف حساب عميل بالعملة",
+          "كشف حساب عميل بترتيب الفواتير - عملة",
+          "كشف حساب عميل بصافى الفواتير - عملة",
+          "إجمالى أرصدة العملاء",
+          "مبيعات العملاء من الأصناف"
+        ],
+        "dbProofNeeded": "Run filter and export/print where safe; record POST/query and output behavior."
+      },
+      {
+        "workflow": "Settings/master data",
+        "evidence": "static_form_captured",
+        "status": "needs_controlled_write_trace",
+        "samplePages": [
+          "أنواع العملاء",
+          "السوبرماركت",
+          "البائعون",
+          "طرق البيع",
+          "أسعار الأصناف",
+          "خصومات المبيعات"
+        ],
+        "dbProofNeeded": "Use disposable test value if allowed; otherwise document fields only."
+      },
+      {
+        "workflow": "Delete/cancel/post/approve",
+        "evidence": "static_button_captured",
+        "status": "danger_needs_explicit_approval_or_db_snapshot",
+        "samplePages": [
+          "إضافة البيانات @ /POS/Documents/Quotation.aspx",
+          "تسجيل خروج @ /POS/Documents/Quotation.aspx",
+          "تغيير كلمة المرور @ /POS/Documents/Quotation.aspx",
+          "English @ /POS/Documents/Quotation.aspx",
+          "حفظ @ /POS/Documents/Quotation.aspx",
+          "جديد @ /POS/Documents/Quotation.aspx",
+          "ترحيل @ /POS/Documents/Quotation.aspx",
+          "حذف @ /POS/Documents/Quotation.aspx"
+        ],
+        "dbProofNeeded": "Requires explicit permission, backup/sandbox, or direct DB snapshot before/after."
+      }
+    ]
+  },
+  {
+    "module": "المشتريات",
+    "pages": 47,
+    "menuItems": 47,
+    "fieldCount": 901,
+    "writeControls": 352,
+    "readControls": 217,
+    "pageTypes": {
+      "create_document": 7,
+      "review_or_list": 12,
+      "master_data_or_settings": 4,
+      "report": 24
+    },
+    "entityHints": [
+      "PurchaseRequest",
+      "RequestForQuotation",
+      "VendorQuotation",
+      "PurchaseCommittee",
+      "PurchaseRequisition",
+      "PurchaseInvoice",
+      "PurchaseReturn",
+      "VendorAdjustment",
+      "TaxNote",
+      "ListPurchaseRequests",
+      "ListRequestForQuotations",
+      "ListVendorQuotations",
+      "ListPurchaseCommittee",
+      "ListPurchaseRequisitions",
+      "ListPurchaseInvoice",
+      "ListPurchaseReturn",
+      "ListVendorAdjustment",
+      "ListTaxNote",
+      "ListVendors",
+      "VendorTypes",
+      "Expenses",
+      "PurchaseRepresentatives",
+      "POStatus",
+      "VendorStatement",
+      "VendorStatementCurrency",
+      "VendorTransactions",
+      "VendorsBalance",
+      "VendorPurchases",
+      "TotalVendorPurchases",
+      "VendorsPurchasesMonths",
+      "PurchasePriceComparison",
+      "VendorPriceComparison",
+      "ItemsPriceComparison",
+      "ForeignPurchasesCost",
+      "ForeignPurchasesCostTotal",
+      "ListVendors.aspx?print=true",
+      "NonReceivedPurchaseInvoices",
+      "PurchasesVAT",
+      "ItemPurchases",
+      "AgedPayables"
+    ],
+    "workflowNeeds": [
+      {
+        "workflow": "Create document / master record",
+        "evidence": "static_form_captured",
+        "status": "needs_safe_transaction_trace",
+        "samplePages": [
+          "إنشاء طلب شراء",
+          "إنشاء لجنة شراء",
+          "إنشاء أمر توريد",
+          "إنشاء فاتورة مشتريات",
+          "إنشاء مردودة مشتريات",
+          "إنشاء تسوية حساب مورد"
+        ],
+        "dbProofNeeded": "Create sample record in controlled data, capture POST, verify created row/list/report effect."
+      },
+      {
+        "workflow": "Review/list existing documents",
+        "evidence": "static_list_captured",
+        "status": "mostly_read_trace_needed",
+        "samplePages": [
+          "إنشاء طلب عرض أسعار",
+          "إنشاء عرض أسعار من مورد",
+          "طلبات الشراء",
+          "طلبات عروض الأسعار",
+          "عروض أسعار من مورد",
+          "لجان الشراء"
+        ],
+        "dbProofNeeded": "Open list, filter/search, open row detail, compare request params and rendered rows."
+      },
+      {
+        "workflow": "Report/filter/export/print",
+        "evidence": "static_report_captured",
+        "status": "read_trace_needed",
+        "samplePages": [
+          "كشف حساب مورد",
+          "كشف حساب مورد بالعملة",
+          "بيان حركة مورد",
+          "إجمالى أرصدة الموردين",
+          "مشتريات مورد من الأصناف",
+          "إجمالى مشتريات مورد"
+        ],
+        "dbProofNeeded": "Run filter and export/print where safe; record POST/query and output behavior."
+      },
+      {
+        "workflow": "Settings/master data",
+        "evidence": "static_form_captured",
+        "status": "needs_controlled_write_trace",
+        "samplePages": [
+          "أنواع الموردين",
+          "مصروفات المشتريات",
+          "مندوبين الشراء",
+          "حالات أوامر التوريد"
+        ],
+        "dbProofNeeded": "Use disposable test value if allowed; otherwise document fields only."
+      },
+      {
+        "workflow": "Delete/cancel/post/approve",
+        "evidence": "static_button_captured",
+        "status": "danger_needs_explicit_approval_or_db_snapshot",
+        "samplePages": [
+          "إضافة البيانات @ /POS/Documents/PurchaseRequest.aspx",
+          "تسجيل خروج @ /POS/Documents/PurchaseRequest.aspx",
+          "تغيير كلمة المرور @ /POS/Documents/PurchaseRequest.aspx",
+          "English @ /POS/Documents/PurchaseRequest.aspx",
+          "حفظ @ /POS/Documents/PurchaseRequest.aspx",
+          "جديد @ /POS/Documents/PurchaseRequest.aspx",
+          "ترحيل @ /POS/Documents/PurchaseRequest.aspx",
+          "حذف @ /POS/Documents/PurchaseRequest.aspx"
+        ],
+        "dbProofNeeded": "Requires explicit permission, backup/sandbox, or direct DB snapshot before/after."
+      }
+    ]
+  },
+  {
+    "module": "الموارد البشرية",
+    "pages": 70,
+    "menuItems": 70,
+    "fieldCount": 833,
+    "writeControls": 371,
+    "readControls": 186,
+    "pageTypes": {
+      "create_document": 6,
+      "master_data_or_settings": 26,
+      "review_or_list": 8,
+      "report": 30
+    },
+    "entityHints": [
+      "RewardsIncentives",
+      "DiscountsSanctions",
+      "Loans",
+      "Training",
+      "RegularMeeting",
+      "Vacation",
+      "Employees",
+      "GeneratePayroll",
+      "PostPayroll",
+      "BranchesManPower.aspx?ID=1",
+      "EmployeesAttendance.aspx?ID=0",
+      "ListRewardsIncentives",
+      "ListDiscountsSanctions",
+      "ListLoans",
+      "ListTraining",
+      "ListRegularMeetings",
+      "ListVacations",
+      "EmployeesList",
+      "EmployeesMonthlyVariables",
+      "DailyEmployeesAttendance.aspx?ID=1",
+      "DailyPayrollPaymentOrder",
+      "ListPositions",
+      "InsuranceOffices",
+      "PayrollContracts",
+      "Departments",
+      "PublicHolidays",
+      "PayrollTerms",
+      "LoanTypes",
+      "PayrollGroups",
+      "PayrollConstants",
+      "WorkTypes",
+      "Degrees",
+      "Qualifications",
+      "RecruitmentDocuments",
+      "PersonnelCertificates",
+      "Nationalities",
+      "TrainingCenters",
+      "Courses",
+      "TrainingCompanies",
+      "Trainers"
+    ],
+    "workflowNeeds": [
+      {
+        "workflow": "Create document / master record",
+        "evidence": "static_form_captured",
+        "status": "needs_safe_transaction_trace",
+        "samplePages": [
+          "إنشاء مكافآت وحوافز",
+          "إنشاء خصومات وجزاءات",
+          "إنشاء سلف",
+          "إنشاء دورة تدريبة",
+          "إنشاء اجتماع دورى",
+          "إنشاء أجازة"
+        ],
+        "dbProofNeeded": "Create sample record in controlled data, capture POST, verify created row/list/report effect."
+      },
+      {
+        "workflow": "Review/list existing documents",
+        "evidence": "static_list_captured",
+        "status": "mostly_read_trace_needed",
+        "samplePages": [
+          "المكافآت والحوافز",
+          "الخصومات والجزاءات",
+          "متابعة السلف",
+          "الدورات التدريبية",
+          "الاجتماعات الدورية",
+          "الأجازات"
+        ],
+        "dbProofNeeded": "Open list, filter/search, open row detail, compare request params and rendered rows."
+      },
+      {
+        "workflow": "Report/filter/export/print",
+        "evidence": "static_report_captured",
+        "status": "read_trace_needed",
+        "samplePages": [
+          "الموظفين حسب الوظائف",
+          "الموظفين العاملين أكثر من فترة",
+          "تواريخ إنتهاء تحقيق الشخصية",
+          "شهادات الموظفين",
+          "وثائق التعيين المتاحة",
+          "الموظفين المعينين خلال فترة"
+        ],
+        "dbProofNeeded": "Run filter and export/print where safe; record POST/query and output behavior."
+      },
+      {
+        "workflow": "Settings/master data",
+        "evidence": "static_form_captured",
+        "status": "needs_controlled_write_trace",
+        "samplePages": [
+          "إنشاء بيانات الموظفين",
+          "حساب المرتبات لجميع الموظفين",
+          "ترحيل المرتبات للملف السنوى",
+          "الوظائف المطلوبة بالفروع",
+          "تسجيل حضور الموظفين",
+          "متغيرات الموظفين الشهرية"
+        ],
+        "dbProofNeeded": "Use disposable test value if allowed; otherwise document fields only."
+      },
+      {
+        "workflow": "Delete/cancel/post/approve",
+        "evidence": "static_button_captured",
+        "status": "danger_needs_explicit_approval_or_db_snapshot",
+        "samplePages": [
+          "إضافة البيانات @ /Payroll/Documents/DiscountsSanctions.aspx",
+          "تسجيل خروج @ /Payroll/Documents/DiscountsSanctions.aspx",
+          "تغيير كلمة المرور @ /Payroll/Documents/DiscountsSanctions.aspx",
+          "English @ /Payroll/Documents/DiscountsSanctions.aspx",
+          "حفظ @ /Payroll/Documents/DiscountsSanctions.aspx",
+          "جديد @ /Payroll/Documents/DiscountsSanctions.aspx",
+          "ترحيل @ /Payroll/Documents/DiscountsSanctions.aspx",
+          "حذف @ /Payroll/Documents/DiscountsSanctions.aspx"
+        ],
+        "dbProofNeeded": "Requires explicit permission, backup/sandbox, or direct DB snapshot before/after."
+      }
+    ]
+  },
+  {
+    "module": "الأصول",
+    "pages": 21,
+    "menuItems": 21,
+    "fieldCount": 266,
+    "writeControls": 129,
+    "readControls": 80,
+    "pageTypes": {
+      "create_document": 3,
+      "master_data_or_settings": 2,
+      "document": 1,
+      "review_or_list": 7,
+      "report": 8
+    },
+    "entityHints": [
+      "AssetsOut",
+      "AssetsIn",
+      "AssetsStocktaking",
+      "AssetsMaintenance",
+      "AssetsDepreciation",
+      "ListAssetsOut",
+      "ListAssetsIn",
+      "ListAssetsStocktaking",
+      "ListAssetsMaintenance",
+      "ListAssetsDepreciation",
+      "AssetsGroups",
+      "FixedAssetsList",
+      "ListMaintenanceStandards",
+      "AssetsTransactions",
+      "AssetCard",
+      "PersonalCodesAssets",
+      "AssetsLicenseExpiry",
+      "AssetsRequiredMaintenance",
+      "AssetsAppliedMaintenance",
+      "AssetsOperation"
+    ],
+    "workflowNeeds": [
+      {
+        "workflow": "Create document / master record",
+        "evidence": "static_form_captured",
+        "status": "needs_safe_transaction_trace",
+        "samplePages": [
+          "تسجيل خروج أصول ثابتة",
+          "تسجيل دخول أصول ثابتة",
+          "تسجيل جرد الأصول الثابتة",
+          "اهلاك الاصول الثابتة"
+        ],
+        "dbProofNeeded": "Create sample record in controlled data, capture POST, verify created row/list/report effect."
+      },
+      {
+        "workflow": "Review/list existing documents",
+        "evidence": "static_list_captured",
+        "status": "mostly_read_trace_needed",
+        "samplePages": [
+          "خروج أصول ثابتة",
+          "دخول أصول ثابتة",
+          "جرد الأصول الثابتة",
+          "صيانة أصول ثابتة",
+          "اهلاك الاصول الثابتة",
+          "الأصول الثابتة"
+        ],
+        "dbProofNeeded": "Open list, filter/search, open row detail, compare request params and rendered rows."
+      },
+      {
+        "workflow": "Report/filter/export/print",
+        "evidence": "static_report_captured",
+        "status": "read_trace_needed",
+        "samplePages": [
+          "قائمة الأصول",
+          "حركات الأصول الثابتة",
+          "كارت أصل",
+          "الأصول الثابتة على كود شخصى",
+          "تواريخ انتهاء التراخيص",
+          "الصيانة المطلوبة للأصول"
+        ],
+        "dbProofNeeded": "Run filter and export/print where safe; record POST/query and output behavior."
+      },
+      {
+        "workflow": "Settings/master data",
+        "evidence": "static_form_captured",
+        "status": "needs_controlled_write_trace",
+        "samplePages": [
+          "تسجيل صيانة أصول ثابتة",
+          "مجموعات الأصول الثابتة"
+        ],
+        "dbProofNeeded": "Use disposable test value if allowed; otherwise document fields only."
+      },
+      {
+        "workflow": "Delete/cancel/post/approve",
+        "evidence": "static_button_captured",
+        "status": "danger_needs_explicit_approval_or_db_snapshot",
+        "samplePages": [
+          "إضافة الاختيار @ /Assets/Documents/AssetsOut.aspx",
+          "إضافة البيانات @ /Assets/Documents/AssetsOut.aspx",
+          "تسجيل خروج @ /Assets/Documents/AssetsOut.aspx",
+          "تغيير كلمة المرور @ /Assets/Documents/AssetsOut.aspx",
+          "English @ /Assets/Documents/AssetsOut.aspx",
+          "إضافة الملفات @ /Assets/Documents/AssetsOut.aspx",
+          "حفظ @ /Assets/Documents/AssetsOut.aspx",
+          "جديد @ /Assets/Documents/AssetsOut.aspx"
+        ],
+        "dbProofNeeded": "Requires explicit permission, backup/sandbox, or direct DB snapshot before/after."
+      }
+    ]
+  },
+  {
+    "module": "الموازنات",
+    "pages": 13,
+    "menuItems": 13,
+    "fieldCount": 274,
+    "writeControls": 89,
+    "readControls": 58,
+    "pageTypes": {
+      "create_document": 2,
+      "review_or_list": 2,
+      "report": 9
+    },
+    "entityHints": [
+      "BudgetEntries",
+      "StockBudget",
+      "ListBudgetEntries",
+      "ListStockBudgets",
+      "BudgetVariations",
+      "MonthlyVariationsPerAccounts",
+      "MonthlyVariationAccounts",
+      "MonthlyVariationAccountsCostCenters",
+      "MonthlyVariationCostCentersAccounts",
+      "CostCentersVariations",
+      "CostCentersAccountsVariations",
+      "StockBudgetRequestedItems",
+      "StockBudgetItemsVSPicked"
+    ],
+    "workflowNeeds": [
+      {
+        "workflow": "Create document / master record",
+        "evidence": "static_form_captured",
+        "status": "needs_safe_transaction_trace",
+        "samplePages": [
+          "انشاء قيد موازنة",
+          "إنشاء موازنة مخازن"
+        ],
+        "dbProofNeeded": "Create sample record in controlled data, capture POST, verify created row/list/report effect."
+      },
+      {
+        "workflow": "Review/list existing documents",
+        "evidence": "static_list_captured",
+        "status": "mostly_read_trace_needed",
+        "samplePages": [
+          "قيود الموازنة",
+          "موازنات المخازن"
+        ],
+        "dbProofNeeded": "Open list, filter/search, open row detail, compare request params and rendered rows."
+      },
+      {
+        "workflow": "Report/filter/export/print",
+        "evidence": "static_report_captured",
+        "status": "read_trace_needed",
+        "samplePages": [
+          "انحرافات الموازنة",
+          "إنحرافات الحسابات خلال الشهور",
+          "إنحرافات الشهور بالحسابات",
+          "إنحرافات الحسابات بمراكز التكلفة خلال الشهور",
+          "إنحرافات مراكز التكلفة بالحسابات خلال الشهور",
+          "إنحرافات مراكز التكلفة"
+        ],
+        "dbProofNeeded": "Run filter and export/print where safe; record POST/query and output behavior."
+      },
+      {
+        "workflow": "Settings/master data",
+        "evidence": "missing_or_not_applicable",
+        "status": "not_found",
+        "samplePages": [],
+        "dbProofNeeded": "Use disposable test value if allowed; otherwise document fields only."
+      },
+      {
+        "workflow": "Delete/cancel/post/approve",
+        "evidence": "static_button_captured",
+        "status": "danger_needs_explicit_approval_or_db_snapshot",
+        "samplePages": [
+          "delete @ /Budget/Documents/BudgetEntries.aspx",
+          "delete @ /Budget/Documents/BudgetEntries.aspx",
+          "إضافة بند @ /Budget/Documents/BudgetEntries.aspx",
+          "توزيع @ /Budget/Documents/BudgetEntries.aspx",
+          "إضافة البيانات @ /Budget/Documents/BudgetEntries.aspx",
+          "تسجيل خروج @ /Budget/Documents/BudgetEntries.aspx",
+          "تغيير كلمة المرور @ /Budget/Documents/BudgetEntries.aspx",
+          "English @ /Budget/Documents/BudgetEntries.aspx"
+        ],
+        "dbProofNeeded": "Requires explicit permission, backup/sandbox, or direct DB snapshot before/after."
+      }
+    ]
+  },
+  {
+    "module": "الإعدادات",
+    "pages": 14,
+    "menuItems": 14,
+    "fieldCount": 80,
+    "writeControls": 121,
+    "readControls": 30,
+    "pageTypes": {
+      "master_data_or_settings": 4,
+      "unknown": 3,
+      "report": 1,
+      "review_or_list": 1,
+      "document": 5
+    },
+    "entityHints": [
+      "CompanyData",
+      "Branches",
+      "ScheduledReports",
+      "ListArchiving",
+      "Countries",
+      "GeographicalDistribution",
+      "AccountsPeriods",
+      "Currencies",
+      "DocumentsSerial",
+      "UnPostDocument",
+      "DocumentDelete",
+      "PostBulkDocuments",
+      "Users",
+      "Levels"
+    ],
+    "workflowNeeds": [
+      {
+        "workflow": "Create document / master record",
+        "evidence": "static_form_captured",
+        "status": "needs_safe_transaction_trace",
+        "samplePages": [
+          "العملات",
+          "مسلسلات المستندات",
+          "إلغاء ترحيل مستند",
+          "حذف مستند بشكل تام",
+          "ترحيل مستندات مجمعة"
+        ],
+        "dbProofNeeded": "Create sample record in controlled data, capture POST, verify created row/list/report effect."
+      },
+      {
+        "workflow": "Review/list existing documents",
+        "evidence": "static_list_captured",
+        "status": "mostly_read_trace_needed",
+        "samplePages": [
+          "الأرشيف"
+        ],
+        "dbProofNeeded": "Open list, filter/search, open row detail, compare request params and rendered rows."
+      },
+      {
+        "workflow": "Report/filter/export/print",
+        "evidence": "static_report_captured",
+        "status": "read_trace_needed",
+        "samplePages": [
+          "التقارير الدورية"
+        ],
+        "dbProofNeeded": "Run filter and export/print where safe; record POST/query and output behavior."
+      },
+      {
+        "workflow": "Settings/master data",
+        "evidence": "static_form_captured",
+        "status": "needs_controlled_write_trace",
+        "samplePages": [
+          "بيانات الشركة",
+          "الفترات المحاسبية",
+          "المستخدمون",
+          "مستويات الاستخدام"
+        ],
+        "dbProofNeeded": "Use disposable test value if allowed; otherwise document fields only."
+      },
+      {
+        "workflow": "Delete/cancel/post/approve",
+        "evidence": "static_button_captured",
+        "status": "danger_needs_explicit_approval_or_db_snapshot",
+        "samplePages": [
+          "حفظ @ /Administration/Company/CompanyData.aspx",
+          "تسجيل خروج @ /Administration/Company/CompanyData.aspx",
+          "تغيير كلمة المرور @ /Administration/Company/CompanyData.aspx",
+          "English @ /Administration/Company/CompanyData.aspx",
+          "تسجيل خروج @ /Administration/Company/Branches.aspx",
+          "تغيير كلمة المرور @ /Administration/Company/Branches.aspx",
+          "English @ /Administration/Company/Branches.aspx",
+          "إضافة فرع جديد @ /Administration/Company/Branches.aspx"
+        ],
+        "dbProofNeeded": "Requires explicit permission, backup/sandbox, or direct DB snapshot before/after."
+      }
+    ]
+  }
+]

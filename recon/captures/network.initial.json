@@ -1,0 +1,1814 @@
+[
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/",
+    "resourceType": "document",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/Login.aspx?ReturnUrl=%2f",
+    "resourceType": "document",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 302,
+    "url": "http://194.163.172.42:7007/",
+    "contentType": "text/html; charset=utf-8",
+    "bodyError": "response.text: Response body is unavailable for redirect responses"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/login.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=JoBkLzP19aTuxbWOhHobYnUE7K-Qavo2wDyAVzGeprFqYI_YLS49sTPJfarRTdEP7XA7a-hss0z1R1svdAG-qQ2&t=638914472334897068",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/images/logo-farm-e.png",
+    "resourceType": "image",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Login.aspx?ReturnUrl=%2f",
+    "contentType": "text/html; charset=utf-8",
+    "bodyPreview": "\r\n\r\n<!DOCTYPE html>\r\n\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head>\r\n        <link rel=\"icon\" type=\"image/png\" href=\"/images/favicon-farm.png\" />\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/kit.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/login.css?modified=20251028205359\" />\r\n    <title>\r\n\tFarm Kit\r\n</title>\r\n    <style>\r\n        \r\n    </style>\r\n</head>\r\n<body>\r\n    <form method=\"post\" action=\"./Login.aspx?ReturnUrl=%2f\" id=\"formLogin\" class=\"login-form\">\r\n<div class=\"aspNetHidden\">\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"1xplsYc0Lq8aWws7VL27NGHC/Uo1Iaxw6X8e6x7Xrf+NlvPG3T7MbBlPkWFVo9CByGhe++7amqr+IAVmGV6J/ZtFYn2yWxPrL85PrVCTxewZirb1R3w3FSHWBQ33pHlV9N2zNR5ASPI+l9vx6zfOTnDmSK9DApAyRtu8POkZjMJ0g4gZQCf6he5LPU76aKlm\" />\r\n</div>\r\n\r\n<script type=\"text/javascript\">\r\n//<![CDATA[\r\nvar theForm = document.forms['formLogin'];\r\nif (!theForm) {\r\n    theForm = document.formLogin;\r\n}\r\nfunction __doPostBack(eventTarget, eventArgument) {\r\n    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {\r\n        theForm.__EVENTTARGET.value = eventTarget;\r\n        theForm.__EVENTARGUMENT.value = eventArgument;\r\n        theForm.submit();\r\n    }\r\n}"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/login.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/* arabic */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2) format('woff2');\r\n  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE80-FEFC;\r\n}\r\n/* latin-ext */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/iZqLGfCYEEkWEsr6HQRnSQ.woff2) format('woff2');\r\n  unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;\r\n}\r\n/* latin */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2) format('woff2');\r\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215;\r\n}\r\n\r\n* {\r\n\tfont-family: 'Cairo', sans-serif;\r\n\tfont-weight: normal;\r\n\tline-height: 1.35;\r\n}\r\n\r\nbody {\r\n\tfont-size: 16px;\r\n\tbackground: #fdfdfd;\r\n\ttext-align: center;\r\n\tvertical-align: middle;\r\n}\r\n.login-form:before {\r\n  content: \"\";\r\n  display: inline-block;\r\n  vertical-align: middl"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/images/logo-farm-e.png",
+    "contentType": "image/png"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/* arabic */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2) format('woff2');\r\n  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE80-FEFC;\r\n}\r\n/* latin-ext */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/iZqLGfCYEEkWEsr6HQRnSQ.woff2) format('woff2');\r\n  unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;\r\n}\r\n/* latin */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2) format('woff2');\r\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215;\r\n}\r\n\r\n* {\r\n\tdirection: ltr;\r\n\tfont-family: 'Cairo', sans-serif;\r\n\tfont-weight: normal;\r\n\tline-height: 1.35;\r\n}\r\n\r\nbody {\r\n\tfont-size: 16px;\r\n}\r\n\r\n/*General*/\r\nhtml,body,form{margin:0;padding:0;} a img{border:0} ul,li{margin:0;padding:0;list-style:none;}\r\nh1,h2,h3,h4,h5,h6{margin:0}\r\n"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=JoBkLzP19aTuxbWOhHobYnUE7K-Qavo2wDyAVzGeprFqYI_YLS49sTPJfarRTdEP7XA7a-hss0z1R1svdAG-qQ2&t=638914472334897068",
+    "contentType": "application/x-javascript",
+    "bodyPreview": "function WebForm_FindFirstFocusableChild(control) {\r\n    if (!control || !(control.tagName)) {\r\n        return null;\r\n    }\r\n    var tagName = control.tagName.toLowerCase();\r\n    if (tagName == \"undefined\") {\r\n        return null;\r\n    }\r\n    var children = control.childNodes;\r\n    if (children) {\r\n        for (var i = 0; i < children.length; i++) {\r\n            try {\r\n                if (WebForm_CanFocus(children[i])) {\r\n                    return children[i];\r\n                }\r\n                else {\r\n                    var focused = WebForm_FindFirstFocusableChild(children[i]);\r\n                    if (WebForm_CanFocus(focused)) {\r\n                        return focused;\r\n                    }\r\n                }\r\n            } catch (e) {\r\n            }\r\n        }\r\n    }\r\n    return null;\r\n}\r\nfunction WebForm_AutoFocus(focusId) {\r\n    var targetControl;\r\n    if (__nonMSDOMBrowser) {\r\n        targetControl = document.getElementById(focusId);\r\n    }\r\n    else {\r\n        targetControl = document.all[focusId];\r\n    }\r\n    var focused = targetControl;\r\n    if (targetControl && (!WebForm_CanFocus(targetControl)) ) {\r\n        focused = WebForm_FindFirstFocusableChild(targetControl);\r"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "contentType": "application/x-javascript",
+    "bodyPreview": "function WebForm_PostBackOptions(eventTarget, eventArgument, validation, validationGroup, actionUrl, trackFocus, clientSubmit) {\r\n    this.eventTarget = eventTarget;\r\n    this.eventArgument = eventArgument;\r\n    this.validation = validation;\r\n    this.validationGroup = validationGroup;\r\n    this.actionUrl = actionUrl;\r\n    this.trackFocus = trackFocus;\r\n    this.clientSubmit = clientSubmit;\r\n}\r\nfunction WebForm_DoPostBackWithOptions(options) {\r\n    var validationResult = true;\r\n    if (options.validation) {\r\n        if (typeof(Page_ClientValidate) == 'function') {\r\n            validationResult = Page_ClientValidate(options.validationGroup);\r\n        }\r\n    }\r\n    if (validationResult) {\r\n        if ((typeof(options.actionUrl) != \"undefined\") && (options.actionUrl != null) && (options.actionUrl.length > 0)) {\r\n            theForm.action = options.actionUrl;\r\n        }\r\n        if (options.trackFocus) {\r\n            var lastFocus = theForm.elements[\"__LASTFOCUS\"];\r\n            if ((typeof(lastFocus) != \"undefined\") && (lastFocus != null)) {\r\n                if (typeof(document.activeElement) == \"undefined\") {\r\n                    lastFocus.value = options.eventTarget;\r\n              "
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Login.aspx?ReturnUrl=%2f",
+    "resourceType": "document",
+    "postData": "__VIEWSTATE=[redacted]&__VIEWSTATEGENERATOR=C2EE9ABB&__EVENTTARGET=&__EVENTARGUMENT=&__EVENTVALIDATION=[redacted]&txtUserName=admin&txtPassword=[redacted]&btnLogin=Login"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/",
+    "resourceType": "document",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 302,
+    "url": "http://194.163.172.42:7007/Login.aspx?ReturnUrl=%2f",
+    "contentType": "text/html; charset=utf-8",
+    "bodyError": "response.text: Response body is unavailable for redirect responses"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/awesomplete.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/prettyPhoto.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/selectize.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/selectize.default.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/accounting.min.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/moment.min.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/jquery.prettyPhoto.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/selectize.min.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/vue.min.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/awesomplete.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/kit.pagelocks.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=JoBkLzP19aTuxbWOhHobYnUE7K-Qavo2wDyAVzGeprFqYI_YLS49sTPJfarRTdEP7XA7a-hss0z1R1svdAG-qQ2&t=638914472334897068",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/images/logo-farm-a.png",
+    "resourceType": "image",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/kit.autocomplete.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/treeview.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/kit.navigation.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/* arabic */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2) format('woff2');\r\n  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE80-FEFC;\r\n}\r\n/* latin-ext */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/iZqLGfCYEEkWEsr6HQRnSQ.woff2) format('woff2');\r\n  unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;\r\n}\r\n/* latin */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2) format('woff2');\r\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215;\r\n}\r\n\r\n* {\r\n\tdirection: ltr;\r\n\tfont-family: 'Cairo', sans-serif;\r\n\tfont-weight: normal;\r\n\tline-height: 1.35;\r\n}\r\n\r\nbody {\r\n\tfont-size: 16px;\r\n}\r\n\r\n/*General*/\r\nhtml,body,form{margin:0;padding:0;} a img{border:0} ul,li{margin:0;padding:0;list-style:none;}\r\nh1,h2,h3,h4,h5,h6{margin:0}\r\n"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/",
+    "contentType": "text/html; charset=utf-8",
+    "bodyPreview": "\r\n<!doctype html>\r\n<html>\r\n<head><meta charset=\"utf-8\" /><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /><meta name=\"viewport\" content=\"width=device-width, maximum-scale=1\" />\r\n        <link rel=\"icon\" type=\"image/png\" href=\"/images/favicon-farm.png\" />\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/awesomplete.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/font-awesome.min.css?modified=20251028205359\"  />\r\n    <link rel=\"stylesheet\" href=\"/css/pikaday.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/prettyPhoto.css?modified=20251028205359\" media=\"screen\"/>\r\n    <link rel=\"stylesheet\" href=\"/css/selectize.css?modified=20251028205359\" media='screen' />\r\n    <link rel=\"stylesheet\" href=\"/css/selectize.default.css?modified=20251028205359\" media='screen' />\r\n    <link rel=\"stylesheet\" href=\"/css/kit.css?modified=20251028205359\" />\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/arabic.css?modified=20251028205358\" />\r\n    \r\n\r\n    <script src=\"/js/jquery.min.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/accounting.min.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/moment.min.js?modified=20251028205408\"></script>\r\n"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "contentType": "application/x-javascript",
+    "bodyPreview": "function WebForm_PostBackOptions(eventTarget, eventArgument, validation, validationGroup, actionUrl, trackFocus, clientSubmit) {\r\n    this.eventTarget = eventTarget;\r\n    this.eventArgument = eventArgument;\r\n    this.validation = validation;\r\n    this.validationGroup = validationGroup;\r\n    this.actionUrl = actionUrl;\r\n    this.trackFocus = trackFocus;\r\n    this.clientSubmit = clientSubmit;\r\n}\r\nfunction WebForm_DoPostBackWithOptions(options) {\r\n    var validationResult = true;\r\n    if (options.validation) {\r\n        if (typeof(Page_ClientValidate) == 'function') {\r\n            validationResult = Page_ClientValidate(options.validationGroup);\r\n        }\r\n    }\r\n    if (validationResult) {\r\n        if ((typeof(options.actionUrl) != \"undefined\") && (options.actionUrl != null) && (options.actionUrl.length > 0)) {\r\n            theForm.action = options.actionUrl;\r\n        }\r\n        if (options.trackFocus) {\r\n            var lastFocus = theForm.elements[\"__LASTFOCUS\"];\r\n            if ((typeof(lastFocus) != \"undefined\") && (lastFocus != null)) {\r\n                if (typeof(document.activeElement) == \"undefined\") {\r\n                    lastFocus.value = options.eventTarget;\r\n              "
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=JoBkLzP19aTuxbWOhHobYnUE7K-Qavo2wDyAVzGeprFqYI_YLS49sTPJfarRTdEP7XA7a-hss0z1R1svdAG-qQ2&t=638914472334897068",
+    "contentType": "application/x-javascript",
+    "bodyPreview": "function WebForm_FindFirstFocusableChild(control) {\r\n    if (!control || !(control.tagName)) {\r\n        return null;\r\n    }\r\n    var tagName = control.tagName.toLowerCase();\r\n    if (tagName == \"undefined\") {\r\n        return null;\r\n    }\r\n    var children = control.childNodes;\r\n    if (children) {\r\n        for (var i = 0; i < children.length; i++) {\r\n            try {\r\n                if (WebForm_CanFocus(children[i])) {\r\n                    return children[i];\r\n                }\r\n                else {\r\n                    var focused = WebForm_FindFirstFocusableChild(children[i]);\r\n                    if (WebForm_CanFocus(focused)) {\r\n                        return focused;\r\n                    }\r\n                }\r\n            } catch (e) {\r\n            }\r\n        }\r\n    }\r\n    return null;\r\n}\r\nfunction WebForm_AutoFocus(focusId) {\r\n    var targetControl;\r\n    if (__nonMSDOMBrowser) {\r\n        targetControl = document.getElementById(focusId);\r\n    }\r\n    else {\r\n        targetControl = document.all[focusId];\r\n    }\r\n    var focused = targetControl;\r\n    if (targetControl && (!WebForm_CanFocus(targetControl)) ) {\r\n        focused = WebForm_FindFirstFocusableChild(targetControl);\r"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/*!\n *  Font Awesome 4.7.0 by @davegandy - http://fontawesome.io - @fontawesome\n *  License - http://fontawesome.io/license (Font: SIL OFL 1.1, CSS: MIT License)\n */@font-face{font-family:'FontAwesome';src:url('../fonts/fontawesome-webfont.eot?v=4.7.0');src:url('../fonts/fontawesome-webfont.eot?#iefix&v=4.7.0') format('embedded-opentype'),url('../fonts/fontawesome-webfont.woff2?v=4.7.0') format('woff2'),url('../fonts/fontawesome-webfont.woff?v=4.7.0') format('woff'),url('../fonts/fontawesome-webfont.ttf?v=4.7.0') format('truetype'),url('../fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular') format('svg');font-weight:normal;font-style:normal}.fa{display:inline-block;font:normal normal normal 14px/1 FontAwesome;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.fa-lg{font-size:1.33333333em;line-height:.75em;vertical-align:-15%}.fa-2x{font-size:2em}.fa-3x{font-size:3em}.fa-4x{font-size:4em}.fa-5x{font-size:5em}.fa-fw{width:1.28571429em;text-align:center}.fa-ul{padding-left:0;margin-left:2.14285714em;list-style-type:none}.fa-ul>li{position:relative}.fa-li{position:absolute;left:-2.14285714em;width:2.14285714em;top:.1428571"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "@charset \"UTF-8\";\r\n\r\n/*!\r\n * Pikaday\r\n * Copyright © 2014 David Bushell | BSD & MIT license | http://dbushell.com/\r\n */\r\n\r\n.pika-single {\r\n    z-index: 9999;\r\n    display: block;\r\n    position: relative;\r\n    color: #333;\r\n    background: #fff;\r\n    border: 1px solid #ccc;\r\n    border-bottom-color: #bbb;\r\n    font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\r\n}\r\n\r\n/*\r\nclear child float (pika-lendar), using the famous micro clearfix hack\r\nhttp://nicolasgallagher.com/micro-clearfix-hack/\r\n*/\r\n.pika-single:before,\r\n.pika-single:after {\r\n    content: \" \";\r\n    display: table;\r\n}\r\n.pika-single:after { clear: both }\r\n.pika-single { *zoom: 1 }\r\n\r\n.pika-single.is-hidden {\r\n    display: none;\r\n}\r\n\r\n.pika-single.is-bound {\r\n    position: absolute;\r\n    box-shadow: 0 5px 15px -5px rgba(0,0,0,.5);\r\n}\r\n\r\n.pika-lendar {\r\n    float: left;\r\n    width: 240px;\r\n    margin: 8px;\r\n}\r\n\r\n.pika-title {\r\n    position: relative;\r\n    text-align: center;\r\n}\r\n\r\n.pika-label {\r\n    display: inline-block;\r\n    *display: inline;\r\n    position: relative;\r\n    z-index: 9999;\r\n    overflow: hidden;\r\n    margin: 0;\r\n    padding: 5px 3px;\r\n    font-size: 14px;\r\n    line-height: 20px;\r\n    font-weight: bold"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/selectize.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/**\n * selectize.css (v0.12.6)\n * Copyright (c) 2013–2015 Brian Reavis & contributors\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this\n * file except in compliance with the License. You may obtain a copy of the License at:\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software distributed under\n * the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF\n * ANY KIND, either express or implied. See the License for the specific language\n * governing permissions and limitations under the License.\n *\n * @author Brian Reavis <brian@thirdroute.com>\n */\n\n.selectize-control.plugin-drag_drop.multi > .selectize-input > div.ui-sortable-placeholder {\n  visibility: visible !important;\n  background: #f2f2f2 !important;\n  background: rgba(0, 0, 0, 0.06) !important;\n  border: 0 none !important;\n  -webkit-box-shadow: inset 0 0 12px 4px #fff;\n  box-shadow: inset 0 0 12px 4px #fff;\n}\n.selectize-control.plugin-drag_drop .ui-sortable-placeholder::after {\n  content: '!';\n  visibility: hidden;\n}\n.selectize-control.plugin-drag_drop .ui-sortable-helper {\n  -webkit-box-shadow:"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/awesomplete.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": ".awesomplete [hidden] {\n    display: none;\n}\n\n.awesomplete .visually-hidden {\n    position: absolute;\n    clip: rect(0, 0, 0, 0);\n}\n\n.awesomplete {\n    display: inline-block;\n    position: relative;\n}\n\n.awesomplete > input {\n    display: block;\n}\n\n.awesomplete > ul {\n    position: absolute;\n    left: 0;\n    z-index: 2;\n    min-width: 100%;\n    box-sizing: border-box;\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    background: #fff;\n}\n\n.awesomplete.top > ul {\n    bottom: 100%;\n}\n\n.awesomplete > ul:empty {\n    display: none;\n}\n\n.awesomplete > ul {\n\tborder-radius: .3em;\n\tmargin: .2em 0 0;\n\tbackground: hsla(0,0%,100%,.9);\n\tbackground: linear-gradient(to bottom right, white, hsla(0,0%,100%,.8));\n\tborder: 1px solid rgba(0,0,0,.3);\n\tbox-shadow: .05em .2em .6em rgba(0,0,0,.2);\n\ttext-shadow: none;\n}\n\n@supports (transform: scale(0)) {\n\t.awesomplete > ul {\n\t\ttransition: .3s cubic-bezier(.4,.2,.5,1.4);\n\t\ttransform-origin: 1.43em -.43em;\n\t}\n\t\n\t.awesomplete > ul[hidden],\n\t.awesomplete > ul:empty {\n\t\topacity: 0;\n\t\ttransform: scale(0);\n\t\tdisplay: block;\n\t\ttransition-timing-function: ease;\n\t}\n}\n\n\t/* Pointer */\n\t.awesomplete > ul:before {\n\t\tcontent: \"\";\n\t\tposition: absolute;\n\t\ttop: -.43em;\n"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/prettyPhoto.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "div.pp_default .pp_top,div.pp_default .pp_top .pp_middle,div.pp_default .pp_top .pp_left,div.pp_default .pp_top .pp_right,div.pp_default .pp_bottom,div.pp_default .pp_bottom .pp_left,div.pp_default .pp_bottom .pp_middle,div.pp_default .pp_bottom .pp_right{height:13px}\ndiv.pp_default .pp_top .pp_left{background:url(../images/prettyPhoto/default/sprite.png) -78px -93px no-repeat}\ndiv.pp_default .pp_top .pp_middle{background:url(../images/prettyPhoto/default/sprite_x.png) top left repeat-x}\ndiv.pp_default .pp_top .pp_right{background:url(../images/prettyPhoto/default/sprite.png) -112px -93px no-repeat}\ndiv.pp_default .pp_content .ppt{color:#f8f8f8}\ndiv.pp_default .pp_content_container .pp_left{background:url(../images/prettyPhoto/default/sprite_y.png) -7px 0 repeat-y;padding-left:13px}\ndiv.pp_default .pp_content_container .pp_right{background:url(../images/prettyPhoto/default/sprite_y.png) top right repeat-y;padding-right:13px}\ndiv.pp_default .pp_next:hover{background:url(../images/prettyPhoto/default/sprite_next.png) center right no-repeat;cursor:pointer}\ndiv.pp_default .pp_previous:hover{background:url(../images/prettyPhoto/default/sprite_prev.png) center left no-repeat;cursor:point"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/selectize.default.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/**\n * selectize.default.css (v0.12.6) - Default Theme\n * Copyright (c) 2013–2015 Brian Reavis & contributors\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this\n * file except in compliance with the License. You may obtain a copy of the License at:\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software distributed under\n * the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF\n * ANY KIND, either express or implied. See the License for the specific language\n * governing permissions and limitations under the License.\n *\n * @author Brian Reavis <brian@thirdroute.com>\n */\n.selectize-control.plugin-drag_drop.multi > .selectize-input > div.ui-sortable-placeholder {\n  visibility: visible !important;\n  background: #f2f2f2 !important;\n  background: rgba(0, 0, 0, 0.06) !important;\n  border: 0 none !important;\n  -webkit-box-shadow: inset 0 0 12px 4px #fff;\n  box-shadow: inset 0 0 12px 4px #fff;\n}\n.selectize-control.plugin-drag_drop .ui-sortable-placeholder::after {\n  content: '!';\n  visibility: hidden;\n}\n.selectize-control.plugin-drag_drop .ui-sortable-helper "
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "contentType": "text/css",
+    "bodyPreview": "* {direction: rtl;}\r\n.fA{float:right}\r\n.fB{float:left} \r\n.alignA{text-align:right}\r\n.alignB{text-align:left} \r\n.gridHeader{text-align:right;}\r\n.grid thead tr {text-align: right;}\r\n.fieldSet legend{margin:0 10px 0 0;}\r\n.fieldSetFullWidth legend{margin:0 10px 0 0;}\r\n.collapseExpandBtn{float:right;}\r\n#menu li{float:right;}\r\n.childMenu {\r\n\tborder-left: solid 1px #d2d2d2;\r\n\tborder-right: none;\r\n\tpadding: 0 3px 0px 0px;\r\n\tborder-bottom-left-radius: 10px;\r\n\tborder-bottom-right-radius: 5px;\r\n}\r\n.menuDropSup{padding:0 5px 10px 0}\r\n.menuDropCol{border-right:none;border-left:dotted 1px #313131}\r\n.menuDropSup ul li{margin:5px 5px 0 0;padding:0 7px 0 0;}\r\n.totalLabelCell{text-align:left;}\r\n.tdAlign {text-align:right;}\r\n#salesInvoiceTotals {margin-right:600px;}\r\n.totalFooterText{text-align:left;}\r\n.tab {padding:0px 5px 0 0;}\r\n.tab li {margin:5px 0 0px 10px;float:right;}\r\n.dropdown-content {\r\n\tleft:0;\r\n}\r\n.awesomplete > ul {\r\n\tright: 0;\r\n\tmin-width: 25em;\r\n}\r\n.awesomplete > ul:before {\r\n\tleft:0;\r\n\tright: 1em;\r\n}\r\n/* Skeleton Grid\r\n�������������������������������������������������� */\r\n.column,\r\n.columns {\r\n  float: right;}\r\n\r\n/* For devices larger than 550px */\r\n@media (min-width: 550px) {\r\n  .co"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/accounting.min.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "var origParseFloat = parseFloat; //Keeping a reference for the original parseFloat().\n/*!\n * accounting.js v0.3.2, copyright 2011 Joss Crowcroft, MIT license, http://josscrowcroft.github.com/accounting.js\n */\n(function(p,z){function q(a){return!!(\"\"===a||a&&a.charCodeAt&&a.substr)}function m(a){return u?u(a):\"[object Array]\"===v.call(a)}function r(a){return\"[object Object]\"===v.call(a)}function s(a,b){var d,a=a||{},b=b||{};for(d in b)b.hasOwnProperty(d)&&null==a[d]&&(a[d]=b[d]);return a}function j(a,b,d){var c=[],e,h;if(!a)return c;if(w&&a.map===w)return a.map(b,d);for(e=0,h=a.length;e<h;e++)c[e]=b.call(d,a[e],e,a);return c}function n(a,b){a=Math.round(Math.abs(a));return isNaN(a)?b:a}function x(a){var b=c.settings.currency.format;\"function\"===typeof a&&(a=a());return q(a)&&a.match(\"%v\")?{pos:a,neg:a.replace(\"-\",\"\").replace(\"%v\",\"-%v\"),zero:a}:!a||!a.pos||!a.pos.match(\"%v\")?!q(b)?b:c.settings.currency.format={pos:b,neg:b.replace(\"%v\",\"-%v\"),zero:b}:a}var c={version:\"0.3.2\",settings:{currency:{symbol:\"$\",format:\"%s%v\",decimal:\".\",thousand:\",\",precision:2,grouping:3},number:{precision:0,grouping:3,thousand:\",\",decimal:\".\"}}},w=Array.prototype.map,u=Array.isArray,v=Object.prototype.to"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/jquery.prettyPhoto.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/* ------------------------------------------------------------------------\n\tClass: prettyPhoto\n\tUse: Lightbox clone for jQuery\n\tAuthor: Stephane Caron (http://www.no-margin-for-errors.com)\n\tVersion: 3.1.4\n------------------------------------------------------------------------- */\n\n(function($){$.prettyPhoto={version:'3.1.4'};$.fn.prettyPhoto=function(pp_settings){pp_settings=jQuery.extend({hook:'rel',animation_speed:'fast',ajaxcallback:function(){},slideshow:5000,autoplay_slideshow:false,opacity:0.80,show_title:true,allow_resize:true,allow_expand:true,default_width:500,default_height:344,counter_separator_label:'/',theme:'pp_default',horizontal_padding:20,hideflash:false,wmode:'opaque',autoplay:true,modal:false,deeplinking:true,overlay_gallery:true,overlay_gallery_max:30,keyboard_shortcuts:true,changepicturecallback:function(){},callback:function(){},ie6_fallback:true,markup:'<div class=\"pp_pic_holder\"> \\\n      <div class=\"ppt\">&nbsp;</div> \\\n      <div class=\"pp_top\"> \\\n       <div class=\"pp_left\"></div> \\\n       <div class=\"pp_middle\"></div> \\\n       <div class=\"pp_right\"></div> \\\n      </div> \\\n      <div class=\"pp_content_container\"> \\\n       <div class=\"pp_left\"> \\\n       <d"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/selectize.min.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*! selectize.js - v0.12.6 | https://github.com/selectize/selectize.js | Apache License (v2) */\n\n!function(a,b){\"function\"==typeof define&&define.amd?define(\"sifter\",b):\"object\"==typeof exports?module.exports=b():a.Sifter=b()}(this,function(){var a=function(a,b){this.items=a,this.settings=b||{diacritics:!0}};a.prototype.tokenize=function(a){if(!(a=e(String(a||\"\").toLowerCase()))||!a.length)return[];var b,c,d,g,i=[],j=a.split(/ +/);for(b=0,c=j.length;b<c;b++){if(d=f(j[b]),this.settings.diacritics)for(g in h)h.hasOwnProperty(g)&&(d=d.replace(new RegExp(g,\"g\"),h[g]));i.push({string:j[b],regex:new RegExp(d,\"i\")})}return i},a.prototype.iterator=function(a,b){var c;c=g(a)?Array.prototype.forEach||function(a){for(var b=0,c=this.length;b<c;b++)a(this[b],b,this)}:function(a){for(var b in this)this.hasOwnProperty(b)&&a(this[b],b,this)},c.apply(a,[b])},a.prototype.getScoreFunction=function(a,b){var c,e,f,g,h;c=this,a=c.prepareSearch(a,b),f=a.tokens,e=a.options.fields,g=f.length,h=a.options.nesting;var i=function(a,b){var c,d;return a?(a=String(a||\"\"),-1===(d=a.search(b.regex))?0:(c=b.string.length/a.length,0===d&&(c+=.5),c)):0},j=function(){var a=e.length;return a?1===a?function(a,b){return i"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/kit.pagelocks.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "function renewPageLock(url, sessionID) {\r\n\tsetInterval(function () {\r\n\t\t$.post(\"/Handlers/PageLocks.ashx\",\r\n\t\t\t{\r\n\t\t\t\turl: url,\r\n\t\t\t\tsessionID: sessionID\r\n\t\t\t}, function () { });\r\n\t}, 10000);\r\n}"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/awesomplete.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/**\n * Simple, lightweight, usable local autocomplete library for modern browsers\n * Because there weren’t enough autocomplete scripts in the world? Because I’m completely insane and have NIH syndrome? Probably both. :P\n * @author Lea Verou http://leaverou.github.io/awesomplete\n * MIT license\n */\n\n(function () {\n\nvar _ = function (input, o) {\n\tvar me = this;\n\n\tvar focused = (input === document.activeElement);\n\t\n    // Keep track of number of instances for unique IDs\n    Awesomplete.count = (Awesomplete.count || 0) + 1;\n    this.count = Awesomplete.count;\n\n\t// Setup\n\n\tthis.isOpened = false;\n\n\tthis.input = $(input);\n\tthis.input.setAttribute(\"autocomplete\", \"off\");\n\tthis.input.setAttribute(\"aria-owns\", \"awesomplete_list_\" + this.count);\n\tthis.input.setAttribute(\"role\", \"combobox\");\n\n\to = o || {};\n\n\tconfigure(this, {\n\t\tminChars: 2,\n\t\tmaxItems: 10,\n\t\tautoFirst: false,\n\t\tdata: _.DATA,\n\t\tfilter: _.FILTER_CONTAINS,\n\t\tsort: o.sort === false ? false : _.SORT_BYLENGTH,\n\t\titem: _.ITEM,\n\t\treplace: _.REPLACE\n\t}, o);\n\n\tthis.index = -1;\n\n\t// Create necessary elements\n\n\tthis.container = $.create(\"div\", {\n\t    className: \"awesomplete\" +\n            (input.hasAttribute(\"AutoCompletePosition\") ? \" \" +"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/moment.min.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "//! moment.js\n//! version : 2.10.6\n//! authors : Tim Wood, Iskren Chernev, Moment.js contributors\n//! license : MIT\n//! momentjs.com\n!function(a,b){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=b():\"function\"==typeof define&&define.amd?define(b):a.moment=b()}(this,function(){\"use strict\";function a(){return Hc.apply(null,arguments)}function b(a){Hc=a}function c(a){return\"[object Array]\"===Object.prototype.toString.call(a)}function d(a){return a instanceof Date||\"[object Date]\"===Object.prototype.toString.call(a)}function e(a,b){var c,d=[];for(c=0;c<a.length;++c)d.push(b(a[c],c));return d}function f(a,b){return Object.prototype.hasOwnProperty.call(a,b)}function g(a,b){for(var c in b)f(b,c)&&(a[c]=b[c]);return f(b,\"toString\")&&(a.toString=b.toString),f(b,\"valueOf\")&&(a.valueOf=b.valueOf),a}function h(a,b,c,d){return Ca(a,b,c,d,!0).utc()}function i(){return{empty:!1,unusedTokens:[],unusedInput:[],overflow:-2,charsLeftOver:0,nullInput:!1,invalidMonth:null,invalidFormat:!1,userInvalidated:!1,iso:!1}}function j(a){return null==a._pf&&(a._pf=i()),a._pf}function k(a){if(null==a._isValid){var b=j(a);a._isValid=!(isNaN(a._d.getTime())||!(b.overflow<0)||b.empty||b.invali"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*! jQuery v1.7.2 jquery.com | jquery.org/license */\n(function(a,b){function cy(a){return f.isWindow(a)?a:a.nodeType===9?a.defaultView||a.parentWindow:!1}function cu(a){if(!cj[a]){var b=c.body,d=f(\"<\"+a+\">\").appendTo(b),e=d.css(\"display\");d.remove();if(e===\"none\"||e===\"\"){ck||(ck=c.createElement(\"iframe\"),ck.frameBorder=ck.width=ck.height=0),b.appendChild(ck);if(!cl||!ck.createElement)cl=(ck.contentWindow||ck.contentDocument).document,cl.write((f.support.boxModel?\"<!doctype html>\":\"\")+\"<html><body>\"),cl.close();d=cl.createElement(a),cl.body.appendChild(d),e=f.css(d,\"display\"),b.removeChild(ck)}cj[a]=e}return cj[a]}function ct(a,b){var c={};f.each(cp.concat.apply([],cp.slice(0,b)),function(){c[this]=a});return c}function cs(){cq=b}function cr(){setTimeout(cs,0);return cq=f.now()}function ci(){try{return new a.ActiveXObject(\"Microsoft.XMLHTTP\")}catch(b){}}function ch(){try{return new a.XMLHttpRequest}catch(b){}}function cb(a,c){a.dataFilter&&(c=a.dataFilter(c,a.dataType));var d=a.dataTypes,e={},g,h,i=d.length,j,k=d[0],l,m,n,o,p;for(g=1;g<i;g++){if(g===1)for(h in a.converters)typeof h==\"string\"&&(e[h.toLowerCase()]=a.converters[h]);l=k,k=d[g];if(k===\"*\")k=l;else if(l!==\"*\"&&l!==k){m=l"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/images/logo-farm-a.png",
+    "contentType": "image/png"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "var kit = {\r\n    archive: {},\r\n    multiValue: {}, \r\n    excel: {}\r\n};\r\n\r\nkit.bindReady = function () {\r\n    function ready() {\r\n        try {\r\n            $('select[multiple=multiple], .lookup select, select.selectizable').selectize({\r\n                highlight: false,\r\n                searchField: ['text', 'value']\r\n            });\r\n        }\r\n        catch (err) { }\r\n\r\n        if ($.prettyPhoto) {\r\n            $(\"a[rel^='prettyPhoto']\").prettyPhoto({ social_tools: false, deeplinking: false, default_height: 450 });\r\n        }\r\n\r\n        bindDatePicker();\r\n        \r\n        $('.disabled').attr('disabled', 'disabled');;\r\n        \r\n        $(\":input[onblur*='formatTextBoxValue(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueCurrency(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValueCurrency(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValue3(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue3(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueInt(this)']\").each(function () {\r\n            $(this).value = form"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/vue.min.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*!\n * Vue.js v2.5.1\n * (c) 2014-2017 Evan You\n * Released under the MIT License.\n */\n!function(e,t){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=t():\"function\"==typeof define&&define.amd?define(t):e.Vue=t()}(this,function(){\"use strict\";function e(e){return void 0===e||null===e}function t(e){return void 0!==e&&null!==e}function n(e){return!0===e}function r(e){return!1===e}function i(e){return\"string\"==typeof e||\"number\"==typeof e||\"boolean\"==typeof e}function o(e){return null!==e&&\"object\"==typeof e}function a(e){return\"[object Object]\"===Ci.call(e)}function s(e){return\"[object RegExp]\"===Ci.call(e)}function c(e){var t=parseFloat(String(e));return t>=0&&Math.floor(t)===t&&isFinite(e)}function u(e){return null==e?\"\":\"object\"==typeof e?JSON.stringify(e,null,2):String(e)}function l(e){var t=parseFloat(e);return isNaN(t)?e:t}function f(e,t){for(var n=Object.create(null),r=e.split(\",\"),i=0;i<r.length;i++)n[r[i]]=!0;return t?function(e){return n[e.toLowerCase()]}:function(e){return n[e]}}function d(e,t){if(e.length){var n=e.indexOf(t);if(n>-1)return e.splice(n,1)}}function p(e,t){return ki.call(e,t)}function v(e){var t=Object.create(null);return function(n){return"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/treeview.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "function OnTreeClick(evt) {\r\n    var src = window.event != window.undefined ? window.event.srcElement : evt.target;\r\n    var isChkBoxClick = (src.tagName.toLowerCase() == \"input\" && src.type == \"checkbox\");\r\n    if (isChkBoxClick) {\r\n        var parentTable = GetParentByTagName(\"table\", src);\r\n        var nxtSibling = parentTable.nextSibling;\r\n        if (nxtSibling && nxtSibling.nodeType == 1)//check if nxt sibling is not null & is an element node\r\n        {\r\n            if (nxtSibling.tagName.toLowerCase() == \"div\") //if node has children\r\n            {\r\n                //check or uncheck children at all levels\r\n                CheckUncheckChildren(parentTable.nextSibling, src.checked);\r\n            }\r\n        }\r\n        //check or uncheck parents at all levels\r\n        CheckUncheckParents(src, src.checked);\r\n    }\r\n}\r\n\r\nfunction CheckUncheckChildren(childContainer, check) {\r\n    var childChkBoxes = childContainer.getElementsByTagName(\"input\");\r\n    var childChkBoxCount = childChkBoxes.length;\r\n    for (var i = 0; i < childChkBoxCount; i++) {\r\n        childChkBoxes[i].checked = check;\r\n    }\r\n}\r\n\r\nfunction CheckUncheckParents(srcChild, check) {\r\n    var parentDiv = GetParentByTag"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/kit.autocomplete.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "kit.bindAutoComplete = function () {\r\n    bindOperationsAutocomplete();\r\n    bindBlocksAutocomplete();\r\n    bindItemsAutocomplete();\r\n    bindAccountingAutocomplete();\r\n    bindLookupAutocomplete();\r\n    bindCustomersAutocomplete();\r\n    bindItemsGroupsAutocomplete();\r\n    bindPackhouseWorkersAutocomplete();\r\n    bindWorkingEmployeesAutocomplete();\r\n    bindVendorsAutocomplete();\r\n    bindPurchaseInvoiceAutocomplete();\r\n    bindSalesInvoiceAutocomplete();\r\n    bindShippingPolicyAutocomplete();\r\n    bindPurchaseRepresentativesAutocomplete();\r\n    bindAssetsAutocomplete();\r\n    bindSectorsAutocomplete();\r\n\r\n    function addBranchFilter(query) {\r\n        if (kit.branchID) {\r\n            return query + \"BranchID=\" + kit.branchID + \"&\";\r\n        }\r\n        else {\r\n            return query;\r\n        }\r\n    }\r\n\r\n    function bindOperationsAutocomplete() {\r\n        var itemsElements = document.querySelectorAll(\"input[AutoCompleteSource='Operations']\");\r\n\r\n        itemsElements.forEach(function (el, i) {\r\n            if (el.attributes[\"aria-owns\"]) {\r\n                return;\r\n            }\r\n\r\n            var items = [];\r\n            var queryLink = \"/Handlers/OperationsAutoComplete.ashx?\";\r"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/DefaultNotifications.aspx",
+    "resourceType": "document",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/Calendar/Calendar.html?v=20251016",
+    "resourceType": "document",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/Packing/Documents/PalletsBalance.aspx",
+    "resourceType": "document",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/images/navDropBg.gif",
+    "resourceType": "image",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*!\r\n * Pikaday\r\n *\r\n * Copyright © 2014 David Bushell | BSD & MIT license | https://github.com/dbushell/Pikaday\r\n */\r\n\r\n(function (root, factory)\r\n{\r\n    'use strict';\r\n\r\n    var moment;\r\n    if (typeof exports === 'object') {\r\n        // CommonJS module\r\n        // Load moment.js as an optional dependency\r\n        try { moment = require('moment'); } catch (e) {}\r\n        module.exports = factory(moment);\r\n    } else if (typeof define === 'function' && define.amd) {\r\n        // AMD. Register as an anonymous module.\r\n        define(function (req)\r\n        {\r\n            // Load moment.js as an optional dependency\r\n            var id = 'moment';\r\n            try { moment = req(id); } catch (e) {}\r\n            return factory(moment);\r\n        });\r\n    } else {\r\n        root.Pikaday = factory(root.moment);\r\n    }\r\n}(this, function (moment)\r\n{\r\n    'use strict';\r\n\r\n    /**\r\n     * feature detection and helper functions\r\n     */\r\n    var hasMoment = typeof moment === 'function',\r\n\r\n    hasEventListeners = !!window.addEventListener,\r\n\r\n    document = window.document,\r\n\r\n    sto = window.setTimeout,\r\n\r\n    addEvent = function(el, e, callback, capture)\r\n    {\r\n        if (hasEventListeners"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/api/menu/?userID=1",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/kit.navigation.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "function showMenu(menu) {\r\n    menu.style.display = \"block\";\r\n    $(\"#\" + menu.id + \"_m\").addClass('selected');\r\n}\r\n\r\nfunction hideMenu(menu) {\r\n    menu.style.display = 'none';\r\n    $(\"#\" + menu.id + \"_m\").removeClass('selected');\r\n}\r\n\r\n// define the item component\r\nVue.component('item', {\r\n    template: '#item-template',\r\n    props: {\r\n        model: Object\r\n    },\r\n    data: function () {\r\n        return {\r\n            open: false\r\n        }\r\n    },\r\n    computed: {\r\n        isFolder: function () {\r\n            return this.model.children.length > 0\r\n        }\r\n    },\r\n    methods: {\r\n        toggle: function () {\r\n            if (this.isFolder) {\r\n                this.open = !this.open\r\n            }\r\n        }\r\n    }\r\n})\r\n\r\nvar vueMenu = new Vue({\r\n    el: \"#navWrapper\",\r\n    created: function () {\r\n        this.fetchData();\r\n    },\r\n    data: {\r\n        menu: []\r\n    },\r\n    methods: {\r\n        fetchData: function () {\r\n            $.getJSON('/api/menu/?userID=' + kit.userID, function (data) {\r\n                vueMenu.$data.menu = data;\r\n            });\r\n        }\r\n    }\r\n});\r\n\r\nfunction showDropdown(dropdownId) {\r\n    document.getElementById(dropdownId).classList.toggle(\"show"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/images/navDropBg.gif",
+    "contentType": "image/gif"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/fullcalendar.min.css",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/prettyPhoto.css",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/jquery.min.js",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/moment.min.js",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/accounting.min.js?v=4",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/fullcalendar.min.js",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/jquery.prettyPhoto.js",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Calendar/Calendar.html?v=20251016",
+    "contentType": "text/html",
+    "bodyPreview": "<!DOCTYPE html>\r\n<html>\r\n    <head>\r\n        <meta charset='utf-8' />\r\n        <link href='/css/fullcalendar.min.css' rel='stylesheet' />\r\n        <link rel=\"stylesheet\" href=\"/css/prettyPhoto.css\" type=\"text/css\" media=\"screen\" title=\"prettyPhoto main stylesheet\" charset=\"utf-8\" />\r\n        \r\n        <script src='/js/jquery.min.js'></script>\r\n        <script src='/js/moment.min.js'></script>\r\n        <script src=\"/js/accounting.min.js?v=4\"></script>\r\n        <script src='/js/fullcalendar.min.js'></script>\r\n        <script src=\"/js/jquery.prettyPhoto.js\"  charset=\"utf-8\"></script>\r\n        <script>\r\n            $(document).ready(function() {\r\n                $('#calendar').fullCalendar({\r\n                    header: {\r\n                        left: 'prev,next today',\r\n                        center: 'title',\r\n                        right: 'newEventButton'\r\n                    },\r\n                    displayEventTime: false,\r\n                    slotEventOverlap: false,\r\n                    editable: false,\r\n                    eventLimit: false, // allow 'more' link when too many events\r\n                    events: {\r\n                        url: 'CalendarSource.aspx',\r\n          "
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/prettyPhoto.css",
+    "contentType": "text/css",
+    "bodyPreview": "div.pp_default .pp_top,div.pp_default .pp_top .pp_middle,div.pp_default .pp_top .pp_left,div.pp_default .pp_top .pp_right,div.pp_default .pp_bottom,div.pp_default .pp_bottom .pp_left,div.pp_default .pp_bottom .pp_middle,div.pp_default .pp_bottom .pp_right{height:13px}\ndiv.pp_default .pp_top .pp_left{background:url(../images/prettyPhoto/default/sprite.png) -78px -93px no-repeat}\ndiv.pp_default .pp_top .pp_middle{background:url(../images/prettyPhoto/default/sprite_x.png) top left repeat-x}\ndiv.pp_default .pp_top .pp_right{background:url(../images/prettyPhoto/default/sprite.png) -112px -93px no-repeat}\ndiv.pp_default .pp_content .ppt{color:#f8f8f8}\ndiv.pp_default .pp_content_container .pp_left{background:url(../images/prettyPhoto/default/sprite_y.png) -7px 0 repeat-y;padding-left:13px}\ndiv.pp_default .pp_content_container .pp_right{background:url(../images/prettyPhoto/default/sprite_y.png) top right repeat-y;padding-right:13px}\ndiv.pp_default .pp_next:hover{background:url(../images/prettyPhoto/default/sprite_next.png) center right no-repeat;cursor:pointer}\ndiv.pp_default .pp_previous:hover{background:url(../images/prettyPhoto/default/sprite_prev.png) center left no-repeat;cursor:point"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/fullcalendar.min.css",
+    "contentType": "text/css",
+    "bodyPreview": "/*!\n * FullCalendar v2.7.2 Stylesheet\n * Docs & License: http://fullcalendar.io/\n * (c) 2016 Adam Shaw\n */.fc-bgevent,.fc-highlight{opacity:.3;filter:alpha(opacity=30)}.fc-icon,body .fc{font-size:1em}.fc-button-group,.fc-icon{display:inline-block}.fc-bg,.fc-row .fc-bgevent-skeleton,.fc-row .fc-highlight-skeleton{bottom:0}.fc-icon,.fc-unselectable{-khtml-user-select:none;-webkit-touch-callout:none}.fc .fc-axis,.fc button,.fc-time-grid-event .fc-time,.fc-time-grid-event.fc-short .fc-content{white-space:nowrap}.fc{direction:ltr;text-align:left}.fc-rtl{text-align:right}.fc th,.fc-basic-view .fc-week-number,.fc-icon,.fc-toolbar{text-align:center}.fc-unthemed .fc-content,.fc-unthemed .fc-divider,.fc-unthemed .fc-popover,.fc-unthemed .fc-row,.fc-unthemed tbody,.fc-unthemed td,.fc-unthemed th,.fc-unthemed thead{border-color:#ddd}.fc-unthemed .fc-popover{background-color:#fff}.fc-unthemed .fc-divider,.fc-unthemed .fc-popover .fc-header{background:#eee}.fc-unthemed .fc-popover .fc-header .fc-close{color:#666}.fc-unthemed .fc-today{background:#fcf8e3}.fc-highlight{background:#bce8f1}.fc-bgevent{background:#8fdf82}.fc-nonbusiness{background:#d7d7d7}.fc-icon{height:1em;line-height:1em;overflow:"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/* arabic */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2) format('woff2');\r\n  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE80-FEFC;\r\n}\r\n/* latin-ext */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/iZqLGfCYEEkWEsr6HQRnSQ.woff2) format('woff2');\r\n  unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;\r\n}\r\n/* latin */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2) format('woff2');\r\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215;\r\n}\r\n\r\n* {\r\n\tdirection: ltr;\r\n\tfont-family: 'Cairo', sans-serif;\r\n\tfont-weight: normal;\r\n\tline-height: 1.35;\r\n}\r\n\r\nbody {\r\n\tfont-size: 16px;\r\n}\r\n\r\n/*General*/\r\nhtml,body,form{margin:0;padding:0;} a img{border:0} ul,li{margin:0;padding:0;list-style:none;}\r\nh1,h2,h3,h4,h5,h6{margin:0}\r\n"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "contentType": "text/css",
+    "bodyPreview": "* {direction: rtl;}\r\n.fA{float:right}\r\n.fB{float:left} \r\n.alignA{text-align:right}\r\n.alignB{text-align:left} \r\n.gridHeader{text-align:right;}\r\n.grid thead tr {text-align: right;}\r\n.fieldSet legend{margin:0 10px 0 0;}\r\n.fieldSetFullWidth legend{margin:0 10px 0 0;}\r\n.collapseExpandBtn{float:right;}\r\n#menu li{float:right;}\r\n.childMenu {\r\n\tborder-left: solid 1px #d2d2d2;\r\n\tborder-right: none;\r\n\tpadding: 0 3px 0px 0px;\r\n\tborder-bottom-left-radius: 10px;\r\n\tborder-bottom-right-radius: 5px;\r\n}\r\n.menuDropSup{padding:0 5px 10px 0}\r\n.menuDropCol{border-right:none;border-left:dotted 1px #313131}\r\n.menuDropSup ul li{margin:5px 5px 0 0;padding:0 7px 0 0;}\r\n.totalLabelCell{text-align:left;}\r\n.tdAlign {text-align:right;}\r\n#salesInvoiceTotals {margin-right:600px;}\r\n.totalFooterText{text-align:left;}\r\n.tab {padding:0px 5px 0 0;}\r\n.tab li {margin:5px 0 0px 10px;float:right;}\r\n.dropdown-content {\r\n\tleft:0;\r\n}\r\n.awesomplete > ul {\r\n\tright: 0;\r\n\tmin-width: 25em;\r\n}\r\n.awesomplete > ul:before {\r\n\tleft:0;\r\n\tright: 1em;\r\n}\r\n/* Skeleton Grid\r\n�������������������������������������������������� */\r\n.column,\r\n.columns {\r\n  float: right;}\r\n\r\n/* For devices larger than 550px */\r\n@media (min-width: 550px) {\r\n  .co"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "contentType": "application/x-javascript",
+    "bodyPreview": "function WebForm_PostBackOptions(eventTarget, eventArgument, validation, validationGroup, actionUrl, trackFocus, clientSubmit) {\r\n    this.eventTarget = eventTarget;\r\n    this.eventArgument = eventArgument;\r\n    this.validation = validation;\r\n    this.validationGroup = validationGroup;\r\n    this.actionUrl = actionUrl;\r\n    this.trackFocus = trackFocus;\r\n    this.clientSubmit = clientSubmit;\r\n}\r\nfunction WebForm_DoPostBackWithOptions(options) {\r\n    var validationResult = true;\r\n    if (options.validation) {\r\n        if (typeof(Page_ClientValidate) == 'function') {\r\n            validationResult = Page_ClientValidate(options.validationGroup);\r\n        }\r\n    }\r\n    if (validationResult) {\r\n        if ((typeof(options.actionUrl) != \"undefined\") && (options.actionUrl != null) && (options.actionUrl.length > 0)) {\r\n            theForm.action = options.actionUrl;\r\n        }\r\n        if (options.trackFocus) {\r\n            var lastFocus = theForm.elements[\"__LASTFOCUS\"];\r\n            if ((typeof(lastFocus) != \"undefined\") && (lastFocus != null)) {\r\n                if (typeof(document.activeElement) == \"undefined\") {\r\n                    lastFocus.value = options.eventTarget;\r\n              "
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/DefaultNotifications.aspx",
+    "contentType": "text/html; charset=utf-8",
+    "bodyPreview": "\r\n\r\n<!DOCTYPE html>\r\n\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head>\r\n    <link rel=\"stylesheet\" href=\"/css/kit.css?modified=20251028205359\" />\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/arabic.css?modified=20251028205358\" />\r\n    <title>\r\n\tفارم كيت\r\n</title></head>\r\n<body>\r\n    <form method=\"post\" action=\"./DefaultNotifications.aspx\" id=\"form1\">\r\n<div class=\"aspNetHidden\">\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"OWln2CbEgWg/dplYQzx9Wq73+6dazqtdd0tIzKI76nAiSKCzc+xjEoH8Af/Vvov2RCP7Ko1KN3zM1yDQheSA3HaOpsrDrqeWcxfPz4Ld2UAmOleoBeO1oB1lUtPbDfsAOlvHi0FgcKmQwoYSHnhoVhqPeA8q0XG8UGhFK9s+C8Uk2W71VadVpSTpKApHo1QR\" />\r\n</div>\r\n\r\n<script type=\"text/javascript\">\r\n//<![CDATA[\r\nvar theForm = document.forms['form1'];\r\nif (!theForm) {\r\n    theForm = document.form1;\r\n}\r\nfunction __doPostBack(eventTarget, eventArgument) {\r\n    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {\r\n        theForm.__EVENTTARGET.value = eventTarget;\r\n        theForm.__EVENTARGUMENT.value = eventArgument;\r\n        theForm.submit();\r\n    }\r\n}\r\n//]]>\r\n</script>\r\n\r\n\r\n<script src=\"/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&am"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/jquery.min.js",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*! jQuery v1.7.2 jquery.com | jquery.org/license */\n(function(a,b){function cy(a){return f.isWindow(a)?a:a.nodeType===9?a.defaultView||a.parentWindow:!1}function cu(a){if(!cj[a]){var b=c.body,d=f(\"<\"+a+\">\").appendTo(b),e=d.css(\"display\");d.remove();if(e===\"none\"||e===\"\"){ck||(ck=c.createElement(\"iframe\"),ck.frameBorder=ck.width=ck.height=0),b.appendChild(ck);if(!cl||!ck.createElement)cl=(ck.contentWindow||ck.contentDocument).document,cl.write((f.support.boxModel?\"<!doctype html>\":\"\")+\"<html><body>\"),cl.close();d=cl.createElement(a),cl.body.appendChild(d),e=f.css(d,\"display\"),b.removeChild(ck)}cj[a]=e}return cj[a]}function ct(a,b){var c={};f.each(cp.concat.apply([],cp.slice(0,b)),function(){c[this]=a});return c}function cs(){cq=b}function cr(){setTimeout(cs,0);return cq=f.now()}function ci(){try{return new a.ActiveXObject(\"Microsoft.XMLHTTP\")}catch(b){}}function ch(){try{return new a.XMLHttpRequest}catch(b){}}function cb(a,c){a.dataFilter&&(c=a.dataFilter(c,a.dataType));var d=a.dataTypes,e={},g,h,i=d.length,j,k=d[0],l,m,n,o,p;for(g=1;g<i;g++){if(g===1)for(h in a.converters)typeof h==\"string\"&&(e[h.toLowerCase()]=a.converters[h]);l=k,k=d[g];if(k===\"*\")k=l;else if(l!==\"*\"&&l!==k){m=l"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/moment.min.js",
+    "contentType": "text/javascript",
+    "bodyPreview": "//! moment.js\n//! version : 2.10.6\n//! authors : Tim Wood, Iskren Chernev, Moment.js contributors\n//! license : MIT\n//! momentjs.com\n!function(a,b){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=b():\"function\"==typeof define&&define.amd?define(b):a.moment=b()}(this,function(){\"use strict\";function a(){return Hc.apply(null,arguments)}function b(a){Hc=a}function c(a){return\"[object Array]\"===Object.prototype.toString.call(a)}function d(a){return a instanceof Date||\"[object Date]\"===Object.prototype.toString.call(a)}function e(a,b){var c,d=[];for(c=0;c<a.length;++c)d.push(b(a[c],c));return d}function f(a,b){return Object.prototype.hasOwnProperty.call(a,b)}function g(a,b){for(var c in b)f(b,c)&&(a[c]=b[c]);return f(b,\"toString\")&&(a.toString=b.toString),f(b,\"valueOf\")&&(a.valueOf=b.valueOf),a}function h(a,b,c,d){return Ca(a,b,c,d,!0).utc()}function i(){return{empty:!1,unusedTokens:[],unusedInput:[],overflow:-2,charsLeftOver:0,nullInput:!1,invalidMonth:null,invalidFormat:!1,userInvalidated:!1,iso:!1}}function j(a){return null==a._pf&&(a._pf=i()),a._pf}function k(a){if(null==a._isValid){var b=j(a);a._isValid=!(isNaN(a._d.getTime())||!(b.overflow<0)||b.empty||b.invali"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/*!\n *  Font Awesome 4.7.0 by @davegandy - http://fontawesome.io - @fontawesome\n *  License - http://fontawesome.io/license (Font: SIL OFL 1.1, CSS: MIT License)\n */@font-face{font-family:'FontAwesome';src:url('../fonts/fontawesome-webfont.eot?v=4.7.0');src:url('../fonts/fontawesome-webfont.eot?#iefix&v=4.7.0') format('embedded-opentype'),url('../fonts/fontawesome-webfont.woff2?v=4.7.0') format('woff2'),url('../fonts/fontawesome-webfont.woff?v=4.7.0') format('woff'),url('../fonts/fontawesome-webfont.ttf?v=4.7.0') format('truetype'),url('../fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular') format('svg');font-weight:normal;font-style:normal}.fa{display:inline-block;font:normal normal normal 14px/1 FontAwesome;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.fa-lg{font-size:1.33333333em;line-height:.75em;vertical-align:-15%}.fa-2x{font-size:2em}.fa-3x{font-size:3em}.fa-4x{font-size:4em}.fa-5x{font-size:5em}.fa-fw{width:1.28571429em;text-align:center}.fa-ul{padding-left:0;margin-left:2.14285714em;list-style-type:none}.fa-ul>li{position:relative}.fa-li{position:absolute;left:-2.14285714em;width:2.14285714em;top:.1428571"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "@charset \"UTF-8\";\r\n\r\n/*!\r\n * Pikaday\r\n * Copyright © 2014 David Bushell | BSD & MIT license | http://dbushell.com/\r\n */\r\n\r\n.pika-single {\r\n    z-index: 9999;\r\n    display: block;\r\n    position: relative;\r\n    color: #333;\r\n    background: #fff;\r\n    border: 1px solid #ccc;\r\n    border-bottom-color: #bbb;\r\n    font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\r\n}\r\n\r\n/*\r\nclear child float (pika-lendar), using the famous micro clearfix hack\r\nhttp://nicolasgallagher.com/micro-clearfix-hack/\r\n*/\r\n.pika-single:before,\r\n.pika-single:after {\r\n    content: \" \";\r\n    display: table;\r\n}\r\n.pika-single:after { clear: both }\r\n.pika-single { *zoom: 1 }\r\n\r\n.pika-single.is-hidden {\r\n    display: none;\r\n}\r\n\r\n.pika-single.is-bound {\r\n    position: absolute;\r\n    box-shadow: 0 5px 15px -5px rgba(0,0,0,.5);\r\n}\r\n\r\n.pika-lendar {\r\n    float: left;\r\n    width: 240px;\r\n    margin: 8px;\r\n}\r\n\r\n.pika-title {\r\n    position: relative;\r\n    text-align: center;\r\n}\r\n\r\n.pika-label {\r\n    display: inline-block;\r\n    *display: inline;\r\n    position: relative;\r\n    z-index: 9999;\r\n    overflow: hidden;\r\n    margin: 0;\r\n    padding: 5px 3px;\r\n    font-size: 14px;\r\n    line-height: 20px;\r\n    font-weight: bold"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/* arabic */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2) format('woff2');\r\n  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE80-FEFC;\r\n}\r\n/* latin-ext */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/iZqLGfCYEEkWEsr6HQRnSQ.woff2) format('woff2');\r\n  unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;\r\n}\r\n/* latin */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2) format('woff2');\r\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215;\r\n}\r\n\r\n* {\r\n\tdirection: ltr;\r\n\tfont-family: 'Cairo', sans-serif;\r\n\tfont-weight: normal;\r\n\tline-height: 1.35;\r\n}\r\n\r\nbody {\r\n\tfont-size: 16px;\r\n}\r\n\r\n/*General*/\r\nhtml,body,form{margin:0;padding:0;} a img{border:0} ul,li{margin:0;padding:0;list-style:none;}\r\nh1,h2,h3,h4,h5,h6{margin:0}\r\n"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "contentType": "text/css",
+    "bodyPreview": "* {direction: rtl;}\r\n.fA{float:right}\r\n.fB{float:left} \r\n.alignA{text-align:right}\r\n.alignB{text-align:left} \r\n.gridHeader{text-align:right;}\r\n.grid thead tr {text-align: right;}\r\n.fieldSet legend{margin:0 10px 0 0;}\r\n.fieldSetFullWidth legend{margin:0 10px 0 0;}\r\n.collapseExpandBtn{float:right;}\r\n#menu li{float:right;}\r\n.childMenu {\r\n\tborder-left: solid 1px #d2d2d2;\r\n\tborder-right: none;\r\n\tpadding: 0 3px 0px 0px;\r\n\tborder-bottom-left-radius: 10px;\r\n\tborder-bottom-right-radius: 5px;\r\n}\r\n.menuDropSup{padding:0 5px 10px 0}\r\n.menuDropCol{border-right:none;border-left:dotted 1px #313131}\r\n.menuDropSup ul li{margin:5px 5px 0 0;padding:0 7px 0 0;}\r\n.totalLabelCell{text-align:left;}\r\n.tdAlign {text-align:right;}\r\n#salesInvoiceTotals {margin-right:600px;}\r\n.totalFooterText{text-align:left;}\r\n.tab {padding:0px 5px 0 0;}\r\n.tab li {margin:5px 0 0px 10px;float:right;}\r\n.dropdown-content {\r\n\tleft:0;\r\n}\r\n.awesomplete > ul {\r\n\tright: 0;\r\n\tmin-width: 25em;\r\n}\r\n.awesomplete > ul:before {\r\n\tleft:0;\r\n\tright: 1em;\r\n}\r\n/* Skeleton Grid\r\n�������������������������������������������������� */\r\n.column,\r\n.columns {\r\n  float: right;}\r\n\r\n/* For devices larger than 550px */\r\n@media (min-width: 550px) {\r\n  .co"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*! jQuery v1.7.2 jquery.com | jquery.org/license */\n(function(a,b){function cy(a){return f.isWindow(a)?a:a.nodeType===9?a.defaultView||a.parentWindow:!1}function cu(a){if(!cj[a]){var b=c.body,d=f(\"<\"+a+\">\").appendTo(b),e=d.css(\"display\");d.remove();if(e===\"none\"||e===\"\"){ck||(ck=c.createElement(\"iframe\"),ck.frameBorder=ck.width=ck.height=0),b.appendChild(ck);if(!cl||!ck.createElement)cl=(ck.contentWindow||ck.contentDocument).document,cl.write((f.support.boxModel?\"<!doctype html>\":\"\")+\"<html><body>\"),cl.close();d=cl.createElement(a),cl.body.appendChild(d),e=f.css(d,\"display\"),b.removeChild(ck)}cj[a]=e}return cj[a]}function ct(a,b){var c={};f.each(cp.concat.apply([],cp.slice(0,b)),function(){c[this]=a});return c}function cs(){cq=b}function cr(){setTimeout(cs,0);return cq=f.now()}function ci(){try{return new a.ActiveXObject(\"Microsoft.XMLHTTP\")}catch(b){}}function ch(){try{return new a.XMLHttpRequest}catch(b){}}function cb(a,c){a.dataFilter&&(c=a.dataFilter(c,a.dataType));var d=a.dataTypes,e={},g,h,i=d.length,j,k=d[0],l,m,n,o,p;for(g=1;g<i;g++){if(g===1)for(h in a.converters)typeof h==\"string\"&&(e[h.toLowerCase()]=a.converters[h]);l=k,k=d[g];if(k===\"*\")k=l;else if(l!==\"*\"&&l!==k){m=l"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*!\r\n * Pikaday\r\n *\r\n * Copyright © 2014 David Bushell | BSD & MIT license | https://github.com/dbushell/Pikaday\r\n */\r\n\r\n(function (root, factory)\r\n{\r\n    'use strict';\r\n\r\n    var moment;\r\n    if (typeof exports === 'object') {\r\n        // CommonJS module\r\n        // Load moment.js as an optional dependency\r\n        try { moment = require('moment'); } catch (e) {}\r\n        module.exports = factory(moment);\r\n    } else if (typeof define === 'function' && define.amd) {\r\n        // AMD. Register as an anonymous module.\r\n        define(function (req)\r\n        {\r\n            // Load moment.js as an optional dependency\r\n            var id = 'moment';\r\n            try { moment = req(id); } catch (e) {}\r\n            return factory(moment);\r\n        });\r\n    } else {\r\n        root.Pikaday = factory(root.moment);\r\n    }\r\n}(this, function (moment)\r\n{\r\n    'use strict';\r\n\r\n    /**\r\n     * feature detection and helper functions\r\n     */\r\n    var hasMoment = typeof moment === 'function',\r\n\r\n    hasEventListeners = !!window.addEventListener,\r\n\r\n    document = window.document,\r\n\r\n    sto = window.setTimeout,\r\n\r\n    addEvent = function(el, e, callback, capture)\r\n    {\r\n        if (hasEventListeners"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "var kit = {\r\n    archive: {},\r\n    multiValue: {}, \r\n    excel: {}\r\n};\r\n\r\nkit.bindReady = function () {\r\n    function ready() {\r\n        try {\r\n            $('select[multiple=multiple], .lookup select, select.selectizable').selectize({\r\n                highlight: false,\r\n                searchField: ['text', 'value']\r\n            });\r\n        }\r\n        catch (err) { }\r\n\r\n        if ($.prettyPhoto) {\r\n            $(\"a[rel^='prettyPhoto']\").prettyPhoto({ social_tools: false, deeplinking: false, default_height: 450 });\r\n        }\r\n\r\n        bindDatePicker();\r\n        \r\n        $('.disabled').attr('disabled', 'disabled');;\r\n        \r\n        $(\":input[onblur*='formatTextBoxValue(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueCurrency(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValueCurrency(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValue3(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue3(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueInt(this)']\").each(function () {\r\n            $(this).value = form"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "contentType": "application/x-javascript",
+    "bodyPreview": "function WebForm_PostBackOptions(eventTarget, eventArgument, validation, validationGroup, actionUrl, trackFocus, clientSubmit) {\r\n    this.eventTarget = eventTarget;\r\n    this.eventArgument = eventArgument;\r\n    this.validation = validation;\r\n    this.validationGroup = validationGroup;\r\n    this.actionUrl = actionUrl;\r\n    this.trackFocus = trackFocus;\r\n    this.clientSubmit = clientSubmit;\r\n}\r\nfunction WebForm_DoPostBackWithOptions(options) {\r\n    var validationResult = true;\r\n    if (options.validation) {\r\n        if (typeof(Page_ClientValidate) == 'function') {\r\n            validationResult = Page_ClientValidate(options.validationGroup);\r\n        }\r\n    }\r\n    if (validationResult) {\r\n        if ((typeof(options.actionUrl) != \"undefined\") && (options.actionUrl != null) && (options.actionUrl.length > 0)) {\r\n            theForm.action = options.actionUrl;\r\n        }\r\n        if (options.trackFocus) {\r\n            var lastFocus = theForm.elements[\"__LASTFOCUS\"];\r\n            if ((typeof(lastFocus) != \"undefined\") && (lastFocus != null)) {\r\n                if (typeof(document.activeElement) == \"undefined\") {\r\n                    lastFocus.value = options.eventTarget;\r\n              "
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Packing/Documents/PalletsBalance.aspx",
+    "contentType": "text/html; charset=utf-8",
+    "bodyPreview": "\r\n\r\n<!DOCTYPE html>\r\n\r\n<html>\r\n<head id=\"Head1\"><title>\r\n\tالباليتات\r\n</title>\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/font-awesome.min.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/pikaday.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/kit.css?modified=20251028205359\" />\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/arabic.css?modified=20251028205358\" />\r\n    \r\n\r\n    <script src=\"/js/jquery.min.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/pikaday.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/kit.js?modified=20251028205408\"></script>\r\n    <meta http-equiv=\"refresh\" content=\"20\" /></head>\r\n<body>\r\n    <form method=\"post\" action=\"./PalletsBalance.aspx\" id=\"form1\">\r\n<div class=\"aspNetHidden\">\r\n<input type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\" value=\"\" />\r\n<input type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\" value=\"\" />\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"HkGvA4vIrUNjDP9YSSndyyj0Kyy3cVTN1zMzGRWFpBcvNA1BIKGQpzFQDdtt7W/6qgzlzqcB+VRtn5a8Khy99GgxCmK0FLoMn0xgEhhmrJaY14g/uEMTGfedJIwQ7C6YArBotSJSrcB6jyZrpekq4XG8hxT2PF83DURaSGdCHesW1XN3QIWn6mZmVKTy4uxxh+LMJfjWn+g"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/accounting.min.js?v=4",
+    "contentType": "text/javascript",
+    "bodyPreview": "var origParseFloat = parseFloat; //Keeping a reference for the original parseFloat().\n/*!\n * accounting.js v0.3.2, copyright 2011 Joss Crowcroft, MIT license, http://josscrowcroft.github.com/accounting.js\n */\n(function(p,z){function q(a){return!!(\"\"===a||a&&a.charCodeAt&&a.substr)}function m(a){return u?u(a):\"[object Array]\"===v.call(a)}function r(a){return\"[object Object]\"===v.call(a)}function s(a,b){var d,a=a||{},b=b||{};for(d in b)b.hasOwnProperty(d)&&null==a[d]&&(a[d]=b[d]);return a}function j(a,b,d){var c=[],e,h;if(!a)return c;if(w&&a.map===w)return a.map(b,d);for(e=0,h=a.length;e<h;e++)c[e]=b.call(d,a[e],e,a);return c}function n(a,b){a=Math.round(Math.abs(a));return isNaN(a)?b:a}function x(a){var b=c.settings.currency.format;\"function\"===typeof a&&(a=a());return q(a)&&a.match(\"%v\")?{pos:a,neg:a.replace(\"-\",\"\").replace(\"%v\",\"-%v\"),zero:a}:!a||!a.pos||!a.pos.match(\"%v\")?!q(b)?b:c.settings.currency.format={pos:b,neg:b.replace(\"%v\",\"-%v\"),zero:b}:a}var c={version:\"0.3.2\",settings:{currency:{symbol:\"$\",format:\"%s%v\",decimal:\".\",thousand:\",\",precision:2,grouping:3},number:{precision:0,grouping:3,thousand:\",\",decimal:\".\"}}},w=Array.prototype.map,u=Array.isArray,v=Object.prototype.to"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/api/menu/?userID=1",
+    "contentType": "application/json; charset=utf-8",
+    "bodyPreview": "[{\"id\":1,\"name\":\"الحسابات\",\"columns\":[{\"id\":1,\"titles\":[{\"items\":[{\"id\":1,\"name\":\"انشاء قيد محـاسبى\",\"path\":\"/Accounting/Documents/JournalEntries.aspx\",\"title\":\"\",\"children\":[]},{\"id\":2,\"name\":\"إنشاء قيد تحويل عملة\",\"path\":\"/Accounting/Documents/ExchangeEntry.aspx\",\"title\":\"\",\"children\":[]},{\"id\":3,\"name\":\"إنشاء قيد الإقفال\",\"path\":\"/Accounting/Documents/CreateClosingJournal.aspx\",\"title\":\"\",\"children\":[]}],\"id\":1,\"name\":\"مستندات الحسـابات\"},{\"items\":[{\"id\":1,\"name\":\"انشاء صرف نقدية\",\"path\":\"/Accounting/Documents/CashPayments.aspx\",\"title\":\"\",\"children\":[]},{\"id\":2,\"name\":\"انشاء تحصيل نقدية\",\"path\":\"/Accounting/Documents/CashReceipts.aspx\",\"title\":\"\",\"children\":[]},{\"id\":3,\"name\":\"انشاء تحويل نقدية بين الخزائن\",\"path\":\"/Accounting/Documents/BoxBoxTransfers.aspx\",\"title\":\"\",\"children\":[]},{\"id\":4,\"name\":\"انشاء إيداع نقدية من الخزينة بالبنك\",\"path\":\"/Accounting/Documents/BoxBankTransfers.aspx\",\"title\":\"\",\"children\":[]},{\"id\":5,\"name\":\"إنشاء طلب صرف نقدية\",\"path\":\"/Accounting/Documents/CashTicket.aspx\",\"title\":\"\",\"children\":[]}],\"id\":2,\"name\":\"مستندات النقدية\"},{\"items\":[{\"id\":1,\"name\":\"انشاء صرف شيك\",\"path\":\"/Accounting/Documents/CheckPayments.aspx\",\"title\":\"\",\"children\":[]},{\"id\":2,"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/jquery.prettyPhoto.js",
+    "contentType": "text/javascript",
+    "bodyPreview": "/* ------------------------------------------------------------------------\n\tClass: prettyPhoto\n\tUse: Lightbox clone for jQuery\n\tAuthor: Stephane Caron (http://www.no-margin-for-errors.com)\n\tVersion: 3.1.4\n------------------------------------------------------------------------- */\n\n(function($){$.prettyPhoto={version:'3.1.4'};$.fn.prettyPhoto=function(pp_settings){pp_settings=jQuery.extend({hook:'rel',animation_speed:'fast',ajaxcallback:function(){},slideshow:5000,autoplay_slideshow:false,opacity:0.80,show_title:true,allow_resize:true,allow_expand:true,default_width:500,default_height:344,counter_separator_label:'/',theme:'pp_default',horizontal_padding:20,hideflash:false,wmode:'opaque',autoplay:true,modal:false,deeplinking:true,overlay_gallery:true,overlay_gallery_max:30,keyboard_shortcuts:true,changepicturecallback:function(){},callback:function(){},ie6_fallback:true,markup:'<div class=\"pp_pic_holder\"> \\\n      <div class=\"ppt\">&nbsp;</div> \\\n      <div class=\"pp_top\"> \\\n       <div class=\"pp_left\"></div> \\\n       <div class=\"pp_middle\"></div> \\\n       <div class=\"pp_right\"></div> \\\n      </div> \\\n      <div class=\"pp_content_container\"> \\\n       <div class=\"pp_left\"> \\\n       <d"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/fullcalendar.min.js",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*!\n * FullCalendar v2.7.2\n * Docs & License: http://fullcalendar.io/\n * (c) 2016 Adam Shaw\n */\n!function(a){\"function\"==typeof define&&define.amd?define([\"jquery\",\"moment\"],a):\"object\"==typeof exports?module.exports=a(require(\"jquery\"),require(\"moment\")):a(jQuery,moment)}(function(a,b){function c(a){return W(a,Xa)}function d(b){var c,d={views:b.views||{}};return a.each(b,function(b,e){\"views\"!=b&&(a.isPlainObject(e)&&!/(time|duration|interval)$/i.test(b)&&-1==a.inArray(b,Xa)?(c=null,a.each(e,function(a,e){/^(month|week|day|default|basic(Week|Day)?|agenda(Week|Day)?)$/.test(a)?(d.views[a]||(d.views[a]={}),d.views[a][b]=e):(c||(c={}),c[a]=e)}),c&&(d[b]=c)):d[b]=e)}),d}function e(a,b){b.left&&a.css({\"border-left-width\":1,\"margin-left\":b.left-1}),b.right&&a.css({\"border-right-width\":1,\"margin-right\":b.right-1})}function f(a){a.css({\"margin-left\":\"\",\"margin-right\":\"\",\"border-left-width\":\"\",\"border-right-width\":\"\"})}function g(){a(\"body\").addClass(\"fc-not-allowed\")}function h(){a(\"body\").removeClass(\"fc-not-allowed\")}function i(b,c,d){var e=Math.floor(c/b.length),f=Math.floor(c-e*(b.length-1)),g=[],h=[],i=[],k=0;j(b),b.each(function(c,d){var j=c===b.length-1?f:e,l=a(d).outerHeight(!0);j"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/Calendar/CalendarSource.aspx?start=2026-05-31&end=2026-07-12&_=1780849781530",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Calendar/CalendarSource.aspx?start=2026-05-31&end=2026-07-12&_=1780849781530",
+    "contentType": "application/json; charset=utf-8",
+    "bodyPreview": "[]"
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/Packing/Documents/PalletsBalance.aspx",
+    "resourceType": "document",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/*!\n *  Font Awesome 4.7.0 by @davegandy - http://fontawesome.io - @fontawesome\n *  License - http://fontawesome.io/license (Font: SIL OFL 1.1, CSS: MIT License)\n */@font-face{font-family:'FontAwesome';src:url('../fonts/fontawesome-webfont.eot?v=4.7.0');src:url('../fonts/fontawesome-webfont.eot?#iefix&v=4.7.0') format('embedded-opentype'),url('../fonts/fontawesome-webfont.woff2?v=4.7.0') format('woff2'),url('../fonts/fontawesome-webfont.woff?v=4.7.0') format('woff'),url('../fonts/fontawesome-webfont.ttf?v=4.7.0') format('truetype'),url('../fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular') format('svg');font-weight:normal;font-style:normal}.fa{display:inline-block;font:normal normal normal 14px/1 FontAwesome;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.fa-lg{font-size:1.33333333em;line-height:.75em;vertical-align:-15%}.fa-2x{font-size:2em}.fa-3x{font-size:3em}.fa-4x{font-size:4em}.fa-5x{font-size:5em}.fa-fw{width:1.28571429em;text-align:center}.fa-ul{padding-left:0;margin-left:2.14285714em;list-style-type:none}.fa-ul>li{position:relative}.fa-li{position:absolute;left:-2.14285714em;width:2.14285714em;top:.1428571"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "@charset \"UTF-8\";\r\n\r\n/*!\r\n * Pikaday\r\n * Copyright © 2014 David Bushell | BSD & MIT license | http://dbushell.com/\r\n */\r\n\r\n.pika-single {\r\n    z-index: 9999;\r\n    display: block;\r\n    position: relative;\r\n    color: #333;\r\n    background: #fff;\r\n    border: 1px solid #ccc;\r\n    border-bottom-color: #bbb;\r\n    font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\r\n}\r\n\r\n/*\r\nclear child float (pika-lendar), using the famous micro clearfix hack\r\nhttp://nicolasgallagher.com/micro-clearfix-hack/\r\n*/\r\n.pika-single:before,\r\n.pika-single:after {\r\n    content: \" \";\r\n    display: table;\r\n}\r\n.pika-single:after { clear: both }\r\n.pika-single { *zoom: 1 }\r\n\r\n.pika-single.is-hidden {\r\n    display: none;\r\n}\r\n\r\n.pika-single.is-bound {\r\n    position: absolute;\r\n    box-shadow: 0 5px 15px -5px rgba(0,0,0,.5);\r\n}\r\n\r\n.pika-lendar {\r\n    float: left;\r\n    width: 240px;\r\n    margin: 8px;\r\n}\r\n\r\n.pika-title {\r\n    position: relative;\r\n    text-align: center;\r\n}\r\n\r\n.pika-label {\r\n    display: inline-block;\r\n    *display: inline;\r\n    position: relative;\r\n    z-index: 9999;\r\n    overflow: hidden;\r\n    margin: 0;\r\n    padding: 5px 3px;\r\n    font-size: 14px;\r\n    line-height: 20px;\r\n    font-weight: bold"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/* arabic */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2) format('woff2');\r\n  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE80-FEFC;\r\n}\r\n/* latin-ext */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/iZqLGfCYEEkWEsr6HQRnSQ.woff2) format('woff2');\r\n  unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;\r\n}\r\n/* latin */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2) format('woff2');\r\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215;\r\n}\r\n\r\n* {\r\n\tdirection: ltr;\r\n\tfont-family: 'Cairo', sans-serif;\r\n\tfont-weight: normal;\r\n\tline-height: 1.35;\r\n}\r\n\r\nbody {\r\n\tfont-size: 16px;\r\n}\r\n\r\n/*General*/\r\nhtml,body,form{margin:0;padding:0;} a img{border:0} ul,li{margin:0;padding:0;list-style:none;}\r\nh1,h2,h3,h4,h5,h6{margin:0}\r\n"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "contentType": "text/css",
+    "bodyPreview": "* {direction: rtl;}\r\n.fA{float:right}\r\n.fB{float:left} \r\n.alignA{text-align:right}\r\n.alignB{text-align:left} \r\n.gridHeader{text-align:right;}\r\n.grid thead tr {text-align: right;}\r\n.fieldSet legend{margin:0 10px 0 0;}\r\n.fieldSetFullWidth legend{margin:0 10px 0 0;}\r\n.collapseExpandBtn{float:right;}\r\n#menu li{float:right;}\r\n.childMenu {\r\n\tborder-left: solid 1px #d2d2d2;\r\n\tborder-right: none;\r\n\tpadding: 0 3px 0px 0px;\r\n\tborder-bottom-left-radius: 10px;\r\n\tborder-bottom-right-radius: 5px;\r\n}\r\n.menuDropSup{padding:0 5px 10px 0}\r\n.menuDropCol{border-right:none;border-left:dotted 1px #313131}\r\n.menuDropSup ul li{margin:5px 5px 0 0;padding:0 7px 0 0;}\r\n.totalLabelCell{text-align:left;}\r\n.tdAlign {text-align:right;}\r\n#salesInvoiceTotals {margin-right:600px;}\r\n.totalFooterText{text-align:left;}\r\n.tab {padding:0px 5px 0 0;}\r\n.tab li {margin:5px 0 0px 10px;float:right;}\r\n.dropdown-content {\r\n\tleft:0;\r\n}\r\n.awesomplete > ul {\r\n\tright: 0;\r\n\tmin-width: 25em;\r\n}\r\n.awesomplete > ul:before {\r\n\tleft:0;\r\n\tright: 1em;\r\n}\r\n/* Skeleton Grid\r\n�������������������������������������������������� */\r\n.column,\r\n.columns {\r\n  float: right;}\r\n\r\n/* For devices larger than 550px */\r\n@media (min-width: 550px) {\r\n  .co"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*! jQuery v1.7.2 jquery.com | jquery.org/license */\n(function(a,b){function cy(a){return f.isWindow(a)?a:a.nodeType===9?a.defaultView||a.parentWindow:!1}function cu(a){if(!cj[a]){var b=c.body,d=f(\"<\"+a+\">\").appendTo(b),e=d.css(\"display\");d.remove();if(e===\"none\"||e===\"\"){ck||(ck=c.createElement(\"iframe\"),ck.frameBorder=ck.width=ck.height=0),b.appendChild(ck);if(!cl||!ck.createElement)cl=(ck.contentWindow||ck.contentDocument).document,cl.write((f.support.boxModel?\"<!doctype html>\":\"\")+\"<html><body>\"),cl.close();d=cl.createElement(a),cl.body.appendChild(d),e=f.css(d,\"display\"),b.removeChild(ck)}cj[a]=e}return cj[a]}function ct(a,b){var c={};f.each(cp.concat.apply([],cp.slice(0,b)),function(){c[this]=a});return c}function cs(){cq=b}function cr(){setTimeout(cs,0);return cq=f.now()}function ci(){try{return new a.ActiveXObject(\"Microsoft.XMLHTTP\")}catch(b){}}function ch(){try{return new a.XMLHttpRequest}catch(b){}}function cb(a,c){a.dataFilter&&(c=a.dataFilter(c,a.dataType));var d=a.dataTypes,e={},g,h,i=d.length,j,k=d[0],l,m,n,o,p;for(g=1;g<i;g++){if(g===1)for(h in a.converters)typeof h==\"string\"&&(e[h.toLowerCase()]=a.converters[h]);l=k,k=d[g];if(k===\"*\")k=l;else if(l!==\"*\"&&l!==k){m=l"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*!\r\n * Pikaday\r\n *\r\n * Copyright © 2014 David Bushell | BSD & MIT license | https://github.com/dbushell/Pikaday\r\n */\r\n\r\n(function (root, factory)\r\n{\r\n    'use strict';\r\n\r\n    var moment;\r\n    if (typeof exports === 'object') {\r\n        // CommonJS module\r\n        // Load moment.js as an optional dependency\r\n        try { moment = require('moment'); } catch (e) {}\r\n        module.exports = factory(moment);\r\n    } else if (typeof define === 'function' && define.amd) {\r\n        // AMD. Register as an anonymous module.\r\n        define(function (req)\r\n        {\r\n            // Load moment.js as an optional dependency\r\n            var id = 'moment';\r\n            try { moment = req(id); } catch (e) {}\r\n            return factory(moment);\r\n        });\r\n    } else {\r\n        root.Pikaday = factory(root.moment);\r\n    }\r\n}(this, function (moment)\r\n{\r\n    'use strict';\r\n\r\n    /**\r\n     * feature detection and helper functions\r\n     */\r\n    var hasMoment = typeof moment === 'function',\r\n\r\n    hasEventListeners = !!window.addEventListener,\r\n\r\n    document = window.document,\r\n\r\n    sto = window.setTimeout,\r\n\r\n    addEvent = function(el, e, callback, capture)\r\n    {\r\n        if (hasEventListeners"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "var kit = {\r\n    archive: {},\r\n    multiValue: {}, \r\n    excel: {}\r\n};\r\n\r\nkit.bindReady = function () {\r\n    function ready() {\r\n        try {\r\n            $('select[multiple=multiple], .lookup select, select.selectizable').selectize({\r\n                highlight: false,\r\n                searchField: ['text', 'value']\r\n            });\r\n        }\r\n        catch (err) { }\r\n\r\n        if ($.prettyPhoto) {\r\n            $(\"a[rel^='prettyPhoto']\").prettyPhoto({ social_tools: false, deeplinking: false, default_height: 450 });\r\n        }\r\n\r\n        bindDatePicker();\r\n        \r\n        $('.disabled').attr('disabled', 'disabled');;\r\n        \r\n        $(\":input[onblur*='formatTextBoxValue(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueCurrency(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValueCurrency(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValue3(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue3(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueInt(this)']\").each(function () {\r\n            $(this).value = form"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "contentType": "application/x-javascript",
+    "bodyPreview": "function WebForm_PostBackOptions(eventTarget, eventArgument, validation, validationGroup, actionUrl, trackFocus, clientSubmit) {\r\n    this.eventTarget = eventTarget;\r\n    this.eventArgument = eventArgument;\r\n    this.validation = validation;\r\n    this.validationGroup = validationGroup;\r\n    this.actionUrl = actionUrl;\r\n    this.trackFocus = trackFocus;\r\n    this.clientSubmit = clientSubmit;\r\n}\r\nfunction WebForm_DoPostBackWithOptions(options) {\r\n    var validationResult = true;\r\n    if (options.validation) {\r\n        if (typeof(Page_ClientValidate) == 'function') {\r\n            validationResult = Page_ClientValidate(options.validationGroup);\r\n        }\r\n    }\r\n    if (validationResult) {\r\n        if ((typeof(options.actionUrl) != \"undefined\") && (options.actionUrl != null) && (options.actionUrl.length > 0)) {\r\n            theForm.action = options.actionUrl;\r\n        }\r\n        if (options.trackFocus) {\r\n            var lastFocus = theForm.elements[\"__LASTFOCUS\"];\r\n            if ((typeof(lastFocus) != \"undefined\") && (lastFocus != null)) {\r\n                if (typeof(document.activeElement) == \"undefined\") {\r\n                    lastFocus.value = options.eventTarget;\r\n              "
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Packing/Documents/PalletsBalance.aspx",
+    "contentType": "text/html; charset=utf-8",
+    "bodyPreview": "\r\n\r\n<!DOCTYPE html>\r\n\r\n<html>\r\n<head id=\"Head1\"><title>\r\n\tالباليتات\r\n</title>\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/font-awesome.min.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/pikaday.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/kit.css?modified=20251028205359\" />\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/arabic.css?modified=20251028205358\" />\r\n    \r\n\r\n    <script src=\"/js/jquery.min.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/pikaday.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/kit.js?modified=20251028205408\"></script>\r\n    <meta http-equiv=\"refresh\" content=\"20\" /></head>\r\n<body>\r\n    <form method=\"post\" action=\"./PalletsBalance.aspx\" id=\"form1\">\r\n<div class=\"aspNetHidden\">\r\n<input type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\" value=\"\" />\r\n<input type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\" value=\"\" />\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"eHLJ1jsrLTA95lRULcjpjSJ3LJG9QihRh5VwOtebqCZOw820m3M6ZYgsvA6iyI2SkLiVwHAJV3qoWOYO3EygiHSizLGY5Msv5KSrg4ZPVEvtFBmH7QpSMqjf/EaO9XEuse/TiUBIAfvw2m63Cg8eemVrIA16AkndCNSfgenCbwzUjhWPQrXTL6CjqOY+nr6BL5BrCwP90Xd"
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/Packing/Documents/PalletsBalance.aspx",
+    "resourceType": "document",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/*!\n *  Font Awesome 4.7.0 by @davegandy - http://fontawesome.io - @fontawesome\n *  License - http://fontawesome.io/license (Font: SIL OFL 1.1, CSS: MIT License)\n */@font-face{font-family:'FontAwesome';src:url('../fonts/fontawesome-webfont.eot?v=4.7.0');src:url('../fonts/fontawesome-webfont.eot?#iefix&v=4.7.0') format('embedded-opentype'),url('../fonts/fontawesome-webfont.woff2?v=4.7.0') format('woff2'),url('../fonts/fontawesome-webfont.woff?v=4.7.0') format('woff'),url('../fonts/fontawesome-webfont.ttf?v=4.7.0') format('truetype'),url('../fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular') format('svg');font-weight:normal;font-style:normal}.fa{display:inline-block;font:normal normal normal 14px/1 FontAwesome;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.fa-lg{font-size:1.33333333em;line-height:.75em;vertical-align:-15%}.fa-2x{font-size:2em}.fa-3x{font-size:3em}.fa-4x{font-size:4em}.fa-5x{font-size:5em}.fa-fw{width:1.28571429em;text-align:center}.fa-ul{padding-left:0;margin-left:2.14285714em;list-style-type:none}.fa-ul>li{position:relative}.fa-li{position:absolute;left:-2.14285714em;width:2.14285714em;top:.1428571"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "@charset \"UTF-8\";\r\n\r\n/*!\r\n * Pikaday\r\n * Copyright © 2014 David Bushell | BSD & MIT license | http://dbushell.com/\r\n */\r\n\r\n.pika-single {\r\n    z-index: 9999;\r\n    display: block;\r\n    position: relative;\r\n    color: #333;\r\n    background: #fff;\r\n    border: 1px solid #ccc;\r\n    border-bottom-color: #bbb;\r\n    font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\r\n}\r\n\r\n/*\r\nclear child float (pika-lendar), using the famous micro clearfix hack\r\nhttp://nicolasgallagher.com/micro-clearfix-hack/\r\n*/\r\n.pika-single:before,\r\n.pika-single:after {\r\n    content: \" \";\r\n    display: table;\r\n}\r\n.pika-single:after { clear: both }\r\n.pika-single { *zoom: 1 }\r\n\r\n.pika-single.is-hidden {\r\n    display: none;\r\n}\r\n\r\n.pika-single.is-bound {\r\n    position: absolute;\r\n    box-shadow: 0 5px 15px -5px rgba(0,0,0,.5);\r\n}\r\n\r\n.pika-lendar {\r\n    float: left;\r\n    width: 240px;\r\n    margin: 8px;\r\n}\r\n\r\n.pika-title {\r\n    position: relative;\r\n    text-align: center;\r\n}\r\n\r\n.pika-label {\r\n    display: inline-block;\r\n    *display: inline;\r\n    position: relative;\r\n    z-index: 9999;\r\n    overflow: hidden;\r\n    margin: 0;\r\n    padding: 5px 3px;\r\n    font-size: 14px;\r\n    line-height: 20px;\r\n    font-weight: bold"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/* arabic */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2) format('woff2');\r\n  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE80-FEFC;\r\n}\r\n/* latin-ext */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/iZqLGfCYEEkWEsr6HQRnSQ.woff2) format('woff2');\r\n  unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;\r\n}\r\n/* latin */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2) format('woff2');\r\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215;\r\n}\r\n\r\n* {\r\n\tdirection: ltr;\r\n\tfont-family: 'Cairo', sans-serif;\r\n\tfont-weight: normal;\r\n\tline-height: 1.35;\r\n}\r\n\r\nbody {\r\n\tfont-size: 16px;\r\n}\r\n\r\n/*General*/\r\nhtml,body,form{margin:0;padding:0;} a img{border:0} ul,li{margin:0;padding:0;list-style:none;}\r\nh1,h2,h3,h4,h5,h6{margin:0}\r\n"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "contentType": "text/css",
+    "bodyPreview": "* {direction: rtl;}\r\n.fA{float:right}\r\n.fB{float:left} \r\n.alignA{text-align:right}\r\n.alignB{text-align:left} \r\n.gridHeader{text-align:right;}\r\n.grid thead tr {text-align: right;}\r\n.fieldSet legend{margin:0 10px 0 0;}\r\n.fieldSetFullWidth legend{margin:0 10px 0 0;}\r\n.collapseExpandBtn{float:right;}\r\n#menu li{float:right;}\r\n.childMenu {\r\n\tborder-left: solid 1px #d2d2d2;\r\n\tborder-right: none;\r\n\tpadding: 0 3px 0px 0px;\r\n\tborder-bottom-left-radius: 10px;\r\n\tborder-bottom-right-radius: 5px;\r\n}\r\n.menuDropSup{padding:0 5px 10px 0}\r\n.menuDropCol{border-right:none;border-left:dotted 1px #313131}\r\n.menuDropSup ul li{margin:5px 5px 0 0;padding:0 7px 0 0;}\r\n.totalLabelCell{text-align:left;}\r\n.tdAlign {text-align:right;}\r\n#salesInvoiceTotals {margin-right:600px;}\r\n.totalFooterText{text-align:left;}\r\n.tab {padding:0px 5px 0 0;}\r\n.tab li {margin:5px 0 0px 10px;float:right;}\r\n.dropdown-content {\r\n\tleft:0;\r\n}\r\n.awesomplete > ul {\r\n\tright: 0;\r\n\tmin-width: 25em;\r\n}\r\n.awesomplete > ul:before {\r\n\tleft:0;\r\n\tright: 1em;\r\n}\r\n/* Skeleton Grid\r\n�������������������������������������������������� */\r\n.column,\r\n.columns {\r\n  float: right;}\r\n\r\n/* For devices larger than 550px */\r\n@media (min-width: 550px) {\r\n  .co"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*! jQuery v1.7.2 jquery.com | jquery.org/license */\n(function(a,b){function cy(a){return f.isWindow(a)?a:a.nodeType===9?a.defaultView||a.parentWindow:!1}function cu(a){if(!cj[a]){var b=c.body,d=f(\"<\"+a+\">\").appendTo(b),e=d.css(\"display\");d.remove();if(e===\"none\"||e===\"\"){ck||(ck=c.createElement(\"iframe\"),ck.frameBorder=ck.width=ck.height=0),b.appendChild(ck);if(!cl||!ck.createElement)cl=(ck.contentWindow||ck.contentDocument).document,cl.write((f.support.boxModel?\"<!doctype html>\":\"\")+\"<html><body>\"),cl.close();d=cl.createElement(a),cl.body.appendChild(d),e=f.css(d,\"display\"),b.removeChild(ck)}cj[a]=e}return cj[a]}function ct(a,b){var c={};f.each(cp.concat.apply([],cp.slice(0,b)),function(){c[this]=a});return c}function cs(){cq=b}function cr(){setTimeout(cs,0);return cq=f.now()}function ci(){try{return new a.ActiveXObject(\"Microsoft.XMLHTTP\")}catch(b){}}function ch(){try{return new a.XMLHttpRequest}catch(b){}}function cb(a,c){a.dataFilter&&(c=a.dataFilter(c,a.dataType));var d=a.dataTypes,e={},g,h,i=d.length,j,k=d[0],l,m,n,o,p;for(g=1;g<i;g++){if(g===1)for(h in a.converters)typeof h==\"string\"&&(e[h.toLowerCase()]=a.converters[h]);l=k,k=d[g];if(k===\"*\")k=l;else if(l!==\"*\"&&l!==k){m=l"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*!\r\n * Pikaday\r\n *\r\n * Copyright © 2014 David Bushell | BSD & MIT license | https://github.com/dbushell/Pikaday\r\n */\r\n\r\n(function (root, factory)\r\n{\r\n    'use strict';\r\n\r\n    var moment;\r\n    if (typeof exports === 'object') {\r\n        // CommonJS module\r\n        // Load moment.js as an optional dependency\r\n        try { moment = require('moment'); } catch (e) {}\r\n        module.exports = factory(moment);\r\n    } else if (typeof define === 'function' && define.amd) {\r\n        // AMD. Register as an anonymous module.\r\n        define(function (req)\r\n        {\r\n            // Load moment.js as an optional dependency\r\n            var id = 'moment';\r\n            try { moment = req(id); } catch (e) {}\r\n            return factory(moment);\r\n        });\r\n    } else {\r\n        root.Pikaday = factory(root.moment);\r\n    }\r\n}(this, function (moment)\r\n{\r\n    'use strict';\r\n\r\n    /**\r\n     * feature detection and helper functions\r\n     */\r\n    var hasMoment = typeof moment === 'function',\r\n\r\n    hasEventListeners = !!window.addEventListener,\r\n\r\n    document = window.document,\r\n\r\n    sto = window.setTimeout,\r\n\r\n    addEvent = function(el, e, callback, capture)\r\n    {\r\n        if (hasEventListeners"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "var kit = {\r\n    archive: {},\r\n    multiValue: {}, \r\n    excel: {}\r\n};\r\n\r\nkit.bindReady = function () {\r\n    function ready() {\r\n        try {\r\n            $('select[multiple=multiple], .lookup select, select.selectizable').selectize({\r\n                highlight: false,\r\n                searchField: ['text', 'value']\r\n            });\r\n        }\r\n        catch (err) { }\r\n\r\n        if ($.prettyPhoto) {\r\n            $(\"a[rel^='prettyPhoto']\").prettyPhoto({ social_tools: false, deeplinking: false, default_height: 450 });\r\n        }\r\n\r\n        bindDatePicker();\r\n        \r\n        $('.disabled').attr('disabled', 'disabled');;\r\n        \r\n        $(\":input[onblur*='formatTextBoxValue(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueCurrency(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValueCurrency(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValue3(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue3(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueInt(this)']\").each(function () {\r\n            $(this).value = form"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "contentType": "application/x-javascript",
+    "bodyPreview": "function WebForm_PostBackOptions(eventTarget, eventArgument, validation, validationGroup, actionUrl, trackFocus, clientSubmit) {\r\n    this.eventTarget = eventTarget;\r\n    this.eventArgument = eventArgument;\r\n    this.validation = validation;\r\n    this.validationGroup = validationGroup;\r\n    this.actionUrl = actionUrl;\r\n    this.trackFocus = trackFocus;\r\n    this.clientSubmit = clientSubmit;\r\n}\r\nfunction WebForm_DoPostBackWithOptions(options) {\r\n    var validationResult = true;\r\n    if (options.validation) {\r\n        if (typeof(Page_ClientValidate) == 'function') {\r\n            validationResult = Page_ClientValidate(options.validationGroup);\r\n        }\r\n    }\r\n    if (validationResult) {\r\n        if ((typeof(options.actionUrl) != \"undefined\") && (options.actionUrl != null) && (options.actionUrl.length > 0)) {\r\n            theForm.action = options.actionUrl;\r\n        }\r\n        if (options.trackFocus) {\r\n            var lastFocus = theForm.elements[\"__LASTFOCUS\"];\r\n            if ((typeof(lastFocus) != \"undefined\") && (lastFocus != null)) {\r\n                if (typeof(document.activeElement) == \"undefined\") {\r\n                    lastFocus.value = options.eventTarget;\r\n              "
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Packing/Documents/PalletsBalance.aspx",
+    "contentType": "text/html; charset=utf-8",
+    "bodyPreview": "\r\n\r\n<!DOCTYPE html>\r\n\r\n<html>\r\n<head id=\"Head1\"><title>\r\n\tالباليتات\r\n</title>\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/font-awesome.min.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/pikaday.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/kit.css?modified=20251028205359\" />\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/arabic.css?modified=20251028205358\" />\r\n    \r\n\r\n    <script src=\"/js/jquery.min.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/pikaday.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/kit.js?modified=20251028205408\"></script>\r\n    <meta http-equiv=\"refresh\" content=\"20\" /></head>\r\n<body>\r\n    <form method=\"post\" action=\"./PalletsBalance.aspx\" id=\"form1\">\r\n<div class=\"aspNetHidden\">\r\n<input type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\" value=\"\" />\r\n<input type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\" value=\"\" />\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"ASlUh++baLlfBL72QTp9cMQK453f9iWY5t7LIHhkJRJmlYk9xWoZ9kJttHe8+ObXdbqNRjGoq8XM8yXoyEIw7vhlspKbOwJkYiN8uVRJE5xpOREK0EN17Wpz1uAG3uYv3e5CJDzR5cBJc1xRDhcOfP3aEliZ5HXPt7kIc3F2BtF3QvXdNdixTfiUQB0U/HfImJTUdJmotIG"
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/Packing/Documents/PalletsBalance.aspx",
+    "resourceType": "document",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/*!\n *  Font Awesome 4.7.0 by @davegandy - http://fontawesome.io - @fontawesome\n *  License - http://fontawesome.io/license (Font: SIL OFL 1.1, CSS: MIT License)\n */@font-face{font-family:'FontAwesome';src:url('../fonts/fontawesome-webfont.eot?v=4.7.0');src:url('../fonts/fontawesome-webfont.eot?#iefix&v=4.7.0') format('embedded-opentype'),url('../fonts/fontawesome-webfont.woff2?v=4.7.0') format('woff2'),url('../fonts/fontawesome-webfont.woff?v=4.7.0') format('woff'),url('../fonts/fontawesome-webfont.ttf?v=4.7.0') format('truetype'),url('../fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular') format('svg');font-weight:normal;font-style:normal}.fa{display:inline-block;font:normal normal normal 14px/1 FontAwesome;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.fa-lg{font-size:1.33333333em;line-height:.75em;vertical-align:-15%}.fa-2x{font-size:2em}.fa-3x{font-size:3em}.fa-4x{font-size:4em}.fa-5x{font-size:5em}.fa-fw{width:1.28571429em;text-align:center}.fa-ul{padding-left:0;margin-left:2.14285714em;list-style-type:none}.fa-ul>li{position:relative}.fa-li{position:absolute;left:-2.14285714em;width:2.14285714em;top:.1428571"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "@charset \"UTF-8\";\r\n\r\n/*!\r\n * Pikaday\r\n * Copyright © 2014 David Bushell | BSD & MIT license | http://dbushell.com/\r\n */\r\n\r\n.pika-single {\r\n    z-index: 9999;\r\n    display: block;\r\n    position: relative;\r\n    color: #333;\r\n    background: #fff;\r\n    border: 1px solid #ccc;\r\n    border-bottom-color: #bbb;\r\n    font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\r\n}\r\n\r\n/*\r\nclear child float (pika-lendar), using the famous micro clearfix hack\r\nhttp://nicolasgallagher.com/micro-clearfix-hack/\r\n*/\r\n.pika-single:before,\r\n.pika-single:after {\r\n    content: \" \";\r\n    display: table;\r\n}\r\n.pika-single:after { clear: both }\r\n.pika-single { *zoom: 1 }\r\n\r\n.pika-single.is-hidden {\r\n    display: none;\r\n}\r\n\r\n.pika-single.is-bound {\r\n    position: absolute;\r\n    box-shadow: 0 5px 15px -5px rgba(0,0,0,.5);\r\n}\r\n\r\n.pika-lendar {\r\n    float: left;\r\n    width: 240px;\r\n    margin: 8px;\r\n}\r\n\r\n.pika-title {\r\n    position: relative;\r\n    text-align: center;\r\n}\r\n\r\n.pika-label {\r\n    display: inline-block;\r\n    *display: inline;\r\n    position: relative;\r\n    z-index: 9999;\r\n    overflow: hidden;\r\n    margin: 0;\r\n    padding: 5px 3px;\r\n    font-size: 14px;\r\n    line-height: 20px;\r\n    font-weight: bold"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/* arabic */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2) format('woff2');\r\n  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE80-FEFC;\r\n}\r\n/* latin-ext */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/iZqLGfCYEEkWEsr6HQRnSQ.woff2) format('woff2');\r\n  unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;\r\n}\r\n/* latin */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2) format('woff2');\r\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215;\r\n}\r\n\r\n* {\r\n\tdirection: ltr;\r\n\tfont-family: 'Cairo', sans-serif;\r\n\tfont-weight: normal;\r\n\tline-height: 1.35;\r\n}\r\n\r\nbody {\r\n\tfont-size: 16px;\r\n}\r\n\r\n/*General*/\r\nhtml,body,form{margin:0;padding:0;} a img{border:0} ul,li{margin:0;padding:0;list-style:none;}\r\nh1,h2,h3,h4,h5,h6{margin:0}\r\n"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "contentType": "text/css",
+    "bodyPreview": "* {direction: rtl;}\r\n.fA{float:right}\r\n.fB{float:left} \r\n.alignA{text-align:right}\r\n.alignB{text-align:left} \r\n.gridHeader{text-align:right;}\r\n.grid thead tr {text-align: right;}\r\n.fieldSet legend{margin:0 10px 0 0;}\r\n.fieldSetFullWidth legend{margin:0 10px 0 0;}\r\n.collapseExpandBtn{float:right;}\r\n#menu li{float:right;}\r\n.childMenu {\r\n\tborder-left: solid 1px #d2d2d2;\r\n\tborder-right: none;\r\n\tpadding: 0 3px 0px 0px;\r\n\tborder-bottom-left-radius: 10px;\r\n\tborder-bottom-right-radius: 5px;\r\n}\r\n.menuDropSup{padding:0 5px 10px 0}\r\n.menuDropCol{border-right:none;border-left:dotted 1px #313131}\r\n.menuDropSup ul li{margin:5px 5px 0 0;padding:0 7px 0 0;}\r\n.totalLabelCell{text-align:left;}\r\n.tdAlign {text-align:right;}\r\n#salesInvoiceTotals {margin-right:600px;}\r\n.totalFooterText{text-align:left;}\r\n.tab {padding:0px 5px 0 0;}\r\n.tab li {margin:5px 0 0px 10px;float:right;}\r\n.dropdown-content {\r\n\tleft:0;\r\n}\r\n.awesomplete > ul {\r\n\tright: 0;\r\n\tmin-width: 25em;\r\n}\r\n.awesomplete > ul:before {\r\n\tleft:0;\r\n\tright: 1em;\r\n}\r\n/* Skeleton Grid\r\n�������������������������������������������������� */\r\n.column,\r\n.columns {\r\n  float: right;}\r\n\r\n/* For devices larger than 550px */\r\n@media (min-width: 550px) {\r\n  .co"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*! jQuery v1.7.2 jquery.com | jquery.org/license */\n(function(a,b){function cy(a){return f.isWindow(a)?a:a.nodeType===9?a.defaultView||a.parentWindow:!1}function cu(a){if(!cj[a]){var b=c.body,d=f(\"<\"+a+\">\").appendTo(b),e=d.css(\"display\");d.remove();if(e===\"none\"||e===\"\"){ck||(ck=c.createElement(\"iframe\"),ck.frameBorder=ck.width=ck.height=0),b.appendChild(ck);if(!cl||!ck.createElement)cl=(ck.contentWindow||ck.contentDocument).document,cl.write((f.support.boxModel?\"<!doctype html>\":\"\")+\"<html><body>\"),cl.close();d=cl.createElement(a),cl.body.appendChild(d),e=f.css(d,\"display\"),b.removeChild(ck)}cj[a]=e}return cj[a]}function ct(a,b){var c={};f.each(cp.concat.apply([],cp.slice(0,b)),function(){c[this]=a});return c}function cs(){cq=b}function cr(){setTimeout(cs,0);return cq=f.now()}function ci(){try{return new a.ActiveXObject(\"Microsoft.XMLHTTP\")}catch(b){}}function ch(){try{return new a.XMLHttpRequest}catch(b){}}function cb(a,c){a.dataFilter&&(c=a.dataFilter(c,a.dataType));var d=a.dataTypes,e={},g,h,i=d.length,j,k=d[0],l,m,n,o,p;for(g=1;g<i;g++){if(g===1)for(h in a.converters)typeof h==\"string\"&&(e[h.toLowerCase()]=a.converters[h]);l=k,k=d[g];if(k===\"*\")k=l;else if(l!==\"*\"&&l!==k){m=l"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*!\r\n * Pikaday\r\n *\r\n * Copyright © 2014 David Bushell | BSD & MIT license | https://github.com/dbushell/Pikaday\r\n */\r\n\r\n(function (root, factory)\r\n{\r\n    'use strict';\r\n\r\n    var moment;\r\n    if (typeof exports === 'object') {\r\n        // CommonJS module\r\n        // Load moment.js as an optional dependency\r\n        try { moment = require('moment'); } catch (e) {}\r\n        module.exports = factory(moment);\r\n    } else if (typeof define === 'function' && define.amd) {\r\n        // AMD. Register as an anonymous module.\r\n        define(function (req)\r\n        {\r\n            // Load moment.js as an optional dependency\r\n            var id = 'moment';\r\n            try { moment = req(id); } catch (e) {}\r\n            return factory(moment);\r\n        });\r\n    } else {\r\n        root.Pikaday = factory(root.moment);\r\n    }\r\n}(this, function (moment)\r\n{\r\n    'use strict';\r\n\r\n    /**\r\n     * feature detection and helper functions\r\n     */\r\n    var hasMoment = typeof moment === 'function',\r\n\r\n    hasEventListeners = !!window.addEventListener,\r\n\r\n    document = window.document,\r\n\r\n    sto = window.setTimeout,\r\n\r\n    addEvent = function(el, e, callback, capture)\r\n    {\r\n        if (hasEventListeners"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "var kit = {\r\n    archive: {},\r\n    multiValue: {}, \r\n    excel: {}\r\n};\r\n\r\nkit.bindReady = function () {\r\n    function ready() {\r\n        try {\r\n            $('select[multiple=multiple], .lookup select, select.selectizable').selectize({\r\n                highlight: false,\r\n                searchField: ['text', 'value']\r\n            });\r\n        }\r\n        catch (err) { }\r\n\r\n        if ($.prettyPhoto) {\r\n            $(\"a[rel^='prettyPhoto']\").prettyPhoto({ social_tools: false, deeplinking: false, default_height: 450 });\r\n        }\r\n\r\n        bindDatePicker();\r\n        \r\n        $('.disabled').attr('disabled', 'disabled');;\r\n        \r\n        $(\":input[onblur*='formatTextBoxValue(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueCurrency(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValueCurrency(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValue3(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue3(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueInt(this)']\").each(function () {\r\n            $(this).value = form"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "contentType": "application/x-javascript",
+    "bodyPreview": "function WebForm_PostBackOptions(eventTarget, eventArgument, validation, validationGroup, actionUrl, trackFocus, clientSubmit) {\r\n    this.eventTarget = eventTarget;\r\n    this.eventArgument = eventArgument;\r\n    this.validation = validation;\r\n    this.validationGroup = validationGroup;\r\n    this.actionUrl = actionUrl;\r\n    this.trackFocus = trackFocus;\r\n    this.clientSubmit = clientSubmit;\r\n}\r\nfunction WebForm_DoPostBackWithOptions(options) {\r\n    var validationResult = true;\r\n    if (options.validation) {\r\n        if (typeof(Page_ClientValidate) == 'function') {\r\n            validationResult = Page_ClientValidate(options.validationGroup);\r\n        }\r\n    }\r\n    if (validationResult) {\r\n        if ((typeof(options.actionUrl) != \"undefined\") && (options.actionUrl != null) && (options.actionUrl.length > 0)) {\r\n            theForm.action = options.actionUrl;\r\n        }\r\n        if (options.trackFocus) {\r\n            var lastFocus = theForm.elements[\"__LASTFOCUS\"];\r\n            if ((typeof(lastFocus) != \"undefined\") && (lastFocus != null)) {\r\n                if (typeof(document.activeElement) == \"undefined\") {\r\n                    lastFocus.value = options.eventTarget;\r\n              "
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Packing/Documents/PalletsBalance.aspx",
+    "contentType": "text/html; charset=utf-8",
+    "bodyPreview": "\r\n\r\n<!DOCTYPE html>\r\n\r\n<html>\r\n<head id=\"Head1\"><title>\r\n\tالباليتات\r\n</title>\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/font-awesome.min.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/pikaday.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/kit.css?modified=20251028205359\" />\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/arabic.css?modified=20251028205358\" />\r\n    \r\n\r\n    <script src=\"/js/jquery.min.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/pikaday.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/kit.js?modified=20251028205408\"></script>\r\n    <meta http-equiv=\"refresh\" content=\"20\" /></head>\r\n<body>\r\n    <form method=\"post\" action=\"./PalletsBalance.aspx\" id=\"form1\">\r\n<div class=\"aspNetHidden\">\r\n<input type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\" value=\"\" />\r\n<input type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\" value=\"\" />\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"qPdTQvMS5icjeAuCSqc5fV38PpSpHwXppxhmxJxGilq8Td2rN47wegZeNxkB+7UOAIxuodzfCO23fHvboqTMNd33YPZKzyDoORgE1FteTiBtAsglWbR3OMdK5tMUCe7gjU6662Gbye//rjRkbywfJJXVzcqoWHHDPFUjhopieJNWcKHKHFc1T9m/j3BItOc/SCjH/OBMVm6"
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/Packing/Documents/PalletsBalance.aspx",
+    "resourceType": "document",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "resourceType": "stylesheet",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/font-awesome.min.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/*!\n *  Font Awesome 4.7.0 by @davegandy - http://fontawesome.io - @fontawesome\n *  License - http://fontawesome.io/license (Font: SIL OFL 1.1, CSS: MIT License)\n */@font-face{font-family:'FontAwesome';src:url('../fonts/fontawesome-webfont.eot?v=4.7.0');src:url('../fonts/fontawesome-webfont.eot?#iefix&v=4.7.0') format('embedded-opentype'),url('../fonts/fontawesome-webfont.woff2?v=4.7.0') format('woff2'),url('../fonts/fontawesome-webfont.woff?v=4.7.0') format('woff'),url('../fonts/fontawesome-webfont.ttf?v=4.7.0') format('truetype'),url('../fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular') format('svg');font-weight:normal;font-style:normal}.fa{display:inline-block;font:normal normal normal 14px/1 FontAwesome;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.fa-lg{font-size:1.33333333em;line-height:.75em;vertical-align:-15%}.fa-2x{font-size:2em}.fa-3x{font-size:3em}.fa-4x{font-size:4em}.fa-5x{font-size:5em}.fa-fw{width:1.28571429em;text-align:center}.fa-ul{padding-left:0;margin-left:2.14285714em;list-style-type:none}.fa-ul>li{position:relative}.fa-li{position:absolute;left:-2.14285714em;width:2.14285714em;top:.1428571"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/pikaday.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "@charset \"UTF-8\";\r\n\r\n/*!\r\n * Pikaday\r\n * Copyright © 2014 David Bushell | BSD & MIT license | http://dbushell.com/\r\n */\r\n\r\n.pika-single {\r\n    z-index: 9999;\r\n    display: block;\r\n    position: relative;\r\n    color: #333;\r\n    background: #fff;\r\n    border: 1px solid #ccc;\r\n    border-bottom-color: #bbb;\r\n    font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\r\n}\r\n\r\n/*\r\nclear child float (pika-lendar), using the famous micro clearfix hack\r\nhttp://nicolasgallagher.com/micro-clearfix-hack/\r\n*/\r\n.pika-single:before,\r\n.pika-single:after {\r\n    content: \" \";\r\n    display: table;\r\n}\r\n.pika-single:after { clear: both }\r\n.pika-single { *zoom: 1 }\r\n\r\n.pika-single.is-hidden {\r\n    display: none;\r\n}\r\n\r\n.pika-single.is-bound {\r\n    position: absolute;\r\n    box-shadow: 0 5px 15px -5px rgba(0,0,0,.5);\r\n}\r\n\r\n.pika-lendar {\r\n    float: left;\r\n    width: 240px;\r\n    margin: 8px;\r\n}\r\n\r\n.pika-title {\r\n    position: relative;\r\n    text-align: center;\r\n}\r\n\r\n.pika-label {\r\n    display: inline-block;\r\n    *display: inline;\r\n    position: relative;\r\n    z-index: 9999;\r\n    overflow: hidden;\r\n    margin: 0;\r\n    padding: 5px 3px;\r\n    font-size: 14px;\r\n    line-height: 20px;\r\n    font-weight: bold"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/kit.css?modified=20251028205359",
+    "contentType": "text/css",
+    "bodyPreview": "/* arabic */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2) format('woff2');\r\n  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE80-FEFC;\r\n}\r\n/* latin-ext */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/iZqLGfCYEEkWEsr6HQRnSQ.woff2) format('woff2');\r\n  unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;\r\n}\r\n/* latin */\r\n@font-face {\r\n  font-family: 'Cairo';\r\n  font-style: normal;\r\n  font-weight: 400;\r\n  src: local('Cairo'), local('Cairo-Regular'), url(/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2) format('woff2');\r\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215;\r\n}\r\n\r\n* {\r\n\tdirection: ltr;\r\n\tfont-family: 'Cairo', sans-serif;\r\n\tfont-weight: normal;\r\n\tline-height: 1.35;\r\n}\r\n\r\nbody {\r\n\tfont-size: 16px;\r\n}\r\n\r\n/*General*/\r\nhtml,body,form{margin:0;padding:0;} a img{border:0} ul,li{margin:0;padding:0;list-style:none;}\r\nh1,h2,h3,h4,h5,h6{margin:0}\r\n"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/css/arabic.css?modified=20251028205358",
+    "contentType": "text/css",
+    "bodyPreview": "* {direction: rtl;}\r\n.fA{float:right}\r\n.fB{float:left} \r\n.alignA{text-align:right}\r\n.alignB{text-align:left} \r\n.gridHeader{text-align:right;}\r\n.grid thead tr {text-align: right;}\r\n.fieldSet legend{margin:0 10px 0 0;}\r\n.fieldSetFullWidth legend{margin:0 10px 0 0;}\r\n.collapseExpandBtn{float:right;}\r\n#menu li{float:right;}\r\n.childMenu {\r\n\tborder-left: solid 1px #d2d2d2;\r\n\tborder-right: none;\r\n\tpadding: 0 3px 0px 0px;\r\n\tborder-bottom-left-radius: 10px;\r\n\tborder-bottom-right-radius: 5px;\r\n}\r\n.menuDropSup{padding:0 5px 10px 0}\r\n.menuDropCol{border-right:none;border-left:dotted 1px #313131}\r\n.menuDropSup ul li{margin:5px 5px 0 0;padding:0 7px 0 0;}\r\n.totalLabelCell{text-align:left;}\r\n.tdAlign {text-align:right;}\r\n#salesInvoiceTotals {margin-right:600px;}\r\n.totalFooterText{text-align:left;}\r\n.tab {padding:0px 5px 0 0;}\r\n.tab li {margin:5px 0 0px 10px;float:right;}\r\n.dropdown-content {\r\n\tleft:0;\r\n}\r\n.awesomplete > ul {\r\n\tright: 0;\r\n\tmin-width: 25em;\r\n}\r\n.awesomplete > ul:before {\r\n\tleft:0;\r\n\tright: 1em;\r\n}\r\n/* Skeleton Grid\r\n�������������������������������������������������� */\r\n.column,\r\n.columns {\r\n  float: right;}\r\n\r\n/* For devices larger than 550px */\r\n@media (min-width: 550px) {\r\n  .co"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/jquery.min.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*! jQuery v1.7.2 jquery.com | jquery.org/license */\n(function(a,b){function cy(a){return f.isWindow(a)?a:a.nodeType===9?a.defaultView||a.parentWindow:!1}function cu(a){if(!cj[a]){var b=c.body,d=f(\"<\"+a+\">\").appendTo(b),e=d.css(\"display\");d.remove();if(e===\"none\"||e===\"\"){ck||(ck=c.createElement(\"iframe\"),ck.frameBorder=ck.width=ck.height=0),b.appendChild(ck);if(!cl||!ck.createElement)cl=(ck.contentWindow||ck.contentDocument).document,cl.write((f.support.boxModel?\"<!doctype html>\":\"\")+\"<html><body>\"),cl.close();d=cl.createElement(a),cl.body.appendChild(d),e=f.css(d,\"display\"),b.removeChild(ck)}cj[a]=e}return cj[a]}function ct(a,b){var c={};f.each(cp.concat.apply([],cp.slice(0,b)),function(){c[this]=a});return c}function cs(){cq=b}function cr(){setTimeout(cs,0);return cq=f.now()}function ci(){try{return new a.ActiveXObject(\"Microsoft.XMLHTTP\")}catch(b){}}function ch(){try{return new a.XMLHttpRequest}catch(b){}}function cb(a,c){a.dataFilter&&(c=a.dataFilter(c,a.dataType));var d=a.dataTypes,e={},g,h,i=d.length,j,k=d[0],l,m,n,o,p;for(g=1;g<i;g++){if(g===1)for(h in a.converters)typeof h==\"string\"&&(e[h.toLowerCase()]=a.converters[h]);l=k,k=d[g];if(k===\"*\")k=l;else if(l!==\"*\"&&l!==k){m=l"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/pikaday.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "/*!\r\n * Pikaday\r\n *\r\n * Copyright © 2014 David Bushell | BSD & MIT license | https://github.com/dbushell/Pikaday\r\n */\r\n\r\n(function (root, factory)\r\n{\r\n    'use strict';\r\n\r\n    var moment;\r\n    if (typeof exports === 'object') {\r\n        // CommonJS module\r\n        // Load moment.js as an optional dependency\r\n        try { moment = require('moment'); } catch (e) {}\r\n        module.exports = factory(moment);\r\n    } else if (typeof define === 'function' && define.amd) {\r\n        // AMD. Register as an anonymous module.\r\n        define(function (req)\r\n        {\r\n            // Load moment.js as an optional dependency\r\n            var id = 'moment';\r\n            try { moment = req(id); } catch (e) {}\r\n            return factory(moment);\r\n        });\r\n    } else {\r\n        root.Pikaday = factory(root.moment);\r\n    }\r\n}(this, function (moment)\r\n{\r\n    'use strict';\r\n\r\n    /**\r\n     * feature detection and helper functions\r\n     */\r\n    var hasMoment = typeof moment === 'function',\r\n\r\n    hasEventListeners = !!window.addEventListener,\r\n\r\n    document = window.document,\r\n\r\n    sto = window.setTimeout,\r\n\r\n    addEvent = function(el, e, callback, capture)\r\n    {\r\n        if (hasEventListeners"
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/js/kit.js?modified=20251028205408",
+    "contentType": "text/javascript",
+    "bodyPreview": "var kit = {\r\n    archive: {},\r\n    multiValue: {}, \r\n    excel: {}\r\n};\r\n\r\nkit.bindReady = function () {\r\n    function ready() {\r\n        try {\r\n            $('select[multiple=multiple], .lookup select, select.selectizable').selectize({\r\n                highlight: false,\r\n                searchField: ['text', 'value']\r\n            });\r\n        }\r\n        catch (err) { }\r\n\r\n        if ($.prettyPhoto) {\r\n            $(\"a[rel^='prettyPhoto']\").prettyPhoto({ social_tools: false, deeplinking: false, default_height: 450 });\r\n        }\r\n\r\n        bindDatePicker();\r\n        \r\n        $('.disabled').attr('disabled', 'disabled');;\r\n        \r\n        $(\":input[onblur*='formatTextBoxValue(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueCurrency(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValueCurrency(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValue3(this)']\").each(function () {\r\n            $(this).value = formatTextBoxValue3(this);\r\n        });\r\n        $(\":input[onblur*='formatTextBoxValueInt(this)']\").each(function () {\r\n            $(this).value = form"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/fontawesome-webfont.woff2?v=4.7.0",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/MoGpUcTu_oZLf0bsrG2xFQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "resourceType": "font",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/fonts/gtxIPk0-ZE5IZ2RrdsRLuQ.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "resourceType": "script",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&t=638914472334897068",
+    "contentType": "application/x-javascript",
+    "bodyPreview": "function WebForm_PostBackOptions(eventTarget, eventArgument, validation, validationGroup, actionUrl, trackFocus, clientSubmit) {\r\n    this.eventTarget = eventTarget;\r\n    this.eventArgument = eventArgument;\r\n    this.validation = validation;\r\n    this.validationGroup = validationGroup;\r\n    this.actionUrl = actionUrl;\r\n    this.trackFocus = trackFocus;\r\n    this.clientSubmit = clientSubmit;\r\n}\r\nfunction WebForm_DoPostBackWithOptions(options) {\r\n    var validationResult = true;\r\n    if (options.validation) {\r\n        if (typeof(Page_ClientValidate) == 'function') {\r\n            validationResult = Page_ClientValidate(options.validationGroup);\r\n        }\r\n    }\r\n    if (validationResult) {\r\n        if ((typeof(options.actionUrl) != \"undefined\") && (options.actionUrl != null) && (options.actionUrl.length > 0)) {\r\n            theForm.action = options.actionUrl;\r\n        }\r\n        if (options.trackFocus) {\r\n            var lastFocus = theForm.elements[\"__LASTFOCUS\"];\r\n            if ((typeof(lastFocus) != \"undefined\") && (lastFocus != null)) {\r\n                if (typeof(document.activeElement) == \"undefined\") {\r\n                    lastFocus.value = options.eventTarget;\r\n              "
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Packing/Documents/PalletsBalance.aspx",
+    "contentType": "text/html; charset=utf-8",
+    "bodyPreview": "\r\n\r\n<!DOCTYPE html>\r\n\r\n<html>\r\n<head id=\"Head1\"><title>\r\n\tالباليتات\r\n</title>\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/font-awesome.min.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/pikaday.css?modified=20251028205359\" />\r\n    <link rel=\"stylesheet\" href=\"/css/kit.css?modified=20251028205359\" />\r\n    \r\n    <link rel=\"stylesheet\" href=\"/css/arabic.css?modified=20251028205358\" />\r\n    \r\n\r\n    <script src=\"/js/jquery.min.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/pikaday.js?modified=20251028205408\"></script>\r\n    <script src=\"/js/kit.js?modified=20251028205408\"></script>\r\n    <meta http-equiv=\"refresh\" content=\"20\" /></head>\r\n<body>\r\n    <form method=\"post\" action=\"./PalletsBalance.aspx\" id=\"form1\">\r\n<div class=\"aspNetHidden\">\r\n<input type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\" value=\"\" />\r\n<input type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\" value=\"\" />\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"wI37RzjkQhshkTXCsQqCs3zea+1vSMA2+4hXV3y918Pp2WhSYyCJA26n3gAt480S/xlp/Tcf5e182BgLgjG2LfOhuYlQAotXcwWPw3NFAGRhxa/5ne9wnvcQOJVlG02TMVTGkqigRjVDG311XnRhL2NNsseugNWoyrNNZSULrfGNfyYzCp0HFQWMJOCs0oyES5N3//JOYfr"
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "GET",
+    "url": "http://194.163.172.42:7007/api/menu/?userID=1",
+    "resourceType": "fetch",
+    "postData": null
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "request",
+    "method": "POST",
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "resourceType": "xhr",
+    "postData": null
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/Handlers/KeepSessionAlive.ashx",
+    "contentType": "text/plain",
+    "bodyPreview": ""
+  },
+  {
+    "type": "response",
+    "status": 200,
+    "url": "http://194.163.172.42:7007/api/menu/?userID=1",
+    "contentType": "application/json; charset=utf-8",
+    "bodyPreview": "[{\"id\":1,\"name\":\"الحسابات\",\"columns\":[{\"id\":1,\"titles\":[{\"items\":[{\"id\":1,\"name\":\"انشاء قيد محـاسبى\",\"path\":\"/Accounting/Documents/JournalEntries.aspx\",\"title\":\"\",\"children\":[]},{\"id\":2,\"name\":\"إنشاء قيد تحويل عملة\",\"path\":\"/Accounting/Documents/ExchangeEntry.aspx\",\"title\":\"\",\"children\":[]},{\"id\":3,\"name\":\"إنشاء قيد الإقفال\",\"path\":\"/Accounting/Documents/CreateClosingJournal.aspx\",\"title\":\"\",\"children\":[]}],\"id\":1,\"name\":\"مستندات الحسـابات\"},{\"items\":[{\"id\":1,\"name\":\"انشاء صرف نقدية\",\"path\":\"/Accounting/Documents/CashPayments.aspx\",\"title\":\"\",\"children\":[]},{\"id\":2,\"name\":\"انشاء تحصيل نقدية\",\"path\":\"/Accounting/Documents/CashReceipts.aspx\",\"title\":\"\",\"children\":[]},{\"id\":3,\"name\":\"انشاء تحويل نقدية بين الخزائن\",\"path\":\"/Accounting/Documents/BoxBoxTransfers.aspx\",\"title\":\"\",\"children\":[]},{\"id\":4,\"name\":\"انشاء إيداع نقدية من الخزينة بالبنك\",\"path\":\"/Accounting/Documents/BoxBankTransfers.aspx\",\"title\":\"\",\"children\":[]},{\"id\":5,\"name\":\"إنشاء طلب صرف نقدية\",\"path\":\"/Accounting/Documents/CashTicket.aspx\",\"title\":\"\",\"children\":[]}],\"id\":2,\"name\":\"مستندات النقدية\"},{\"items\":[{\"id\":1,\"name\":\"انشاء صرف شيك\",\"path\":\"/Accounting/Documents/CheckPayments.aspx\",\"title\":\"\",\"children\":[]},{\"id\":2,"
+  }
+]

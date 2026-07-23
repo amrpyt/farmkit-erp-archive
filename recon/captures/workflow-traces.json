@@ -1,0 +1,75 @@
+[
+  {
+    "id": "login-dashboard",
+    "status": "captured",
+    "tool": "Chrome DevTools MCP",
+    "steps": [
+      "Open /",
+      "Redirect to /Login.aspx?ReturnUrl=%2f",
+      "Fill username/password",
+      "Click Login",
+      "Redirect to / dashboard"
+    ],
+    "networkEvidence": [
+      "POST /Login.aspx?ReturnUrl=%2f -> 302",
+      "GET / -> 200",
+      "GET /api/menu/?userID=1 -> 200",
+      "GET /DefaultNotifications.aspx -> 200",
+      "GET /Calendar/Calendar.html?v=20251016 -> 200",
+      "GET /Calendar/CalendarSource.aspx?... -> 200",
+      "GET /Packing/Documents/PalletsBalance.aspx -> 200",
+      "POST /Handlers/KeepSessionAlive.ashx -> 200"
+    ],
+    "screenshots": [
+      "recon/screenshots/devtools-dashboard.png"
+    ],
+    "savedResponses": [
+      "recon/captures/devtools-menu.network-response",
+      "recon/captures/devtools-calendar-source.network-response",
+      "recon/captures/devtools-keepalive.network-response"
+    ],
+    "logicNotes": [
+      "Dashboard is a frame-based page.",
+      "Menu is fetched by userID, so permissions are likely user/menu driven.",
+      "Notifications iframe shows unposted documents count.",
+      "Calendar iframe pulls events by start/end query params.",
+      "KeepSessionAlive.ashx keeps auth session alive with empty POST."
+    ]
+  },
+  {
+    "id": "packing-pallets-balance-to-detail",
+    "status": "captured",
+    "tool": "Chrome DevTools MCP",
+    "steps": [
+      "Start from dashboard PalletsBalance iframe.",
+      "Click Tesco details row link.",
+      "Navigate to /Packing/Documents/Pallets.aspx?CustomerID=1.",
+      "Click Filter button on product/package/size filter."
+    ],
+    "networkEvidence": [
+      "GET /Packing/Documents/Pallets.aspx?CustomerID=1 -> 200",
+      "POST /Packing/Documents/Pallets.aspx?CustomerID=1 -> 200 after Filter"
+    ],
+    "screenshots": [
+      "recon/screenshots/workflow-pallets-detail.png"
+    ],
+    "savedResponses": [
+      "recon/captures/devtools-pallets-detail.network-response",
+      "recon/captures/devtools-pallets-filter.network-response"
+    ],
+    "savedRequests": [
+      "recon/captures/devtools-pallets-filter.network-request.network-request.safe"
+    ],
+    "logicNotes": [
+      "Pallet form has toolbar actions: attachments, save, new, delete.",
+      "GET query CustomerID preloads customer-related pallet context.",
+      "Core fields include branch, order number, wood pallet number, date/time, packing station, pallet type, production line, customer, supermarket, product/package/size filter, warehouse location, grade, supplier/farm source, brand, actual/net/difference weight, fridge, supervisor, customer lot, stickers, special specs, original pallet, and carton counts.",
+      "Filter is a WebForms POST back to same .aspx page and reloads form HTML."
+    ],
+    "dbImpact": {
+      "GET detail": "read/load existing context",
+      "Filter POST": "likely read/filter only",
+      "Save/New/Delete": "possible database write; mapped statically but not executed in this trace"
+    }
+  }
+]

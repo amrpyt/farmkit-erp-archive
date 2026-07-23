@@ -1,0 +1,76 @@
+{
+  "core_first": [
+    {
+      "module": "الإعدادات",
+      "depends_on": [],
+      "provides": ["company", "branches", "currencies", "periods", "security levels", "geography"],
+      "why": "All other modules need company, branch, currency, accounting period, and permissions."
+    },
+    {
+      "module": "الحسابات",
+      "depends_on": ["الإعدادات"],
+      "provides": ["chart of accounts", "cost centers", "cash boxes", "banks", "journal posting"],
+      "why": "Sales, purchases, inventory, payroll, assets, and budgets need accounting impact."
+    },
+    {
+      "module": "المخازن",
+      "depends_on": ["الإعدادات", "الحسابات"],
+      "provides": ["items", "warehouses", "stock balances", "receipts", "issues", "adjustments"],
+      "why": "Packing, purchases, sales, and export depend on item and stock movement."
+    }
+  ],
+  "operations": [
+    {
+      "module": "الزراعة",
+      "depends_on": ["الإعدادات", "المخازن"],
+      "provides": ["farm operations", "irrigation/fertilization", "harvest sources", "crop follow-up"],
+      "why": "Packing raw material source and crop tracking need agriculture data."
+    },
+    {
+      "module": "التعبئة",
+      "depends_on": ["الإعدادات", "المخازن", "الزراعة", "المبيعات"],
+      "provides": ["raw receiving", "processing orders", "pallets", "packing stock"],
+      "why": "Central United Agri operation; consumes raw stock and creates sellable/exportable pallets."
+    },
+    {
+      "module": "التصدير",
+      "depends_on": ["الإعدادات", "المخازن", "التعبئة", "المبيعات", "الحسابات"],
+      "provides": ["shipping invoices", "customer export orders", "shipments", "export plans"],
+      "why": "Export uses packed product, customers, shipping, and financial documents."
+    }
+  ],
+  "commercial": [
+    {
+      "module": "المبيعات",
+      "depends_on": ["الإعدادات", "الحسابات", "المخازن"],
+      "provides": ["customers", "quotations", "sales orders", "sales invoices", "returns"],
+      "why": "Packing/export use customers and order references; invoices post to accounting."
+    },
+    {
+      "module": "المشتريات",
+      "depends_on": ["الإعدادات", "الحسابات", "المخازن"],
+      "provides": ["suppliers", "purchase requests", "purchase orders", "purchase invoices", "returns"],
+      "why": "Purchasing updates stock and supplier accounts."
+    }
+  ],
+  "supporting": [
+    {
+      "module": "الموارد البشرية",
+      "depends_on": ["الإعدادات", "الحسابات"],
+      "provides": ["employees", "payroll", "leaves", "training", "meetings"],
+      "why": "Payroll posts to accounting and provides supervisors/workers references."
+    },
+    {
+      "module": "الأصول",
+      "depends_on": ["الإعدادات", "الحسابات"],
+      "provides": ["fixed assets", "maintenance", "depreciation"],
+      "why": "Assets require accounting posting and branch ownership."
+    },
+    {
+      "module": "الموازنات",
+      "depends_on": ["الإعدادات", "الحسابات", "المخازن"],
+      "provides": ["budget journals", "inventory budgets", "variance reports"],
+      "why": "Budgets compare against accounting and inventory movement."
+    }
+  ]
+}

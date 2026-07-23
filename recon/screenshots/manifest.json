@@ -1,0 +1,442 @@
+[
+  {
+    "module": "الحسابات",
+    "section": "مستندات الحسـابات",
+    "name": "انشاء قيد محـاسبى",
+    "path": "/Accounting/Documents/JournalEntries.aspx",
+    "file": "recon\\screenshots\\002-الحسابات-انشاء-قيد-محـاسبى.png",
+    "capturedAt": "2026-06-07T16:54:54.427Z",
+    "title": "قيد محاسبى",
+    "url": "http://194.163.172.42:7007/Accounting/Documents/JournalEntries.aspx"
+  },
+  {
+    "module": "الزراعة",
+    "section": "إنشاء المستندات الفنية",
+    "name": "إنشاء مستند عملية زراعية",
+    "path": "/Agriculture/Documents/AgriOperationDocument.aspx",
+    "file": "recon\\screenshots\\004-الزراعة-ا-نشاء-مستند-عملية-زراعية.png",
+    "capturedAt": "2026-06-07T16:54:54.779Z",
+    "title": "مستند إجراء عملية زراعية",
+    "url": "http://194.163.172.42:7007/Agriculture/Documents/AgriOperationDocument.aspx"
+  },
+  {
+    "module": "المخازن",
+    "section": "مستندات المخازن",
+    "name": "إنشاء إذن اضافة",
+    "path": "/POS/Documents/GoodsReceipt.aspx",
+    "file": "recon\\screenshots\\006-المخازن-ا-نشاء-ا-ذن-اضافة.png",
+    "capturedAt": "2026-06-07T16:54:55.313Z",
+    "title": "إذن اضافة",
+    "url": "http://194.163.172.42:7007/POS/Documents/GoodsReceipt.aspx"
+  },
+  {
+    "module": "التعبئة",
+    "section": "مستندات استقبال و تبريد الخام",
+    "name": "استقبال و فحص الخام",
+    "path": "/Packing/Documents/RawItemsReceipt.aspx",
+    "file": "recon\\screenshots\\008-التعبي-ة-استقبال-و-فحص-الخام.png",
+    "capturedAt": "2026-06-07T16:54:56.028Z",
+    "title": "استقبال و فحص الخــام",
+    "url": "http://194.163.172.42:7007/Packing/Documents/RawItemsReceipt.aspx"
+  },
+  {
+    "module": "التصدير",
+    "section": "إنشاء مستندات التصدير",
+    "name": "إنشاء فاتورة شحن",
+    "path": "/POS/Documents/ShippingInvoice.aspx",
+    "file": "recon\\screenshots\\010-التصدير-ا-نشاء-فاتورة-شحن.png",
+    "capturedAt": "2026-06-07T16:54:57.067Z",
+    "title": "فاتورة شحن",
+    "url": "http://194.163.172.42:7007/POS/Documents/ShippingInvoice.aspx"
+  },
+  {
+    "module": "المبيعات",
+    "section": "مستندات قبل البيع",
+    "name": "إنشاء عرض أسعار",
+    "path": "/POS/Documents/Quotation.aspx",
+    "file": "recon\\screenshots\\012-المبيعات-ا-نشاء-عرض-ا-سعار.png",
+    "capturedAt": "2026-06-07T16:54:57.395Z",
+    "title": "عرض أسعار",
+    "url": "http://194.163.172.42:7007/POS/Documents/Quotation.aspx"
+  },
+  {
+    "module": "المشتريات",
+    "section": "مستندات قبل الشراء",
+    "name": "إنشاء طلب شراء",
+    "path": "/POS/Documents/PurchaseRequest.aspx",
+    "file": "recon\\screenshots\\014-المشتريات-ا-نشاء-طلب-شراء.png",
+    "capturedAt": "2026-06-07T16:54:57.676Z",
+    "title": "طلب شراء",
+    "url": "http://194.163.172.42:7007/POS/Documents/PurchaseRequest.aspx"
+  },
+  {
+    "module": "الموارد البشرية",
+    "section": "مستندات المرتبات",
+    "name": "إنشاء مكافآت وحوافز",
+    "path": "/Payroll/Documents/RewardsIncentives.aspx",
+    "file": "recon\\screenshots\\016-الموارد-البشرية-ا-نشاء-مكافا-ت-وحوافز.png",
+    "capturedAt": "2026-06-07T16:54:58.954Z",
+    "title": "Object reference not set to an instance of an object.",
+    "url": "http://194.163.172.42:7007/Payroll/Documents/RewardsIncentives.aspx"
+  },
+  {
+    "module": "الأصول",
+    "section": "متابعة الأصول",
+    "name": "تسجيل خروج أصول ثابتة",
+    "path": "/Assets/Documents/AssetsOut.aspx",
+    "file": "recon\\screenshots\\018-الا-صول-تسجيل-خروج-ا-صول-ثابتة.png",
+    "capturedAt": "2026-06-07T16:54:59.217Z",
+    "title": "تسجيل خروج أصول ثابتة",
+    "url": "http://194.163.172.42:7007/Assets/Documents/AssetsOut.aspx"
+  },
+  {
+    "module": "الموازنات",
+    "section": "مستندات الموازنة",
+    "name": "انشاء قيد موازنة",
+    "path": "/Budget/Documents/BudgetEntries.aspx",
+    "file": "recon\\screenshots\\020-الموازنات-انشاء-قيد-موازنة.png",
+    "capturedAt": "2026-06-07T16:54:59.646Z",
+    "title": "قيد موازنة",
+    "url": "http://194.163.172.42:7007/Budget/Documents/BudgetEntries.aspx"
+  },
+  {
+    "module": "الإعدادات",
+    "section": "الشركة",
+    "name": "بيانات الشركة",
+    "path": "/Administration/Company/CompanyData.aspx",
+    "file": "recon\\screenshots\\022-الا-عدادات-بيانات-الشركة.png",
+    "capturedAt": "2026-06-07T16:54:59.926Z",
+    "title": "بيانات الشركة",
+    "url": "http://194.163.172.42:7007/Administration/Company/CompanyData.aspx"
+  },
+  {
+    "module": "الحسابات",
+    "section": "مراجعة مستندات الحسـابات",
+    "name": "القيود المحاسبية",
+    "path": "/Accounting/Documents/ListJournalEntries.aspx",
+    "file": "recon\\screenshots\\013-الحسابات-القيود-المحاسبية.png",
+    "capturedAt": "2026-06-07T17:35:59.571Z",
+    "title": "القيود المحاسبية",
+    "url": "http://194.163.172.42:7007/Accounting/Documents/ListJournalEntries.aspx"
+  },
+  {
+    "module": "الحسابات",
+    "section": "تقارير الحركة",
+    "name": "دفتر استاذ",
+    "path": "/Accounting/Reports/AcconuntDetailedTransactionsReport.aspx",
+    "file": "recon\\screenshots\\015-الحسابات-دفتر-استاذ.png",
+    "capturedAt": "2026-06-07T17:36:01.544Z",
+    "title": "دفتر أستاذ",
+    "url": "http://194.163.172.42:7007/ReportViewer.aspx?RID=2b0e34bc-1b8e-4ebe-bf62-70bf4942d72f"
+  },
+  {
+    "module": "الحسابات",
+    "section": "اعدادات الحسـابات",
+    "name": "دليل الحسابات",
+    "path": "/Accounting/MainData/Accounts.aspx",
+    "file": "recon\\screenshots\\017-الحسابات-دليل-الحسابات.png",
+    "capturedAt": "2026-06-07T17:36:03.242Z",
+    "title": "دليل الحسابات",
+    "url": "http://194.163.172.42:7007/Accounting/MainData/Accounts.aspx"
+  },
+  {
+    "module": "الزراعة",
+    "section": "مراجعة مستندات المتابعة",
+    "name": "نتائج المعادلة السمادية",
+    "path": "/Agriculture/Documents/FertilizingEquation.aspx",
+    "file": "recon\\screenshots\\019-الزراعة-نتاي-ج-المعادلة-السمادية.png",
+    "capturedAt": "2026-06-07T17:36:03.551Z",
+    "title": "نتائج المعادلة السمادية - بالفدان",
+    "url": "http://194.163.172.42:7007/Agriculture/Documents/FertilizingEquation.aspx"
+  },
+  {
+    "module": "الزراعة",
+    "section": "إنشاء مستندات المتابعة",
+    "name": "إنشاء تقرير استشارى",
+    "path": "/Agriculture/Documents/ConsultantDocument.aspx",
+    "file": "recon\\screenshots\\021-الزراعة-ا-نشاء-تقرير-استشارى.png",
+    "capturedAt": "2026-06-07T17:36:06.157Z",
+    "title": "تقرير الاستشارى",
+    "url": "http://194.163.172.42:7007/Agriculture/Documents/ConsultantDocument.aspx"
+  },
+  {
+    "module": "الزراعة",
+    "section": "إنشاء الخطط الزراعية",
+    "name": "إنشاء خطة صنف",
+    "path": "/Agriculture/MainData/VarietyPlan.aspx",
+    "file": "recon\\screenshots\\023-الزراعة-ا-نشاء-خطة-صنف.png",
+    "capturedAt": "2026-06-07T17:36:06.575Z",
+    "title": "خطة صنف",
+    "url": "http://194.163.172.42:7007/Agriculture/MainData/VarietyPlan.aspx"
+  },
+  {
+    "module": "المخازن",
+    "section": "مراجعة مستندات المخازن",
+    "name": "إذون الإضافة",
+    "path": "/POS/Documents/ListGoodsReceipts.aspx",
+    "file": "recon\\screenshots\\025-المخازن-ا-ذون-الا-ضافة.png",
+    "capturedAt": "2026-06-07T17:36:11.427Z",
+    "title": "أذون الاضافة",
+    "url": "http://194.163.172.42:7007/POS/Documents/ListGoodsReceipts.aspx"
+  },
+  {
+    "module": "المخازن",
+    "section": "تقارير الاصناف",
+    "name": "أرصدة الأصناف بالمخازن",
+    "path": "/POS/Reports/ItemsBalance.aspx",
+    "file": "recon\\screenshots\\027-المخازن-ا-رصدة-الا-صناف-بالمخازن.png",
+    "capturedAt": "2026-06-07T17:36:12.125Z",
+    "title": "أرصدة الأصناف بالمخازن",
+    "url": "http://194.163.172.42:7007/ReportViewer.aspx?RID=cfee1ef5-6343-41d3-9281-9861f1333672"
+  },
+  {
+    "module": "المخازن",
+    "section": "اعدادات الاصناف",
+    "name": "مجموعات الاصناف",
+    "path": "/POS/MainData/ItemsGroups.aspx",
+    "file": "recon\\screenshots\\029-المخازن-مجموعات-الاصناف.png",
+    "capturedAt": "2026-06-07T17:36:12.508Z",
+    "title": "مجموعات الأصناف",
+    "url": "http://194.163.172.42:7007/POS/MainData/ItemsGroups.aspx"
+  },
+  {
+    "module": "التعبئة",
+    "section": "مستندات استقبال و تبريد الخام",
+    "name": "إنشاء أمر توريد خام",
+    "path": "/Packing/Documents/RawDeliveryOrder.aspx",
+    "file": "recon\\screenshots\\031-التعبي-ة-ا-نشاء-ا-مر-توريد-خام.png",
+    "capturedAt": "2026-06-07T17:36:12.943Z",
+    "title": "أمر توريد خام",
+    "url": "http://194.163.172.42:7007/Packing/Documents/RawDeliveryOrder.aspx"
+  },
+  {
+    "module": "التعبئة",
+    "section": "مراجعة استقبال و توريد الخام",
+    "name": "استقبال و فحص الخام",
+    "path": "/Packing/Documents/ListRawItemsReceipt.aspx",
+    "file": "recon\\screenshots\\033-التعبي-ة-استقبال-و-فحص-الخام.png",
+    "capturedAt": "2026-06-07T17:36:14.924Z",
+    "title": "مستندات استقبال و فحص الخام",
+    "url": "http://194.163.172.42:7007/Packing/Documents/ListRawItemsReceipt.aspx"
+  },
+  {
+    "module": "التعبئة",
+    "section": "تقارير الاستلامات",
+    "name": "تتبع استلامة",
+    "path": "/Packing/Documents/ReceiptData.aspx",
+    "file": "recon\\screenshots\\035-التعبي-ة-تتبع-استلامة.png",
+    "capturedAt": "2026-06-07T17:36:18.852Z",
+    "title": "تتبع استلامة",
+    "url": "http://194.163.172.42:7007/Packing/Documents/ReceiptData.aspx"
+  },
+  {
+    "module": "التعبئة",
+    "section": "إعدادات استقبال الخام",
+    "name": "عبوات استقبال الخام",
+    "path": "/Packing/MainData/ItemsRawReceiptUnits.aspx",
+    "file": "recon\\screenshots\\037-التعبي-ة-عبوات-استقبال-الخام.png",
+    "capturedAt": "2026-06-07T17:36:19.786Z",
+    "title": "عبوات استقبال الخام",
+    "url": "http://194.163.172.42:7007/Packing/MainData/ItemsRawReceiptUnits.aspx"
+  },
+  {
+    "module": "التصدير",
+    "section": "مراجعة مستندات التصدير",
+    "name": "فواتير الشحن",
+    "path": "/POS/Documents/ListShippingInvoice.aspx",
+    "file": "recon\\screenshots\\039-التصدير-فواتير-الشحن.png",
+    "capturedAt": "2026-06-07T17:36:19.987Z",
+    "title": "فواتير الشحن",
+    "url": "http://194.163.172.42:7007/POS/Documents/ListShippingInvoice.aspx"
+  },
+  {
+    "module": "التصدير",
+    "section": "تقارير الشحن",
+    "name": "تقرير شحنات العملاء",
+    "path": "/Export/Reports/CustomersDeparture.aspx",
+    "file": "recon\\screenshots\\041-التصدير-تقرير-شحنات-العملاء.png",
+    "capturedAt": "2026-06-07T17:36:20.354Z",
+    "title": "شحنات العملاء",
+    "url": "http://194.163.172.42:7007/ReportViewer.aspx?RID=1b73d970-48f8-4567-a45e-36b16c23ba2b"
+  },
+  {
+    "module": "التصدير",
+    "section": "إعدادات التصدير",
+    "name": "المواسم الزراعية",
+    "path": "/Agriculture/MainData/AgriPeriods.aspx",
+    "file": "recon\\screenshots\\043-التصدير-المواسم-الزراعية.png",
+    "capturedAt": "2026-06-07T17:36:21.943Z",
+    "title": "المواسم الزراعية",
+    "url": "http://194.163.172.42:7007/Agriculture/MainData/AgriPeriods.aspx"
+  },
+  {
+    "module": "المبيعات",
+    "section": "مستندات قبل البيع",
+    "name": "إنشاء أمر بيع",
+    "path": "/POS/Documents/SalesOrder.aspx",
+    "file": "recon\\screenshots\\045-المبيعات-ا-نشاء-ا-مر-بيع.png",
+    "capturedAt": "2026-06-07T17:36:24.806Z",
+    "title": "أمر بيع",
+    "url": "http://194.163.172.42:7007/POS/Documents/SalesOrder.aspx"
+  },
+  {
+    "module": "المبيعات",
+    "section": "تقارير العملاء",
+    "name": "كشف حساب عميل",
+    "path": "/POS/Reports/CustomerStatement.aspx",
+    "file": "recon\\screenshots\\047-المبيعات-كشف-حساب-عميل.png",
+    "capturedAt": "2026-06-07T17:36:37.193Z",
+    "title": "كشف حساب عميل",
+    "url": "http://194.163.172.42:7007/ReportViewer.aspx?RID=44be96ab-6b40-4623-b53e-0c7e3fc56bf0"
+  },
+  {
+    "module": "المبيعات",
+    "section": "اعدادات العملاء",
+    "name": "أنواع العملاء",
+    "path": "/POS/MainData/CustomerTypes.aspx",
+    "file": "recon\\screenshots\\049-المبيعات-ا-نواع-العملاء.png",
+    "capturedAt": "2026-06-07T17:36:37.431Z",
+    "title": "أنواع العملاء",
+    "url": "http://194.163.172.42:7007/POS/MainData/CustomerTypes.aspx"
+  },
+  {
+    "module": "المشتريات",
+    "section": "مستندات قبل الشراء",
+    "name": "إنشاء طلب عرض أسعار",
+    "path": "/POS/Documents/RequestForQuotation.aspx",
+    "file": "recon\\screenshots\\051-المشتريات-ا-نشاء-طلب-عرض-ا-سعار.png",
+    "capturedAt": "2026-06-07T17:36:38.027Z",
+    "title": "طلب عرض أسعار",
+    "url": "http://194.163.172.42:7007/POS/Documents/RequestForQuotation.aspx"
+  },
+  {
+    "module": "المشتريات",
+    "section": "تقارير المشتريات",
+    "name": "كشف حساب مورد",
+    "path": "/POS/Reports/VendorStatement.aspx",
+    "file": "recon\\screenshots\\053-المشتريات-كشف-حساب-مورد.png",
+    "capturedAt": "2026-06-07T17:36:38.932Z",
+    "title": "كشف حساب مورد",
+    "url": "http://194.163.172.42:7007/ReportViewer.aspx?RID=92d920c2-7757-416b-96ca-767db9e96000"
+  },
+  {
+    "module": "المشتريات",
+    "section": "اعدادات المشتريات",
+    "name": "أنواع الموردين",
+    "path": "/POS/MainData/VendorTypes.aspx",
+    "file": "recon\\screenshots\\055-المشتريات-ا-نواع-الموردين.png",
+    "capturedAt": "2026-06-07T17:36:39.645Z",
+    "title": "أنواع الموردين",
+    "url": "http://194.163.172.42:7007/POS/MainData/VendorTypes.aspx"
+  },
+  {
+    "module": "الموارد البشرية",
+    "section": "مستندات المرتبات",
+    "name": "إنشاء خصومات وجزاءات",
+    "path": "/Payroll/Documents/DiscountsSanctions.aspx",
+    "file": "recon\\screenshots\\057-الموارد-البشرية-ا-نشاء-خصومات-وجزاءات.png",
+    "capturedAt": "2026-06-07T17:36:52.881Z",
+    "title": "الخصومات والجزاءات",
+    "url": "http://194.163.172.42:7007/Payroll/Documents/DiscountsSanctions.aspx"
+  },
+  {
+    "module": "الموارد البشرية",
+    "section": "مراجعة مستندات المرتبات",
+    "name": "المكافآت والحوافز",
+    "path": "/Payroll/Documents/ListRewardsIncentives.aspx",
+    "file": "recon\\screenshots\\059-الموارد-البشرية-المكافا-ت-والحوافز.png",
+    "capturedAt": "2026-06-07T17:36:53.186Z",
+    "title": "مستندات المكافآت والحوافز",
+    "url": "http://194.163.172.42:7007/Payroll/Documents/ListRewardsIncentives.aspx"
+  },
+  {
+    "module": "الموارد البشرية",
+    "section": "تقارير شئون العاملين",
+    "name": "الموظفين حسب الوظائف",
+    "path": "/Payroll/Reports/EmployeesPerPosition.aspx",
+    "file": "recon\\screenshots\\061-الموارد-البشرية-الموظفين-حسب-الوظاي-ف.png",
+    "capturedAt": "2026-06-07T17:36:56.997Z",
+    "title": "الموظفون حسب الوظائف",
+    "url": "http://194.163.172.42:7007/ReportViewer.aspx?RID=b91318ef-0f45-4399-8b04-88b99e34de58"
+  },
+  {
+    "module": "الموارد البشرية",
+    "section": "تسجيل بيانات الموظفين",
+    "name": "إنشاء بيانات الموظفين",
+    "path": "/Payroll/Employees/Employees.aspx",
+    "file": "recon\\screenshots\\063-الموارد-البشرية-ا-نشاء-بيانات-الموظفين.png",
+    "capturedAt": "2026-06-07T17:36:59.539Z",
+    "title": "بيانات الموظفين",
+    "url": "http://194.163.172.42:7007/Payroll/Employees/Employees.aspx"
+  },
+  {
+    "module": "الأصول",
+    "section": "مراجعة متابعة الأصول",
+    "name": "خروج أصول ثابتة",
+    "path": "/Assets/Documents/ListAssetsOut.aspx",
+    "file": "recon\\screenshots\\065-الا-صول-خروج-ا-صول-ثابتة.png",
+    "capturedAt": "2026-06-07T17:36:59.729Z",
+    "title": "خروج أصول ثابتة",
+    "url": "http://194.163.172.42:7007/Assets/Documents/ListAssetsOut.aspx"
+  },
+  {
+    "module": "الأصول",
+    "section": "تقارير الأصول",
+    "name": "قائمة الأصول",
+    "path": "/Assets/Reports/FixedAssetsList.aspx",
+    "file": "recon\\screenshots\\067-الا-صول-قاي-مة-الا-صول.png",
+    "capturedAt": "2026-06-07T17:37:00.975Z",
+    "title": "قائمة الأصول الثابتة",
+    "url": "http://194.163.172.42:7007/ReportViewer.aspx?RID=4ac77125-4b6a-4301-bf07-674dea03dd63"
+  },
+  {
+    "module": "الأصول",
+    "section": "صيانة الأصول",
+    "name": "تسجيل صيانة أصول ثابتة",
+    "path": "/Assets/Documents/AssetsMaintenance.aspx",
+    "file": "recon\\screenshots\\069-الا-صول-تسجيل-صيانة-ا-صول-ثابتة.png",
+    "capturedAt": "2026-06-07T17:37:02.035Z",
+    "title": "متابعة صيانة أصول ثابتة",
+    "url": "http://194.163.172.42:7007/Assets/Documents/AssetsMaintenance.aspx"
+  },
+  {
+    "module": "الموازنات",
+    "section": "مراجعة مستندات الموازنة",
+    "name": "قيود الموازنة",
+    "path": "/Budget/Documents/ListBudgetEntries.aspx",
+    "file": "recon\\screenshots\\071-الموازنات-قيود-الموازنة.png",
+    "capturedAt": "2026-06-07T17:37:05.467Z",
+    "title": "قيود الموازنة",
+    "url": "http://194.163.172.42:7007/Budget/Documents/ListBudgetEntries.aspx"
+  },
+  {
+    "module": "الموازنات",
+    "section": "تقارير الحسابات",
+    "name": "انحرافات الموازنة",
+    "path": "/Budget/Reports/BudgetVariations.aspx",
+    "file": "recon\\screenshots\\073-الموازنات-انحرافات-الموازنة.png",
+    "capturedAt": "2026-06-07T17:37:06.591Z",
+    "title": "انحرافات الموازنة",
+    "url": "http://194.163.172.42:7007/ReportViewer.aspx?RID=fe455a9a-3b54-4671-92e0-a183304f8b43"
+  },
+  {
+    "module": "الإعدادات",
+    "section": "الشركة",
+    "name": "الأرشيف",
+    "path": "/Administration/Company/ListArchiving.aspx",
+    "file": "recon\\screenshots\\075-الا-عدادات-الا-رشيف.png",
+    "capturedAt": "2026-06-07T17:37:06.794Z",
+    "title": "الأرشيف",
+    "url": "http://194.163.172.42:7007/Administration/Company/ListArchiving.aspx"
+  },
+  {
+    "module": "الإعدادات",
+    "section": "الشركة",
+    "name": "التقارير الدورية",
+    "path": "/Administration/Company/ScheduledReports.aspx",
+    "file": "recon\\screenshots\\077-الا-عدادات-التقارير-الدورية.png",
+    "capturedAt": "2026-06-07T17:37:07.240Z",
+    "title": "التقارير الدورية",
+    "url": "http://194.163.172.42:7007/Administration/Company/ScheduledReports.aspx"
+  }
+]

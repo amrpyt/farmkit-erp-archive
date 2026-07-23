@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>United Agri MVP</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="icon-sprite" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10.5 9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 21c8-1 14-7 14-17-10 1-16 7-14 17Z"/><path d="M5 21c2-5 6-9 12-12"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="8" cy="6" rx="5" ry="3"/><path d="M3 6v6c0 1.7 2.2 3 5 3s5-1.3 5-3V6"/><path d="M13 9.5c2.9.2 5 1.4 5 3 0 1.7-2.2 3-5 3-.7 0-1.3-.1-1.9-.2"/><path d="M18 12.5v5c0 1.7-2.2 3-5 3-2.2 0-4.1-.8-4.7-2"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"/><path d="M17 21v-8H7v8"/><path d="M7 3v5h8"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M5 12h14"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  </svg>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="assets/images/company-logo.png" alt="United Agri">
+        <div>
+          <strong>United Agri</strong>
+          <span>نظام زراعي تجريبي</span>
+        </div>
+      </div>
+      <nav class="nav" aria-label="التنقل">
+        <button class="nav-item active" data-view="dashboard"><svg><use href="#i-home"></use></svg> الرئيسية</button>
+
+        <div class="nav-group open">
+          <button class="nav-parent" type="button"><span><svg><use href="#i-coins"></use></svg> الحسابات</span><svg class="chevron"><use href="#i-chevron"></use></svg></button>
+          <div class="nav-children">
+            <button class="nav-item child" data-view="accounting">الحسابات العامة</button>
+            <button class="nav-item child" data-view="settlement">تسوية الشركاء</button>
+          </div>
+        </div>
+
+        <div class="nav-group open">
+          <button class="nav-parent" type="button"><span><svg><use href="#i-leaf"></use></svg> الزراعة</span><svg class="chevron"><use href="#i-chevron"></use></svg></button>
+          <div class="nav-children">
+            <button class="nav-item child" data-view="agri">مستند عملية زراعية</button>
+            <button class="nav-item child" data-view="receipt">استقبال وفحص الخام</button>
+            <button class="nav-item child" data-view="supply">أمر توريد خام</button>
+          </div>
+        </div>
+
+        <div class="nav-group">
+          <button class="nav-parent" type="button"><span><svg><use href="#i-truck"></use></svg> التشغيل والتجارة</span><svg class="chevron"><use href="#i-chevron"></use></svg></button>
+          <div class="nav-children">
+            <button class="nav-item child" data-view="inventory">المخازن</button>
+            <button class="nav-item child" data-view="shipping">فاتورة شحن</button>
+            <button class="nav-item child" data-view="sales">المبيعات</button>
+            <button class="nav-item child" data-view="purchase">المشتريات</button>
+          </div>
+        </div>
+
+        <button class="nav-item" data-view="documents"><svg><use href="#i-file"></use></svg> المستندات</button>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="crumb">United Agri MVP</p>
+          <h1 id="pageTitle">لوحة التشغيل الزراعي</h1>
+        </div>
+        <div class="userbar">admin · 2025 · زراعي · English</div>
+      </header>
+
+      <section class="view active" id="dashboard">
+        <div class="metrics" id="metrics"></div>
+        <section class="panel wide">
+          <div class="panel-head">
+            <h2>مستندات تحتاج متابعة</h2>
+            <span class="muted">متابعة سريعة لحالة المستندات</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>المستند</th><th>الفرع</th><th>الحالة</th><th>القيمة / الوزن</th><th>آخر إجراء</th></tr></thead>
+              <tbody id="dashboardRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="view" id="agri">
+        <div class="toolbar">
+          <button data-action="new-agri"><svg><use href="#i-plus"></use></svg> جديد</button>
+          <button form="agriForm" class="primary"><svg><use href="#i-save"></use></svg> حفظ</button>
+          <button data-action="post-agri"><svg><use href="#i-send"></use></svg> ترحيل</button>
+          <button data-action="print"><svg><use href="#i-printer"></use></svg> طباعة</button>
+        </div>
+        <section class="panel form-panel">
+          <div class="panel-head">
+            <h2>مستند إجراء عملية زراعية</h2>
+            <span class="status" id="agriStatus">مسودة</span>
+          </div>
+          <form id="agriForm" class="form-grid">
+            <label>الفرع<select name="branch"><option>فرع النوبارية</option><option>مزرعة وادى النطرون 1</option><option>فرع نورسوناك</option></select></label>
+            <label>الفترة المحاسبية<select name="period"><option>2025</option><option>2024</option><option>زراعى</option></select></label>
+            <label>الموسم الزراعي<select name="season"><option>موسم 2025</option><option>موسم 2024</option></select></label>
+            <label>الحوشة<select name="plot"></select></label>
+            <label>المحصول<select name="crop"><option>فراولة</option><option>عنب</option><option>ثوم</option><option>بسلة</option></select></label>
+            <label>العملية الزراعية<select name="operation"><option>تسميد</option><option>مكافحة</option><option>رى</option><option>جمع</option><option>نظافة حشائش</option></select></label>
+            <label>تاريخ البداية<input name="startDate" type="date" value="2026-06-25"></label>
+            <label>المساحة<input name="area" type="number" min="0" value="8"></label>
+            <label>عمالة<input name="labor" type="number" min="0" value="24"></label>
+            <label>تكلفة العمالة<input name="laborCost" type="number" min="0" value="4800"></label>
+            <label>تكلفة خامات<input name="materialCost" type="number" min="0" value="12500"></label>
+            <label>نسبة الشريك %<input name="partnerPercent" type="number" min="0" max="100" value="50"></label>
+            <label class="span-3">السبب / الغرض<input name="purpose" value="تسجيل خدمة زراعية على الحوشة وربطها بتسوية الشريك"></label>
+          </form>
+          <div class="table-wrap compact">
+            <table>
+              <thead><tr><th>البند</th><th>القيمة</th><th>حصة الشركة</th><th>حصة الشريك</th></tr></thead>
+              <tbody id="agriCalcRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="view" id="accounting">
+        <section class="panel wide">
+          <div class="panel-head"><h2>أرصدة الحسابات</h2><span class="muted">خزنة، موردين، عملاء، وشركاء</span></div>
+          <div class="metrics" id="accountMetrics"></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>الحساب</th><th>النوع</th><th>الرصيد</th></tr></thead>
+              <tbody id="accountRows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel form-panel stack-gap">
+          <div class="panel-head"><h2>حركة خزنة واحدة</h2><span class="muted">تسجل مرة واحدة وتسمع في الحساب المقابل</span></div>
+          <form id="treasuryForm" class="form-grid">
+            <label>نوع الحركة<select name="direction"><option value="out">صرف</option><option value="in">تحصيل</option></select></label>
+            <label>الحساب المقابل<select name="account"></select></label>
+            <label>المبلغ<input name="amount" type="number" min="0" value="15000"></label>
+            <label class="span-3">البيان<input name="memo" value="صرف دفعة لمورد خدمة أرض"></label>
+            <button class="primary" type="submit"><svg><use href="#i-save"></use></svg> تسجيل الحركة</button>
+          </form>
+        </section>
+
+        <section class="panel form-panel stack-gap">
+          <div class="panel-head"><h2>تسوية شراكة أرض</h2><span class="muted">بنود على الشركة، بنود مشتركة، وإيراد مشترك</span></div>
+          <form id="partnershipForm" class="form-grid">
+            <label>الأرض / الشريك<select name="plot"></select></label>
+            <label>بند التكلفة<select name="category"><option>الأرض</option><option>الشبكة</option><option>الكهرباء</option><option>الخدمة</option><option>الشتلة</option><option>الميكنة</option><option>العمالة</option><option>تسميد ورش</option><option>أخرى</option></select></label>
+            <label>التحميل<select name="bucket"><option value="shared">مشترك 50%</option><option value="company">على الشركة</option><option value="partner">على الشريك</option></select></label>
+            <label>قيمة التكلفة<input name="cost" type="number" min="0" value="20000"></label>
+            <label>الإيراد<input name="revenue" type="number" min="0" value="32000"></label>
+            <label>مركز التكلفة<input name="costCenter" value="حوشة 1"></label>
+            <button class="primary" type="submit"><svg><use href="#i-save"></use></svg> تسجيل تسوية</button>
+          </form>
+          <div class="table-wrap compact"><table><thead><tr><th>الأرض</th><th>البند</th><th>الشركة</th><th>الشريك</th><th>نصيب الإيراد</th></tr></thead><tbody id="partnershipRows"></tbody></table></div>
+        </section>
+
+        <section class="panel wide stack-gap">
+          <div class="panel-head"><h2>دفتر الأستاذ المختصر</h2><span class="muted">آخر الحركات المحاسبية</span></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>التاريخ</th><th>الحساب</th><th>مدين</th><th>دائن</th><th>البيان</th></tr></thead>
+              <tbody id="ledgerRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="view" id="inventory">
+        <div class="toolbar doc-toolbar" data-doc="inventoryForm">
+          <button data-new><svg><use href="#i-plus"></use></svg> جديد</button>
+          <button form="inventoryForm" class="primary"><svg><use href="#i-save"></use></svg> حفظ</button>
+          <button data-post><svg><use href="#i-send"></use></svg> ترحيل</button>
+          <button data-action="print"><svg><use href="#i-printer"></use></svg> طباعة</button>
+        </div>
+        <section class="panel form-panel">
+          <div class="panel-head"><h2>إنشاء إذن إضافة / صرف</h2><span class="status" data-status-for="إذن مخازن">مسودة</span></div>
+          <form id="inventoryForm" class="form-grid generic-form" data-type="إذن مخازن">
+            <label>نوع الحركة<select name="docKind"><option>إذن إضافة</option><option>إذن صرف</option><option>تسوية مخزنية</option></select></label>
+            <label>المخزن<select name="branch"><option>اسمده مزرعة 1</option><option>مبيدات مزرعة 1</option><option>مخزن الكميات المقبولة</option></select></label>
+            <label>الصنف<select name="item"><option>سماد نترات</option><option>مبيد فطري</option><option>عبوات استقبال الخام</option></select></label>
+            <label>الكمية<input name="qty" type="number" min="0" value="120"></label>
+            <label>سعر الوحدة<input name="price" type="number" min="0" value="220"></label>
+            <label class="span-3">ملاحظات<input name="notes" value="حركة مخزون مرتبطة بالتشغيل الزراعي"></label>
+          </form>
+          <div class="table-wrap compact"><table><thead><tr><th>الصنف</th><th>الكمية</th><th>الإجمالي</th><th>الأثر</th></tr></thead><tbody data-calc-for="inventoryForm"></tbody></table></div>
+        </section>
+      </section>
+
+      <section class="view" id="receipt">
+        <div class="toolbar">
+          <button data-action="new-receipt"><svg><use href="#i-plus"></use></svg> جديد</button>
+          <button form="receiptForm" class="primary"><svg><use href="#i-save"></use></svg> حفظ</button>
+          <button data-action="post-receipt"><svg><use href="#i-send"></use></svg> ترحيل</button>
+          <button data-action="print"><svg><use href="#i-printer"></use></svg> طباعة استيكر</button>
+        </div>
+        <section class="panel form-panel">
+          <div class="panel-head">
+            <h2>استقبال و فحص الخام</h2>
+            <span class="status" id="receiptStatus">مسودة</span>
+          </div>
+          <form id="receiptForm" class="form-grid">
+            <label>المورد / الحوشة<select name="plot"></select></label>
+            <label>الصنف<select name="variety"><option>Festival</option><option>Sensation</option><option>Mix</option></select></label>
+            <label>المخزن<select name="store"><option>مخزن الكميات المقبولة</option><option>مخزن الكميات المرفوضة</option><option>ثلاجة 1</option></select></label>
+            <label>وزن الحقل كجم<input name="fieldWeight" type="number" min="0" value="1000"></label>
+            <label>وزن المصنع كجم<input name="factoryWeight" type="number" min="0" value="925"></label>
+            <label>مقبول كجم<input name="acceptedWeight" type="number" min="0" value="870"></label>
+            <label>مرفوض كجم<input name="rejectedWeight" type="number" min="0" value="55"></label>
+            <label>عدد العبوات<input name="packages" type="number" min="0" value="82"></label>
+            <label>سعر تقديري / كجم<input name="estimatedPrice" type="number" min="0" value="28"></label>
+            <label class="span-3">ملاحظات الفحص<input name="notes" value="خصم فاقد الوزن ورفض الكميات غير المطابقة"></label>
+          </form>
+          <div class="table-wrap compact">
+            <table>
+              <thead><tr><th>البند</th><th>القيمة</th><th>النسبة</th><th>الأثر</th></tr></thead>
+              <tbody id="receiptCalcRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="view" id="supply">
+        <div class="toolbar doc-toolbar" data-doc="supplyForm">
+          <button data-new><svg><use href="#i-plus"></use></svg> جديد</button>
+          <button form="supplyForm" class="primary"><svg><use href="#i-save"></use></svg> حفظ</button>
+          <button data-post><svg><use href="#i-send"></use></svg> ترحيل</button>
+          <button data-action="print"><svg><use href="#i-printer"></use></svg> طباعة</button>
+        </div>
+        <section class="panel form-panel">
+          <div class="panel-head"><h2>إنشاء أمر توريد خام</h2><span class="status" data-status-for="أمر توريد خام">مسودة</span></div>
+          <form id="supplyForm" class="form-grid generic-form" data-type="أمر توريد خام">
+            <label>المورد<select name="party"><option>أحمد المزارع</option><option>محمود المزارع</option></select></label>
+            <label>الحوشة<select name="plot"></select></label>
+            <label>الصنف<select name="item"><option>فراولة Festival</option><option>فراولة Sensation</option></select></label>
+            <label>كمية متوقعة كجم<input name="qty" type="number" min="0" value="1500"></label>
+            <label>سعر تقديري<input name="price" type="number" min="0" value="28"></label>
+            <label class="span-3">ملاحظات<input name="notes" value="أمر توريد قبل الاستقبال والفحص"></label>
+          </form>
+          <div class="table-wrap compact"><table><thead><tr><th>الصنف</th><th>الكمية</th><th>القيمة المتوقعة</th><th>الأثر</th></tr></thead><tbody data-calc-for="supplyForm"></tbody></table></div>
+        </section>
+      </section>
+
+      <section class="view" id="shipping">
+        <div class="toolbar doc-toolbar" data-doc="shippingForm">
+          <button data-new><svg><use href="#i-plus"></use></svg> جديد</button>
+          <button form="shippingForm" class="primary"><svg><use href="#i-save"></use></svg> حفظ</button>
+          <button data-post><svg><use href="#i-send"></use></svg> ترحيل</button>
+          <button data-action="print"><svg><use href="#i-printer"></use></svg> طباعة</button>
+        </div>
+        <section class="panel form-panel">
+          <div class="panel-head"><h2>إنشاء فاتورة شحن</h2><span class="status" data-status-for="فاتورة شحن">مسودة</span></div>
+          <form id="shippingForm" class="form-grid generic-form" data-type="فاتورة شحن">
+            <label>العميل<select name="party"><option>عميل أوروبا</option><option>عميل الخليج</option></select></label>
+            <label>الشحنة<select name="branch"><option>شحنة 001</option><option>شحنة 002</option></select></label>
+            <label>الصنف<select name="item"><option>كرتونة فراولة 2.5 كجم</option><option>IQF فراولة</option></select></label>
+            <label>الكمية<input name="qty" type="number" min="0" value="600"></label>
+            <label>سعر البيع<input name="price" type="number" min="0" value="42"></label>
+            <label class="span-3">ملاحظات<input name="notes" value="فاتورة شحن تصدر إيراد مبيعات عند الترحيل"></label>
+          </form>
+          <div class="table-wrap compact"><table><thead><tr><th>الصنف</th><th>الكمية</th><th>قيمة الشحن</th><th>الأثر</th></tr></thead><tbody data-calc-for="shippingForm"></tbody></table></div>
+        </section>
+      </section>
+
+      <section class="view" id="sales">
+        <div class="toolbar doc-toolbar" data-doc="salesForm">
+          <button data-new><svg><use href="#i-plus"></use></svg> جديد</button>
+          <button form="salesForm" class="primary"><svg><use href="#i-save"></use></svg> حفظ</button>
+          <button data-post><svg><use href="#i-send"></use></svg> ترحيل</button>
+          <button data-action="print"><svg><use href="#i-printer"></use></svg> طباعة</button>
+        </div>
+        <section class="panel form-panel">
+          <div class="panel-head"><h2>إنشاء عرض أسعار / أمر بيع</h2><span class="status" data-status-for="مبيعات">مسودة</span></div>
+          <form id="salesForm" class="form-grid generic-form" data-type="مبيعات">
+            <label>نوع المستند<select name="docKind"><option>عرض أسعار</option><option>أمر بيع</option><option>فاتورة مبيعات</option></select></label>
+            <label>العميل<select name="party"><option>عميل محلي</option><option>عميل تصدير</option></select></label>
+            <label>الصنف<select name="item"><option>فراولة طازجة</option><option>فراولة مجمدة</option></select></label>
+            <label>الكمية<input name="qty" type="number" min="0" value="900"></label>
+            <label>السعر<input name="price" type="number" min="0" value="30"></label>
+            <label class="span-3">ملاحظات<input name="notes" value="عرض سعر قابل للتحويل إلى أمر بيع"></label>
+          </form>
+          <div class="table-wrap compact"><table><thead><tr><th>المستند</th><th>العميل</th><th>الإجمالي</th><th>الأثر</th></tr></thead><tbody data-calc-for="salesForm"></tbody></table></div>
+        </section>
+      </section>
+
+      <section class="view" id="purchase">
+        <div class="toolbar doc-toolbar" data-doc="purchaseForm">
+          <button data-new><svg><use href="#i-plus"></use></svg> جديد</button>
+          <button form="purchaseForm" class="primary"><svg><use href="#i-save"></use></svg> حفظ</button>
+          <button data-post><svg><use href="#i-send"></use></svg> ترحيل</button>
+          <button data-action="print"><svg><use href="#i-printer"></use></svg> طباعة</button>
+        </div>
+        <section class="panel form-panel">
+          <div class="panel-head"><h2>إنشاء طلب شراء</h2><span class="status" data-status-for="طلب شراء">مسودة</span></div>
+          <form id="purchaseForm" class="form-grid generic-form" data-type="طلب شراء">
+            <label>المورد<select name="party"><option>مورد اسمدة</option><option>مورد عبوات</option></select></label>
+            <label>الفرع<select name="branch"><option>فرع النوبارية</option><option>مزرعة وادى النطرون 1</option></select></label>
+            <label>الصنف<select name="item"><option>سماد مركب</option><option>كرتون تعبئة</option></select></label>
+            <label>الكمية<input name="qty" type="number" min="0" value="80"></label>
+            <label>السعر<input name="price" type="number" min="0" value="350"></label>
+            <label class="span-3">ملاحظات<input name="notes" value="طلب شراء يتحول لمشتريات/مخزون عند الاعتماد"></label>
+          </form>
+          <div class="table-wrap compact"><table><thead><tr><th>المورد</th><th>الصنف</th><th>الإجمالي</th><th>الأثر</th></tr></thead><tbody data-calc-for="purchaseForm"></tbody></table></div>
+        </section>
+      </section>
+
+      <section class="view" id="settlement">
+        <section class="panel wide">
+          <div class="panel-head">
+            <h2>تقرير تسوية الشركاء</h2>
+            <span class="muted">يعرض المستندات المرحلة فقط</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>الشريك / الحوشة</th><th>تكاليف مرحلة</th><th>إيراد تقديري</th><th>رصيد الشريك</th><th>نتيجة الشركة</th></tr></thead>
+              <tbody id="settlementRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="view" id="documents">
+        <section class="panel wide">
+          <div class="panel-head">
+            <h2>سجل المستندات</h2>
+            <span class="muted">متابعة كل مستندات التشغيل</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>النوع</th><th>الحوشة</th><th>الحالة</th><th>الإجمالي</th><th>التفاصيل</th></tr></thead>
+              <tbody id="documentRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

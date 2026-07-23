@@ -1,0 +1,66 @@
+{
+  "doctype": "DocType",
+  "name": "Cost Category",
+  "module": "United Agri MVP",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "allow_import": 1,
+  "allow_rename": 1,
+  "naming_rule": "By Fieldname",
+  "autoname": "field:category_name",
+  "title_field": "category_name",
+  "search_fields": "category_name",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "category_name",
+      "label": "Category Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "parent_category",
+      "label": "Parent Category",
+      "fieldtype": "Link",
+      "options": "Cost Category"
+    },
+    {
+      "fieldname": "default_share_type",
+      "label": "Default Share Type",
+      "fieldtype": "Select",
+      "options": "Company Only\nPartner Only\nShared",
+      "default": "Shared"
+    },
+    {
+      "fieldname": "default_company_percent",
+      "label": "Default Company Percent",
+      "fieldtype": "Percent",
+      "default": 50
+    },
+    {
+      "fieldname": "default_partner_percent",
+      "label": "Default Partner Percent",
+      "fieldtype": "Percent",
+      "default": 50
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "report": 1
+    }
+  ],
+  "actions": [],
+  "links": [],
+  "states": []
+}

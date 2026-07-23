@@ -1,0 +1,3207 @@
+[
+  {
+    "path": "/Accounting/Documents/JournalEntries.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ExchangeEntry.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/CreateClosingJournal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/CashPayments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/CashReceipts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/BoxBoxTransfers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/BoxBankTransfers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/CashTicket.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/CheckPayments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/BankDeposit.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/BankBoxTransfers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/BankBankTransfers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/LetterOfGuarantee.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/BankTransfer.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/CurrenciesReevaluation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/NotesReceivableReceipt.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/NotesReceivableTransfer.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/NotesReceivableCollection.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/NotesReceivableReturn.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/NotesReceivableEndorsement.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListJournalEntries.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListExchangeEntry.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/DistributeIndirectExpenses.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListCashPayments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListCashReceipts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListBoxBoxTransfers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListBoxBankTransfers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListCashTickets.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListCheckPayments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListBankDeposits.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListBankBoxTransfers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListBankBankTransfers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListLetterOfGuarantee.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListBankTransfers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/NotesPayable.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListNotesReceivableReceipt.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListNotesReceivableTransfer.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListNotesReceivableCollection.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListNotesReceivableReturn.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Documents/ListNotesReceivableEndorsement.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/Accounts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/CostCenters.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/PersonalCodes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/Taxes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/AccountingConstants.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/AccountGroups.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/ListSectors.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/ListJobOrders.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/Journals.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/Boxes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/BoxMen.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/BankAccounts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/Banks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/AcconuntDetailedTransactionsReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/AccountDetailedTransactionsCurrencyReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/AcconuntTransactionsDetailed.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/AcconuntTransactionsDetailedCurrency.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/AcconuntTransactionsMain.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/CostCenterDetailedTransactionsReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/CostCenterDetailedTransactionsCurrencyReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/CostCenterAccountDetailedTransactionsReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/PersonalCodeDetailedTransactionsReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/PersonalCodeDetailedTransactionsCurrencyReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/PersonalCodeDetailedTransactionsCurrencyDetailedReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/UnpaidChecks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/UndeliveredChecks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/UnpaidChecksRange.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/NotesPayableToDate.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/ChecksStatus.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/PaidChecks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/ReturnedChecks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/BoxStatement.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/BoxTransactions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TransactionDetailsAudit.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TransactionsWithoutCostCenters.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TransactionsWithoutPersonalCodes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TransactionsWithoutJobOrders.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TransactionsWithoutSectors.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/Form41.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/SectorsTransactions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/JobOrdersTransactions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/BankStatement.aspx",
+    "error": "location is not defined",
+    "ms": 1
+  },
+  {
+    "path": "/Accounting/Reports/BankSettlement.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TrialBalanceReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TrialBalanceOnlyReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TrialBalanceTypes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TrialBalanceTypesTransactions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TrialBalanceChart.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TrialBalanceCurrency.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TrialBalanceDetailed.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/ChartOfAccountsReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/ChartOfAccountsReportCurrency.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/ChartOfAccountsReportGraph.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/ChartOfAccountsReportCurrencies.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/AccountsGroupsBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/CostCentersPerAccounts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/AccountsPerCostCenters.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/AccountsPerCostCentersCurrency.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/CostCentersAccountsTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/CostCentersAccountsSectors.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/PersonalCodesBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/PersonalCodesBalanceCurrency.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/PersonalCodesBalanceAccounts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/ManagementReports.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/JobOrdersBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/JobOrdersAccountsTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/JobOrdersIncomeExpenses.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/SectorsBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/NotesReceivableBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/NotesReceivableState.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/JournalsTotalTransactions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/BalanceSheet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/IncomeStatement.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/BalanceSheetT.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/CashFlow.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/FinancialRatios.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/AgriOperationDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/PesticideDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/WateringDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/AgriDailyPayroll.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/TestingCropDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/SampleInspection.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/VermonahTrapsFollowing.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/FertilizingEquation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/DiseasesAssessmentDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ConsultantDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/AgriSortRecord.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/NurseryAgriculture.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/NurseryFollowing.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/PreHarvestCheck.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/HarvestingDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/VarietyPlan.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/BlockFertilizationPlan.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListAgriOperationDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListPesticideDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListWateringDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/AgriDailyPayrollPayment.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListTestingCropDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListSampleInspections.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListVermonahTrapsFollowing.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListDiseasesAssessmentDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListConsultantDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListAgriSortRecord.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListNurseryAgriculture.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListNurseryFollowing.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListPreHarvestChecks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/ListHarvestingDocuments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/ListVarietyPlan.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/Blocks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/Operations.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/PhysiologicalStages.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/AgriStages.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/AgriServices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/AgriPeriods.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/Consultants.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/AgriSupervisors.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Documents/AgriDailyEmployeesList.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/Wells.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/ListFertilizers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/AgriDiseases.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/ListPesticides.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/PesticideTanks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/PesticideFilters.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/MainData/Tractors.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlockHistory.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/FarmInfo.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/AgriBlockCumultaive.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/AgriVSInventory.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlockPesticides.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/VarietiesDiseasesDatesReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/VermonahTrapsFollowingReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlockPesticidesDate.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlockPesticidesTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/VarietiesFertilizersReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlockFertilizersDetailed.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlockFertilizersDate.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlockWaterDate.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/FertilizingEquation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlockHarvestProductivityReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/NurseryFollowingReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/SeedlingPesticideReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlocksOperationsVendors.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlocksOperationsVendorsDetails.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlocksOperations.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlocksOperationsRates.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/OperationsVendorsAccounts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/BlocksOperationsProductivity.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/AccountsPerItems.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/ItemsCostBlocks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/AgriPayrollSheet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/AgriPayrollSheetTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/AgriPayrollSheetCover.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/AgriPayrollSheetTotalVendors.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "\r\n        /Agriculture/Reports/AgriPayrollSheetJournal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/ChartOfAccountsReportAgriPeriod.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TransactionsWithoutAgriPeriods.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/Reports/TransactionsOutsideAgriPeriod.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Agriculture/Reports/AgriBlockVarietyPlanVSActual.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/GoodsReceipt.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/PickingOrder.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/Stocktaking.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/StockAdjustment.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListGoodsReceipts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListPickingOrders.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListStocktaking.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListStockAdjustments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Items/ItemsList.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/ItemsGroups.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/Units.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/ItemsCategories.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/Sizes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Items/ItemsStock.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Items/ItemsStockData.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Items/ItemsBarcode.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/Stores.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/StoreKeepers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/StoresGroups.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/UpdatePickingPrices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/ModifyInventoryPrices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsTotalBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemCard.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemCardValue.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemStockCard.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsList.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/TotalItemsReceipt.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsPicked.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsReceived.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsReceivedCost.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsPickedPeriods.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsPickedMonths.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsTransferred.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomerAcceptedQty.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/TotalItemsOutAccount.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsOutCostCenters.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/TotalItemsOutCostCenters.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/TotalItemsOutCostCentersRange.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/TotalItemsGroupsOutCostCenters.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/PersonalCodesStock.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/PersonalCodesStockTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/PersonalCodesStockDetailed.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersBonus.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VendorsBonus.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsBalancePerStock.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsDetailedStock.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/StockDeviations.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/StagnantItems.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsDetailedExpiryStock.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsStockEvaluation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsStockEvaluationTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsStockEvaluationAll.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsStockEvaluationSalesPrice.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsStockMovementEvaluation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsUnderRequestQty.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsOverMaximumLimit.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsUnderMaximumLimit.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/StockTransactionsWithoutValue.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/NonInvoicedDocuments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/RawItemsReceipt.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/RawDeliveryOrder.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/GateInquiry.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ScaleNote.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/DistributeRawTransportationCost.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ProductionOrder.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/SortRecord.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ProductionOrderPicking.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ProductionForOthers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/Pallets.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/PalletsReceiptApproval.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/PalletCooling.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ShippingPolicy.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/BulkUpdateRawItemsReceiptsPrice.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/BulkUpdateFarmRawItemsReceiptsPrice.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/StockTransactions/ShippingPolicy.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/PackhouseAttendance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/PackhouseLaborDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ListRawItemsReceipt.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ListRawDeliveryOrders.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ListGateInquiries.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ListScaleNotes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ListProductionOrder.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ListSortRecord.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ListProductionOrderPicking.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ListProductionForOthers.aspx",
+    "error": "location is not defined",
+    "ms": 1
+  },
+  {
+    "path": "/Packing/Documents/ListPallets.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ListPalletsTransfers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ListShippingPolicy.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ListPackhouseLaborDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/ItemsRawReceiptUnits.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/PackingBoxes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/ReceiptPallets.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/RawReceiptServices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/ItemContents.aspx?ID=1",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/Supervisors.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/ProductionLines.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/Fridges.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/ProductionUnits.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/Packhouses.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/ProductionStages.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/ProductsCreation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/PackhouseLaborList.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/ListPalletsTypes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/PunetLabels.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/MainData/PackhouseAttendanceRules.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Documents/ReceiptData.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ReceiptsPerBlock.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ReceiptsPerHour.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ReceiptsPerHourUnitsDetails.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/BlocksReceipts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/BlocksReceiptsPrices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/QualityIssues.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/RawTransportationDetails.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/BlocksAvailableQty.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/HarvestVSReceipt.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PackhouseVendorStatement.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/CartonData.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/BlocksProduction.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/BlocksProductionTotalItems.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ProductionPerCarton.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ProducedActual.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/BlocksReceiptsProduction.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PackhouseDetailedProductivity.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/BlocksProdutionStatus.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/BlocksProdutionStatusCartons.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ProductionLinesProduction.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/Reproduction.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ProductionDatesBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/DailyPackhouseProduction.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/SupervisorsProduction.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PackhouseStatistics.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PackingDashboard.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PalletData.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PalletsContentsReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PalletsTransfer.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/IncompletePallets.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PalletsStockBlocks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ReproducedPallets.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PalltesCoolingPeriod.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PalletsCoolingEntrance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PalletsCoolingProduction.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/FridgesBalances.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ContainerData.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/CustomersShipments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/CustomersShipmentsItems.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ContainersBlocks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/BlocksShipments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ShippedPalletsDetails.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ShippedContainersDetails.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/ShippedMaterials.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/ExportPalletsReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/ExportCartonsReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/RefrigeratorBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsEstimatedStock.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Packing/Reports/PackhousesIncomeExpenses.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ShippingInvoice.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/CustomerOrder.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Documents/PackingMaterialsAssignment.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Documents/Shipment.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Documents/ExportCertificate.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Documents/ExportPlan.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListShippingInvoice.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListCustomerOrder.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Documents/CertificatesPolicies.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Documents/ListShipments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Documents/ListExportCertificate.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Documents/ListExportPlan.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/Cartons.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/AgriPeriodItems.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/AgriPeriodCustomers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/CustomerItems.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/CustomerCartons.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/CustomerProducts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/ShippingPallets.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/ShippingPorts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/CropsCartons.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/CropsCustomers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/ShippingLines.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/CustomsItems.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/CartonBrands.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/ExportPeriods.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/MainData/PriceClasses.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/CustomersDeparture.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/CustomersDepartureVariety.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/CustomersExportedTons.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/CustomersExportedCartons.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/CustomersDepartureCountry.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/CustomersDepartureVarietyCountry.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/CustomersDepartureWeek.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/CustomersDepartureWeekTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/CustomersDepartureWeekVarieties.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/ShippedVarietesWeeks.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/ShipmentsDetails.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/DelayedShipmentDetails.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/PackingListCustomers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/ShippingDeclarationCustomers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/ShippingPolicyShippingCost.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/FreightForwardersQuotations.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/CustomerOrdersReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/CustomersInvoices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/UnpaidInvoices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/ShippingInvoicesTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/ShipmentsSales.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/ShippingCertificates.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/FinalReports.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/EstimatedToActual.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/DrawbackItems.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Export/Reports/DrawbackItemsTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/Quotation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/SalesOrder.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/SalesInvoice.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/SalesReturn.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/CreditNote.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListQuotation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListSalesOrder.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListSalesInvoice.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListSalesReturn.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListCreditNote.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/ListCustomers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/CustomerTypes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/Supermarkets.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/Salesmen.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/SalesMethods.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/ListPriceLists.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/ItemsPrices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/SalesExpenses.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomerStatement.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomerStatementCurrency.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomerStatementInvoicesCurrency.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomerStatementNetInvoicesCurrency.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersVarietiesSales.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCartonsSales.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCartonsSalesCurrency.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCostCentersTotalNet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CountriesTotalSales.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersSalesExpenses.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/ListCustomers.aspx?Print=true",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCollections.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/AgedReceivables.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersProfit.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersSalesMonths.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomerStatementAgriPeriod.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/SalesmenReports.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/SalesMethodsReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/SalesGeoDistReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/BranchesReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/SalesMonthlyReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/InvoicesPayments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/InvoicesCollectionCostCenters.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/InvoicesOutstandingTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/UnallocatedCollections.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/NonPickedSalesInvoices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/NonReceivedSalesReturns.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/SalesInvoicesArrivalDate.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/SalesInvoicesItemsArrivalDate.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/SalesInvoicesItemsArrivalDateCustomers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/SalesInvoicesItemsArrivalDateCustomersTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CashInvoices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/PricesBelowLastPurchase.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCartonsVesselsSales.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCartonsVesselsCurrencySales.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCartonsVesselsSalesNet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCartonsVesselsCurrencySalesNet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCartonsOnlyVesselsSalesNet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCartonsOnlyVesselsCurrencySalesNet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VarietiesCartonsSalesNet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VarietiesCartonsNetSalesCurrency.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCartonsCostCentersSalesNet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCartonsCostCentersWeights.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCostCentersSalesExpenses.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomersCostCentersItemsDetailedCost.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ShipmentsIncomeExpenses.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomerOrdersProduction.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/CustomerOrdersMaterials.aspx",
+    "error": "location is not defined",
+    "ms": 1
+  },
+  {
+    "path": "/POS/Reports/OrdersProgress.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/PurchaseRequest.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/RequestForQuotation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/VendorQuotation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/PurchaseCommittee.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/PurchaseRequisition.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/PurchaseInvoice.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/PurchaseReturn.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/VendorAdjustment.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/TaxNote.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListPurchaseRequests.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListRequestForQuotations.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListVendorQuotations.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListPurchaseCommittee.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListPurchaseRequisitions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListPurchaseInvoice.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListPurchaseReturn.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListVendorAdjustment.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Documents/ListTaxNote.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/ListVendors.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/VendorTypes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/Expenses.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/PurchaseRepresentatives.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/POStatus.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VendorStatement.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VendorStatementCurrency.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VendorTransactions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VendorsBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VendorPurchases.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/TotalVendorPurchases.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VendorsPurchasesMonths.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/PurchasePriceComparison.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VendorPriceComparison.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemsPriceComparison.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ForeignPurchasesCost.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ForeignPurchasesCostTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/MainData/ListVendors.aspx?print=true",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/NonReceivedPurchaseInvoices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/PurchasesVAT.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ItemPurchases.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/AgedPayables.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/WithholdingTaxNoticeVendor.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/PurchasesDetails.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VendorsEvaluation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/VendorStatementAgriPeriod.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/PurchaseInvoicesZeroItems.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/NonPickedPurchaseReturns.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/POS/Reports/ProcessingPurchaseRequisitions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/RewardsIncentives.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/DiscountsSanctions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/Loans.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/Training.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/RegularMeeting.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/Vacation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Employees/Employees.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Employees/GeneratePayroll.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Employees/PostPayroll.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/BranchesManPower.aspx?ID=1",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/EmployeesAttendance.aspx?ID=0",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/ListRewardsIncentives.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/ListDiscountsSanctions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/ListLoans.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/ListTraining.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/ListRegularMeetings.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Documents/ListVacations.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Employees/EmployeesList.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Employees/EmployeesMonthlyVariables.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Employees/DailyEmployeesAttendance.aspx?ID=1",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Employees/DailyPayrollPaymentOrder.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/ListPositions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/InsuranceOffices.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/PayrollContracts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/Departments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/PublicHolidays.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/PayrollTerms.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/LoanTypes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/PayrollGroups.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/PayrollConstants.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/WorkTypes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/Degrees.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/Qualifications.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/RecruitmentDocuments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/PersonnelCertificates.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/Nationalities.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/TrainingCenters.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/Courses.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/TrainingCompanies.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/MainData/Trainers.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/EmployeesPerPosition.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/EmployeesWorkingMoreThanPeriod.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/EmployeesIDExpiration.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/EmployeesCertificates.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/EmployeesAvailableDocuments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/EmployeesHiredWithinPeriod.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/EmployeesTerminatedWithinPeriod.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/OrganizationChart.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/EmployeesContractsExpiration.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/EmployeesAge.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/VacationsBalance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/BranchesManPowerVarianceBranches.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PayrollSheet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PaySlip.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PayrollSheetTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/SalaryDetails.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PayrollSheetBank.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PayrollTermReport.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PayrollTotalInsurance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PayrollTotalTaxes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/AdditionalSalary.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/DailyPayrollSheet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/DailyPayrollSheetTotal.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/DailyWorkTypes.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PayrollSheetAnnual.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PayrollSheetAnnualEmployee.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PayrollSheetTotalAnnual.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PayrollSheetTotalAnnualCostCenters.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/PayrollSheetBankAnnual.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Payroll/Reports/DailyWorkersPaySheet.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Documents/AssetsOut.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Documents/AssetsIn.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Documents/AssetsStocktaking.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Documents/AssetsMaintenance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Documents/AssetsDepreciation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Documents/ListAssetsOut.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Documents/ListAssetsIn.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Documents/ListAssetsStocktaking.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Documents/ListAssetsMaintenance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Documents/ListAssetsDepreciation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/MainData/AssetsGroups.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/MainData/FixedAssetsList.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/MainData/ListMaintenanceStandards.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Reports/FixedAssetsList.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Reports/AssetsTransactions.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Reports/AssetCard.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Reports/PersonalCodesAssets.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Reports/AssetsLicenseExpiry.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Reports/AssetsRequiredMaintenance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Reports/AssetsAppliedMaintenance.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Assets/Reports/AssetsOperation.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Documents/BudgetEntries.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Documents/StockBudget.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Documents/ListBudgetEntries.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Documents/ListStockBudgets.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Reports/BudgetVariations.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Reports/MonthlyVariationsPerAccounts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Reports/MonthlyVariationAccounts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Reports/MonthlyVariationAccountsCostCenters.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Reports/MonthlyVariationCostCentersAccounts.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Reports/CostCentersVariations.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Reports/CostCentersAccountsVariations.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Reports/StockBudgetRequestedItems.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Budget/Reports/StockBudgetItemsVSPicked.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/CompanyData.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/Branches.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/ScheduledReports.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/ListArchiving.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/Countries.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/GeographicalDistribution.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Accounting/MainData/AccountsPeriods.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/Currencies.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/DocumentsSerial.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/UnPostDocument.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/DocumentDelete.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Company/PostBulkDocuments.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Security/MainData/Users.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  },
+  {
+    "path": "/Administration/Security/MainData/Levels.aspx",
+    "error": "location is not defined",
+    "ms": 0
+  }
+]

@@ -1,0 +1,1 @@
+frappe.query_reports["Loss Tracking Report"] = { filters: [{fieldname:"season", label:__("Season"), fieldtype:"Link", options:"Agriculture Season"}, {fieldname:"farm_plot", label:__("Farm Plot"), fieldtype:"Link", options:"Farm Plot"}, {fieldname:"from_date", label:__("From Date"), fieldtype:"Date"}, {fieldname:"to_date", label:__("To Date"), fieldtype:"Date"}] };

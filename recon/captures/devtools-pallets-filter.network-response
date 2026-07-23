@@ -1,0 +1,915 @@
+
+<!doctype html>
+<html>
+<head><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, maximum-scale=1" />
+        <link rel="icon" type="image/png" href="/images/favicon-farm.png" />
+    
+    <link rel="stylesheet" href="/css/awesomplete.css?modified=20251028205359" />
+    <link rel="stylesheet" href="/css/font-awesome.min.css?modified=20251028205359"  />
+    <link rel="stylesheet" href="/css/pikaday.css?modified=20251028205359" />
+    <link rel="stylesheet" href="/css/prettyPhoto.css?modified=20251028205359" media="screen"/>
+    <link rel="stylesheet" href="/css/selectize.css?modified=20251028205359" media='screen' />
+    <link rel="stylesheet" href="/css/selectize.default.css?modified=20251028205359" media='screen' />
+    <link rel="stylesheet" href="/css/kit.css?modified=20251028205359" />
+    
+    <link rel="stylesheet" href="/css/arabic.css?modified=20251028205358" />
+    
+
+    <script src="/js/jquery.min.js?modified=20251028205408"></script>
+    <script src="/js/accounting.min.js?modified=20251028205408"></script>
+    <script src="/js/moment.min.js?modified=20251028205408"></script>
+    <script src="/js/jquery.prettyPhoto.js?modified=20251028205408" ></script>
+    <script src="/js/selectize.min.js?modified=20251028205408"></script>
+    <script src="/js/pikaday.js?modified=20251028205408"></script>
+    <script src="/js/vue.min.js?modified=20251028205408"></script>
+    <script src="/js/awesomplete.js?modified=20251028205408"></script>
+    <script src="/js/kit.pagelocks.js?modified=20251028205408"></script>
+
+    
+<title>
+	تكوين باليتات
+</title></head>
+<body>
+    <form method="post" action="./Pallets.aspx?CustomerID=1" onsubmit="javascript:return WebForm_OnSubmit();" onkeypress="javascript:return WebForm_FireDefaultButton(event, 'btnNoAction')" id="form1" enctype="multipart/form-data">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLKj18XOWAGkcZlcyze0kkuGfLk3QsqGBVUYtioks2FWJ8k6l6xQaDmHycGHbY8I9Q2&amp;t=638914472334897068" type="text/javascript"></script>
+
+<script type='text/javascript' language='javascript'> $(document).ready(function() {EnableDisableDocNoValidator('cContent_rfvPalletCode','cContent_txtPalletCode','17|1|1')});</script>
+<script src="/WebResource.axd?d=x2nkrMJGXkMELz33nwnakEzBLvkUXhPD5FTEZoVx-NdibyoAm7t7yz5qwC3RQwvTeF5NBZKPMvPTADg7HQPlp3YbHSFAgL_izeVAePvAzIY1&amp;t=638914472334897068" type="text/javascript"></script>
+<script src="/WebResource.axd?d=JoBkLzP19aTuxbWOhHobYnUE7K-Qavo2wDyAVzGeprFqYI_YLS49sTPJfarRTdEP7XA7a-hss0z1R1svdAG-qQ2&amp;t=638914472334897068" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;WebForm_ReEnableControls();
+return true;
+}
+//]]>
+</script>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="E718709D" />
+	<input type="hidden" name="__SCROLLPOSITIONX" id="__SCROLLPOSITIONX" value="-391" />
+	<input type="hidden" name="__SCROLLPOSITIONY" id="__SCROLLPOSITIONY" value="0" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="ej4XkMOxSjQbRJYShOPkEAC5Mm25FlmjsvfvBzbhqy6bQR2PAdiq1yoy1pY0u+vuAUvm/fRGMv+gYrLT+Rzvqc7Ud1L4Dn/WjbibEMyifBXdDb08q3xLAz8MjoPqHpHe2R5VL6fapqXz3qivF+aSFkqW0nn3CRtngCYdShpPsZciflyYcvMt80GZzwD8969WEf0ZZ2bIHwZZr0DW5KmYuqdF8qst1qP9oe/i6jc2GV5KL4xSFfr+O4GSMtYXtPisCbMg0Ny96LwPsQKqphi+lWpqc5Ez4U7qVXaaJEIzLPtRjJqTk63sQBM3wje5zZsch0OFh0eQ671L/u0J4abH4NmpSKbbeEE0TJoOu0n1MIGfwVEy3S0FEwGCDpeeiTKSlburLujAGOIPnq7JSok2A1nGvFEV1fr/IPNN7nh1M6ZF3tvxUbQo2Pg32WL01ekHNnSQm7aq78tUG0GM8DJ3IEELPzjPC3xeS3R/6lWtLH5+tfkb3vyWo/d7kU2uA8Lc+kiTiqlgDGF7jGfjBzQdD9gYJa//IjcUTJXIjCWyaIYKb2dWWt1ztgeB0wYdXDUyoVnl/YYMhAihXX4TcgL8KOArIQlTjlECB5JeS7KlRjIQZ9xZ3VW77kiS3bh2RDN7FYlXMHlOYU4UDEtak7wd9Z/l1KBzuhkRUBPD4iz5ZovJp4xYpt94zlXsEDdQmT8upWxcq2XcQy5bmqQ+VRpaNyZbVM2reQrNZF7UaeN1t1MgX6s9Dw+IwCpo2s5CzJpRS4sJG3a+rkcPAC4esw5OFdkzarupBz/+wYSZZ9GOAckWiNUR9ovxmODZOtc1i8R32DOmB3zW/+oS1gRA70NOqd2Nxsvz9OXW4De5MveEcR9XKo7ddGsV095smw08BeNxSLjrDVg5uz3bTRUdICmoisAyQICPvQ4ZJbiQm0RY0kVmtiWRLWt2KPqZ/x9xnX7Q4zlJTAmctsV2+8QJd6WXQPgn3UnyaCXAA/EjrmRsYDWDGHQdgMJZXrBd2moX7g6JqXsPdqIwshg+fWRSsSjl3G0iTvqdTPCLX1/4SOrlgLMQE1PQRqlFr1UBi4RDlestP7uXM0BlQDFbTd47qAsrE5nO8omhM+pK8PwrvH3sI0pIMcxlbDue15DScGRUZkK4NDWhrSsVkdJX8ntP86GfX+MLVG4LZapX5rpP6kgHg2tbdIrg5LGXzSU1y2cYR9amSH8/zycSkoapd8wNKj1rJTP/2nAFKtJvbd2ndFYh1lJIg7SrN0YhdUKt1cB5volI22V7o5UIV0Io2SP+I/C0yWMHSRVpfPCY1IR4IeSc1QYeetch6DbhQJiBMEa4+5IAXZB6vuf4neY/4GHouVAG55vCNobSIBMz2xgq/9p60fbEhH6/GqySZ1goF3gabiwOdmlIp/fn3tiKHvR8HUcpyUcahlA4HFqMFbbDh7OUeI0WghN3o0S56jvv/YL2Y6eQOhF1KAuoQ9TFhKn6prTx1aB2tB1sxgB0NANynCzrl6+QVxaT+zAuKZpeoIkgT8IQhvw9pns0aHhCZ4OvtcUpXuE+pKSg9z7sipx0ufsiETlKFP9SPiFQPZBk5S5Nmtps2nGYNcwSUAkjkZ1o1ieRWUrX9q+4EvYDeh7N7cmTOBh2JvgF59nlHsGydj6Kc4wnC6lxR4wEiceWZOsPRaVEUk8AS1bL5oHkUD+aSdytD5tgk+vPhnY5mecBSmE/CpdBz9tZWau6RIPUYjIlkoQSnEn9aRh4Ore4FIWO1VCXygz5i6It16px2o1S2bKmdxoPu13a0Q0NhO/vjpuvH+PnWMbslRuJ76L4A0y4pUoRTNCRg5/WvCWZi9lzCVW1KYLxrURLGUmVpufrej8O0jlQnazKZilTo26Zv9ZIdyDoQDOVGfFgZOXHMvTvWknLyZTuIQ/bLBoWzXVV0/d+hzjMT869Ss+HZXC2xYOWxYhYBbO9zJkRduV/tJrhhH7oSTsnfkyIwSOWIimsskg1pQ/EquYcvhO8nDZIxt6S8suUKawVVc3Rqgp7TdMe6sx9zpeebD73yqBbXhJymaG8LllKpJqdqUhDY2rB2ot2f1Xg6BPZvOLXjdIvNBrzABRA7N3jA/k8fjR++nuUNxf3uxSA2gnGM1kR8UmlV8stJFO2IUcjgVj4gYr4IW2lgZUMSkr4p/93mU5do2mNXUuw1smcuzj7YG7MUEJElcO2LECSAHYJT5lscW2mo3EIeIL1KF8OLZf7VgC3AFw4uYwMg8JXkvwZuWaMZ2JtJxrybsKOwgWwwjRjXqdZoWubMDuNIH/kzfzj8PoAPlJVS7XsXhqFQJLejyQRIuFZCFG2zCCUOaHQ6FwatuILik/hd+NDpETVjX7rCAc5MHZee/udEO2hd94CZhvj1t6fWdY7ISuCsiO+wc3zXotAnht5J73R663xPTMWEJegTBxaGtGwNktkQMKx9EuT8X0o9WSKxGU8IMk2BaBN+Og6RvONTfbqJtqtOygi/R500INHqRqq6Ctcb5Qh+YVaak4hP4LVGnmr85AAPnqOAxIXNHS/4EXKOp5zNMTDAw2+BZ0COZeC6hPuQVlksgwnjKFWcAZTc2CGCujTZF9vXP/Y4afrh/vrZpTidd4f7d5F8ZxWYuhyDT70+ks+5xtvE04KqKL5guM4D4UChC7o+eT+LaOlH8WP7pDyavN8BXKJa0F2ZJqlc7bhlvdxYSUuC5a0NJg+qSpEbNNcdhPsbrUCN/geMUVzcwMH6bPoE0vgK8RNFLCQdRhtLTvKuDUj64lzX8/Wxz1t2lY=" />
+</div>
+    <input type="submit" name="ctl00$btnNoAction" value="" onclick="return false;" id="btnNoAction" style="display:none" />
+    <div id="mainWrapper">
+        <div id="headerContainer">
+            <div id="headerWrapper">
+                <a href="/" class="logo fA">
+                    <img src="/images/logo-farm-a.png" />
+                </a>
+                <div class="fB">
+                    <div class="dropdown">
+                        <a onclick="showDropdown('myDropdown')" class="button dropbtn">
+                            <i class="fa fa-user-circle" aria-hidden="true"></i>
+                            admin
+                            <i class="fa fa-caret-down" aria-hidden="true"></i>
+                        </a>
+                        <div id="myDropdown" class="dropdown-content">
+                            <a id="btnLogout" href="javascript:__doPostBack(&#39;ctl00$btnLogout&#39;,&#39;&#39;)">تسجيل خروج</a>
+                            <a id="btnResetPassword" href="javascript:__doPostBack(&#39;ctl00$btnResetPassword&#39;,&#39;&#39;)">تغيير كلمة المرور</a>
+                            <a id="btnChangeLanguage" class="alignB" href="javascript:__doPostBack(&#39;ctl00$btnChangeLanguage&#39;,&#39;&#39;)">English</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="clr"></div>
+            </div>
+        </div>
+        <div id="navContainer">
+            <div id="navWrapper">
+                <ul id="menu">
+                    <li v-for="m in menu"
+                        v-bind:id = "'menu' + m.id + '_m'"
+                        v-bind:onmouseover = "'showMenu(menu' + m.id + ');'"
+                        v-bind:onclick = "'showMenu(menu' + m.id + ');'"
+                        v-bind:onmouseout = "'hideMenu(menu' + m.id + ');'">
+                        {{ m.name }}
+                    </li>
+                </ul>
+                
+                <div v-for="m in menu"
+                    v-bind:id="'menu' + m.id"
+                    class="childMenu" style="display: none;"
+                    onmouseover="showMenu(this);" onmouseout="hideMenu(this);">
+                    <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                            <td v-for="c in m.columns"
+                                class='menuDropCol'>
+                                <div class="menuDropSup">
+                                    <div v-for="t in c.titles">
+                                        <h2>{{ t.name }}</h2>
+                                        <ul>
+                                            <item v-for="i in t.items" :model="i">
+                                            </item>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div id="mainContainer">
+            <div id="contentWrapper">
+                <div id="divSuccessAlert" class="alertDiv confirm" style="display: none;">
+                    <i class="fa fa-check-circle-o fa-2x"></i>
+                    <span></span>
+                    <a>
+                        <i class="fa fa-times"></i>
+                    </a>
+                </div>
+                <div id="divErrorAlert" class="modal" style="display: none;">
+                    <div class="modal-content alertDiv error" style="min-width: 960px; max-width: 1200px;">
+                        <i class="fa fa-times-circle-o fa-2x"></i>
+                        <span></span>
+                        <a>
+                            <i class="fa fa-times"></i>
+                        </a>
+                    </div>
+                </div>
+                <div id="pageTitle">
+                    <h1>
+                        تكوين باليتات
+                    </h1>
+                    
+                    
+                    
+                    
+                    
+                    <div class="clr">&nbsp;</div>
+                </div>
+                <div id="waitDiv" style="display: none;" class="popupOverlay">
+                    &nbsp;
+                </div>
+                <div id="contentContainer" class="container">
+                
+    
+<div id="btnControlWrapper" class="btnWrapper" onkeydown="if (window.event.keyCode == 13) {
+                event.returnValue = false;
+                event.cancel = true;
+            }" >
+    <div class="toolbarContainer">
+        <div class="fB">
+            
+            
+            
+            
+            
+        </div>
+        <div class="fA">
+            <a class="button" href="#"
+                id="btnArchive"
+                onclick="kit.archive.showArchive();">
+                <i class="fa fa-paperclip"></i>
+                المرفقات
+            </a>
+            
+            
+            
+        </div>
+        <div class="btnHolder">
+            <a onclick="showWaitDiv(this);" id="cContent_DocumentsToolbar1_btnSave" class="button" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$cContent$DocumentsToolbar1$btnSave&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))"><i class="fa fa-floppy-o" aria-hidden="true"></i> حفظ</a>
+            <a id="cContent_DocumentsToolbar1_btnNew" class="button" href="javascript:__doPostBack(&#39;ctl00$cContent$DocumentsToolbar1$btnNew&#39;,&#39;&#39;)"><i class="fa fa-pencil" aria-hidden="true"></i> جديد</a>
+            
+            
+            <a onclick="if (!this.attributes[&#39;disabled&#39;]) { return confirm(&#39;تأكيد الحذف؟&#39;); } else {return false;};" id="cContent_DocumentsToolbar1_btnDelete" class="button" href="javascript:__doPostBack(&#39;ctl00$cContent$DocumentsToolbar1$btnDelete&#39;,&#39;&#39;)"><i class="fa fa-trash" aria-hidden="true"></i> حذف</a>
+        </div>
+    </div>
+</div>
+<div id="divExcel" class="modal" style="display: none;">
+    <div class="modal-content" style="width:40%">
+        <div class="row">
+            <div class="eleven columns">
+                <h2 class="fA">
+                    إضافة سطور الجدول من الاكسيل
+                </h2>
+            </div>
+            <div class="one column">
+                <a href="#" onclick="kit.excel.closeExcel();">
+                    <i class="fa fa-times"></i>
+                </a>
+            </div>
+        </div>
+        <div class="row">
+            <div class="twelve columns">
+                <hr />
+            </div>
+        </div>
+        <div class="row">
+            <div class="twelve columns">
+                <a id="cContent_DocumentsToolbar1_hlExcelTemplate">
+                    <i class="fa fa-download" aria-hidden="true"></i>
+                    تحميل نموذج الاكسيل</a>
+                
+            </div>
+        </div>
+        <div class="row">
+            <div class="twelve columns">
+                <hr />
+            </div>
+        </div>
+        <div class="row">
+            <div class="nine columns">
+                <input type="file" name="ctl00$cContent$DocumentsToolbar1$fuExcel" id="cContent_DocumentsToolbar1_fuExcel" accept="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" style="width:100%;" />
+            </div>
+            <div class="three columns">
+                <input type="submit" name="ctl00$cContent$DocumentsToolbar1$btnAddExcel" value="إضافة البيانات" id="cContent_DocumentsToolbar1_btnAddExcel" style="width:88%;" />
+            </div>
+        </div>
+        <input id="cContent_DocumentsToolbar1_chkClearExisting" type="checkbox" name="ctl00$cContent$DocumentsToolbar1$chkClearExisting" /><label for="cContent_DocumentsToolbar1_chkClearExisting">حذف السطور المسجلة</label>
+    </div>
+</div>
+<script>
+    function showWaitDiv(caller) {
+        if (caller.attributes["disabled"]) {
+            return;
+        }
+
+        Page_ClientValidate();
+        if (Page_IsValid == true) {
+            waitDiv.style.display = 'block';
+            document.onkeypress = stopRKey;
+        }
+    }
+
+    function stopRKey(evt) {
+        var evt = (evt) ? evt : ((event) ? event : null);
+        var node = (evt.target) ? evt.target : ((evt.srcElement) ? evt.srcElement : null);
+        if ((evt.keyCode == 13)) { return false; }
+    }
+</script>
+
+    
+
+<div id="divArchive" class="modal" style="display: none;">
+    <div class="modal-content" style="width:40%">
+        <div class="row">
+            <div class="eleven columns">
+                <h2 class="fA">
+                    المرفقات
+                </h2>
+            </div>
+            <div class="one column">
+                <a href="#" onclick="kit.archive.closeArchive();">
+                    <i class="fa fa-times"></i>
+                </a>
+            </div>
+        </div>
+        <div class="row">
+            <div class="twelve columns">
+                <hr />
+            </div>
+        </div>
+        <div class="row">
+            <div class="twelve columns" style="min-height: 300px; overflow-y:scroll;">
+                <ul>
+                    
+                </ul>
+            </div>
+        </div>
+        <div class="row">
+            <div class="twelve columns">
+                <hr />
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="nine columns">
+                <input type="file" multiple="multiple" name="ctl00$cContent$Archive1$FileUpload1" id="cContent_Archive1_FileUpload1" style="width:100%;" />
+            </div>
+            <div class="three columns">
+                <a id="cContent_Archive1_btnAddFiles" class="button" href="javascript:__doPostBack(&#39;ctl00$cContent$Archive1$btnAddFiles&#39;,&#39;&#39;)" style="display:inline-block;width:88%;"><i class="fa fa-plus" aria-hidden="true"></i> إضافة الملفات</a>
+            </div>
+        </div>
+        
+    </div>
+</div>
+    <table width="100%">
+        <tr valign="top">
+            
+            <td>
+                <table width="100%" cellpadding="5" cellspacing="0" class="style1">
+                    <tr>
+                        <td>
+                            <span id="cContent_lblBranch">الفرع</span>
+                        </td>
+                        <td>
+                            <select name="ctl00$cContent$drpBranch" onchange="EnableDisableDocNoValidator(&#39;cContent_rfvPalletCode&#39;,&#39;cContent_txtPalletCode&#39;,this.value);setTimeout(&#39;__doPostBack(\&#39;ctl00$cContent$drpBranch\&#39;,\&#39;\&#39;)&#39;, 0)" id="cContent_drpBranch">
+	<option selected="selected" value="17|1|1">فرع نورسوناك </option>
+	<option value="18|1|1">فرع النوبارية </option>
+	<option value="19|1|1">مزرعة وادى النطرون 1</option>
+	<option value="20|1|1">مزرعة وادى النطرون 2</option>
+
+</select>
+                        </td>
+                        <td colspan="2">
+                            
+                             
+                        </td>
+                    </tr>
+                    <tr class="gridAltRow">
+                        <td>
+                            <span id="cContent_lblPalletCode">رقم الباليتة</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtPalletCode" type="text" id="cContent_txtPalletCode" />
+                            <span id="cContent_rfvPalletCode" class="invalid" style="display:none;">*</span>
+                        </td>
+                        <td>
+                            <span id="cContent_lblhOrderNo">Order Number</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtOrderNo" type="text" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$cContent$txtOrderNo\&#39;,\&#39;\&#39;)&#39;, 0)" onkeypress="if (WebForm_TextBoxKeyHandler(event) == false) return false;" id="cContent_txtOrderNo" onfocus="this.select();" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <span id="cContent_lblPalletBaseNo">رقم الباليتة الخشب</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtPalletBaseNo" type="text" id="cContent_txtPalletBaseNo" />
+                        </td>
+                        <td>
+                            <span id="cContent_lblFinalOrderNo">Final Order No</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtFinalOrderNo" type="text" id="cContent_txtFinalOrderNo" />
+                        </td>
+                    </tr>
+                    <tr class="gridAltRow">
+                        <td>
+                            <span id="cContent_lblDate">التاريخ</span>
+                        </td>
+                        <td>
+                            <label for="cContent_HijriGregCalendar1_txtDate" id="cContent_HijriGregCalendar1_lblDate"> </label>
+<input name="ctl00$cContent$HijriGregCalendar1$txtDate" type="text" value="07/06/2026" id="cContent_HijriGregCalendar1_txtDate" autocomplete="off" onblur="formatDate(this);" style="width:136px;" />
+        <input name="ctl00$cContent$HijriGregCalendar1$txtTime" type="time" value="20:17" id="cContent_HijriGregCalendar1_txtTime" style="width:110px;Display:;" />
+        <span id="cContent_HijriGregCalendar1_rfvDate" class="invalid" style="display:none;">*</span>
+        <span id="cContent_HijriGregCalendar1_rfvTime" class="invalid" style="display:none;">*</span>
+        <span id="cContent_HijriGregCalendar1_cvDateRange" class="invalid" MinDate="11/09/2023" MaxDate="07/06/2027" style="display:none;">التاريخ يتجاوز الفترة المسموح للمستخدم بإدخالها وهى ما بين 2023/09/11 و 2027/06/07</span>    
+
+                        </td>
+                        <td>
+                            <span id="cContent_lblPackhouse">محطة التعبئة</span>
+                        </td>
+                        <td>
+                            <select name="ctl00$cContent$drpPackhouse" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$cContent$drpPackhouse\&#39;,\&#39;\&#39;)&#39;, 0)" id="cContent_drpPackhouse">
+	<option selected="selected" value=""></option>
+
+</select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <span id="cContent_lblPalletType">نوع الباليتة</span>
+                        </td>
+                        <td>
+                            <select name="ctl00$cContent$drpPalletsTypes" id="cContent_drpPalletsTypes">
+	<option selected="selected" value="1">باليته تصدير بحري</option>
+
+</select>
+                        </td>
+                        <td>
+                            <span id="cContent_lblProductionLine">خط الإنتاج</span>
+                        </td>
+                        <td>    
+                            <select name="ctl00$cContent$drpProductionLine" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$cContent$drpProductionLine\&#39;,\&#39;\&#39;)&#39;, 0)" id="cContent_drpProductionLine">
+	<option selected="selected" value=""></option>
+	<option value="2">خط 1</option>
+	<option value="3">خط 2</option>
+	<option value="4">خط 3</option>
+
+</select>
+                        </td>
+                    </tr>
+                    <tr class="gridAltRow">
+                        <td>
+                            <span id="cContent_lblhCustomer">العميل</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtCustomerID" type="text" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$cContent$txtCustomerID\&#39;,\&#39;\&#39;)&#39;, 0)" onkeypress="if (WebForm_TextBoxKeyHandler(event) == false) return false;" id="cContent_txtCustomerID" onfocus="this.select();" AutoCompleteSource="Lookup" AutoCompleteTable="Customers" style="width:60px;" />
+                            <span id="cContent_lblCustomer"></span>
+                            <span id="cContent_reqCustomers" class="invalid" style="display:none;">*</span>
+                        </td>
+                        <td>
+                            <span id="cContent_lblSupermarket">السوبرماركت</span>
+                        </td>
+                        <td>
+                            <select name="ctl00$cContent$drpSupermarket" id="cContent_drpSupermarket">
+	<option selected="selected" value="0"></option>
+
+</select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <span id="cContent_lblItemFilter">الصنف - العبوة - الحجم</span>
+                        </td>
+                        <td colspan="3">
+                            <select name="ctl00$cContent$drpVariety" id="cContent_drpVariety" style="width:150px;">
+	<option selected="selected" value=""></option>
+	<option value="1">سبيريور</option>
+	<option value="2">فليم</option>
+
+</select>&nbsp;
+                            <select name="ctl00$cContent$drpCarton" id="cContent_drpCarton" DataTextField1="Name" style="width:150px;">
+	<option selected="selected" value=""></option>
+	<option value="1">5 كيلو</option>
+
+</select>&nbsp;
+                            <select name="ctl00$cContent$drpSize" id="cContent_drpSize" DataTextField1="Name" style="width:100px;">
+	<option selected="selected" value=""></option>
+	<option value="1">36</option>
+	<option value="2">42</option>
+	<option value="3">48</option>
+
+</select>&nbsp;
+                            <input type="submit" name="ctl00$cContent$btnFilter" value="Filter" id="cContent_btnFilter" class="button" />
+                        </td>
+                    </tr>
+                    <tr class="gridAltRow">
+                        <td>
+                            <span id="cContent_lblhProductionItem">المنتج</span>
+                        </td>
+                        <td class="lookup">
+                            <select name="ctl00$cContent$drpProductionItem" id="cContent_drpProductionItem">
+	<option selected="selected" value=""></option>
+	<option value="60101001">Sugraone 5kg</option>
+	<option value="60101002">عنب سبريور محلى</option>
+
+</select>
+                            <span id="cContent_reqProductionItem" class="invalid" style="display:none;">*</span>
+                        </td>
+                        <td>
+                            <span id="cContent_lblSize">الحجم</span>
+                        </td>
+                        <td>
+                            <select name="ctl00$cContent$drpBerrySize" id="cContent_drpBerrySize">
+	<option selected="selected" value="0"></option>
+	<option value="1">36</option>
+	<option value="2">42</option>
+	<option value="3">48</option>
+
+</select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <span id="cContent_lblLocation">المكان بالمخزن</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtLocation" type="text" id="cContent_txtLocation" />
+                        </td>
+                        <td>
+                            <span id="cContent_lblClass">الدرجة</span>
+                        </td>
+                        <td>
+                            <select name="ctl00$cContent$drpClass" id="cContent_drpClass">
+	<option selected="selected" value="0"></option>
+	<option value="1">أولى</option>
+	<option value="2">ثانية</option>
+	<option value="3">ثالثة</option>
+	<option value="4">أخرى</option>
+
+</select>
+                        </td>
+                    </tr>
+                    <tr class="gridAltRow">
+                        <td>
+                            <span id="cContent_lblBlock">الحوشة / المورد</span>
+                        </td>
+                        <td class="lookup">
+                            <select name="ctl00$cContent$drpBlock" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$cContent$drpBlock\&#39;,\&#39;\&#39;)&#39;, 0)" id="cContent_drpBlock">
+	<option value=""></option>
+	<option value="1">مزرعة  1</option>
+	<option value="101">ق1</option>
+	<option selected="selected" value="10101">حوشه 1سبريور</option>
+	<option value="10102">حوشه 2 سبريور</option>
+	<option value="102">ق2</option>
+	<option value="10201">حوشه 3 فليم</option>
+	<option value="10202">حوشه 4 فليم</option>
+	<option value="103">ق3</option>
+	<option value="10301">حوشه 5 برايم</option>
+	<option value="10302">حوشه 6 برايم</option>
+	<option value="104">ق4</option>
+	<option value="10401">حوشه 7 كريمسون</option>
+	<option value="2">مزرعة 2</option>
+	<option value="201">ق1</option>
+	<option value="20101">حوشه 1 ستارلايت</option>
+	<option value="20102">حوشه 2 ستارلايت</option>
+	<option value="20103">حوشه 3 ستارلايت</option>
+	<option value="20104">حوشه 4 ستارلايت</option>
+	<option value="202">ق2</option>
+	<option value="20201">محبس 1 اطلس</option>
+	<option value="20202">محبس 2 اطلس</option>
+	<option value="20203">محبس 3 كاليفورنيا</option>
+	<option value="20204">محبس 4 كاليفورنيا</option>
+	<option value="20205">محبس 5 كايفورنيا</option>
+	<option value="20206">محبس 6 كاليفورنيا</option>
+	<option value="203">ق3</option>
+	<option value="20301">حوشه 1 توم</option>
+	<option value="3">مزرعة 3</option>
+	<option value="301">ق1</option>
+	<option value="30101">حوشه 1 شوجر</option>
+	<option value="30102">حوشه 2 مانش</option>
+	<option value="30103">حوشه 3 مانش</option>
+	<option value="30104">حوشه 4 شوجر</option>
+	<option value="30105">حوشه 5 مانش</option>
+	<option value="30106">حوشه 6 شوجر</option>
+	<option value="4">مزرعة 4</option>
+	<option value="40101">حوشه 1 ستارلايت</option>
+	<option value="40102">حوشه 2 ستارلايت</option>
+	<option value="40103">حوشه 3 ستارلايت</option>
+	<option value="40104">حوشه 4 ستارلايت</option>
+	<option value="40105">حوشه 5 ستارلايت</option>
+	<option value="40106">حوشه 6 ستارلايت</option>
+	<option value="40107">حوشه 7 ستارلايت</option>
+	<option value="40108">حوشه 8 ستارلايت</option>
+	<option value="40109">حوشه 9 ستارلايت</option>
+	<option value="40110">حوشه 10 ستارلايت</option>
+	<option value="5">النيل الدولية</option>
+	<option value="501">أبوظبي</option>
+	<option value="502">سامح طنطاوي</option>
+	<option value="503">حوشة 1 برايم</option>
+	<option value="504">حوشة 1 فليم</option>
+	<option value="505">حوشة 5 فليم</option>
+	<option value="508">حوشة 6 سبريور</option>
+
+</select>
+                        </td>
+                        <td>
+                            <span id="cContent_llbCartonBrand">العلامة التجارية</span>
+                        </td>
+                        <td>
+                            <select name="ctl00$cContent$drpCartonBrand" id="cContent_drpCartonBrand">
+	<option selected="selected" value=""></option>
+
+</select>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>
+                            <span id="cContent_lblActualWeight">الوزن الفعلى</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtActualWeight" type="text" value="0.00" id="cContent_txtActualWeight" onblur="formatTextBoxValue(this);" onfocus="this.select();" style="width:100px;" />
+                        </td>
+                        <td>
+                            <span id="cContent_lblPalletEndDate">Pallet End Date / Time</span>
+                        </td>
+                        <td>
+                            <label for="cContent_dtpPalletEndDate_txtDate" id="cContent_dtpPalletEndDate_lblDate">التاريخ</label>
+<input name="ctl00$cContent$dtpPalletEndDate$txtDate" type="text" id="cContent_dtpPalletEndDate_txtDate" autocomplete="off" onblur="formatDate(this);" style="width:136px;" />
+        <input name="ctl00$cContent$dtpPalletEndDate$txtTime" type="time" id="cContent_dtpPalletEndDate_txtTime" style="width:110px;Display:;" />
+        <span id="cContent_dtpPalletEndDate_rfvDate" class="invalid" style="display:none;">*</span>
+        <span id="cContent_dtpPalletEndDate_rfvTime" class="invalid" style="display:none;">*</span>
+        <span id="cContent_dtpPalletEndDate_cvDateRange" class="invalid" MinDate="11/09/2023" MaxDate="07/06/2027" style="display:none;">التاريخ يتجاوز الفترة المسموح للمستخدم بإدخالها وهى ما بين 2023/09/11 و 2027/06/07</span>    
+
+                        </td>
+                    </tr>
+                    <tr class="gridAltRow">
+                        <td>
+                            <span id="cContent_lblNetWeight">الوزن الصافى</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtNetWeight" type="text" readonly="readonly" id="cContent_txtNetWeight" style="width:100px;" />
+                        </td>
+                        <td>
+                            <span id="cContent_lblWeightVariance">فرق الوزن</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtWeightVariance" type="text" readonly="readonly" id="cContent_txtWeightVariance" style="width:100px;" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                           <span id="cContent_lblFridge">الثلاجة</span>
+                        </td>
+                        <td>
+                           <span id="cContent_lblFrigdeName"></span>
+                            <select name="ctl00$cContent$drpFridge" id="cContent_drpFridge">
+	<option selected="selected" value=""></option>
+
+</select>
+                        </td>
+                        <td>
+                            <span id="cContent_lblSupervisor">المشرف</span>
+                        </td>
+                        <td>
+                            <select name="ctl00$cContent$drpSupervisor" id="cContent_drpSupervisor">
+	<option selected="selected" value=""></option>
+
+</select>
+                        </td>
+                    </tr>
+                    
+                    <tr>
+                        <td>
+                            <span id="cContent_lblCustomerLotNo">Customer Lot No</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtCustomerLotNo" type="text" id="cContent_txtCustomerLotNo" />
+                        </td>
+                        <td>
+                            <span id="cContent_lblStickers">Stickers</span>
+                        </td>
+                        <td>
+                            <div class="one rows">
+                                <input id="cContent_chkCartonSticker" type="checkbox" name="ctl00$cContent$chkCartonSticker" /><label for="cContent_chkCartonSticker">Carton</label>
+                            </div>
+                            <div class="one rows">
+                                <input id="cContent_chkPunnetSticker" type="checkbox" name="ctl00$cContent$chkPunnetSticker" /><label for="cContent_chkPunnetSticker">Punnet</label>
+                             </div>
+                            <div class="one rows">
+                                <input id="cContent_chkNoLabel" type="checkbox" name="ctl00$cContent$chkNoLabel" /><label for="cContent_chkNoLabel">No Label</label>
+                             </div>
+                        </td>
+                    </tr>
+                    <tr class="gridAltRow">
+                        <td>
+                            <span id="cContent_lblComments">مواصفات خاصة</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtComments" type="text" id="cContent_txtComments" />
+                        </td>
+                        <td>
+                            <span id="cContent_lblSourcePallet">البالتة الأصلية</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtSourcePallet" type="text" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$cContent$txtSourcePallet\&#39;,\&#39;\&#39;)&#39;, 0)" onkeypress="if (WebForm_TextBoxKeyHandler(event) == false) return false;" id="cContent_txtSourcePallet" />
+                        </td>
+                     </tr>
+                    <tr>
+                        <td>
+                            <span id="cContent_lblPunetLabel">استيكر البانت</span>
+                        </td>
+                        <td class="lookup">
+                            <select name="ctl00$cContent$drpPunetLabel" id="cContent_drpPunetLabel">
+	<option selected="selected" value=""></option>
+
+</select>
+                        </td>
+                    </tr>
+                </table>
+                <hr />
+                <div id="cContent_dvProductionOrders">
+                <fieldset>
+                    <legend>
+                        <span id="cContent_lblAvailableQty">الكميات المتاحة</span>
+                    </legend>
+                    <input id="cContent_chkBlockFilter" type="checkbox" name="ctl00$cContent$chkBlockFilter" onclick="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$cContent$chkBlockFilter\&#39;,\&#39;\&#39;)&#39;, 0)" /><label for="cContent_chkBlockFilter">تشغيلات الحوشة فقط</label>
+                    <div>
+
+</div>
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        <span id="cContent_palletQty">كميات الباليتة</span>
+                    </legend>
+                    <div>
+
+</div>
+                </fieldset>
+                <table cellpadding="5" cellspacing="5">
+                    <tr>
+                        <td>
+                            <span id="cContent_lblContentsCount">عدد الكراتين</span>
+                        </td>
+                        <td>        
+                            <input name="ctl00$cContent$txtContentsCount" type="text" value="0" id="cContent_txtContentsCount" ReadOnly="true" style="width:80px;" />
+                        </td>
+                        <td>
+                            <span id="cContent_lblFlatCartons">الكراتين الفلات</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtFlatCartons" type="text" readonly="readonly" id="cContent_txtFlatCartons" style="width:80px;" />
+                        </td>
+                        <td>
+                            <span id="cContent_lblDoubleCartons">الكراتين الدبل</span>
+                        </td>
+                        <td>
+                            <input name="ctl00$cContent$txtDoubleCartons" type="text" readonly="readonly" id="cContent_txtDoubleCartons" style="width:80px;" />
+                        </td>
+                    </tr>
+                </table>
+                </div>
+                <div id="cContent_dvTransfers">
+                    <h2>
+                        <span id="cContent_lblTransfers">تكملة الباليتات</span>
+                    </h2>
+                    <div>
+
+</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <input type="submit" name="ctl00$cContent$btnPopupResult" value="" id="cContent_btnPopupResult" style="display: none;" />
+
+                </div>
+                <div class="clr">&nbsp;</div>
+            </div>
+            <div class="clr">
+                &nbsp;</div>
+        </div>
+        <div id="footerWrapper">
+            <div id="footerContainer">
+                <span>&copy; 2025 <a target="_blank" href="http://www.itplanet.com.eg">IT Planet</a></span>
+            </div>
+        </div>
+    </div>
+    
+<script type="text/javascript">
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("cContent_rfvPalletCode"), document.getElementById("cContent_HijriGregCalendar1_rfvDate"), document.getElementById("cContent_HijriGregCalendar1_rfvTime"), document.getElementById("cContent_HijriGregCalendar1_cvDateRange"), document.getElementById("cContent_reqCustomers"), document.getElementById("cContent_reqProductionItem"), document.getElementById("cContent_dtpPalletEndDate_rfvDate"), document.getElementById("cContent_dtpPalletEndDate_rfvTime"), document.getElementById("cContent_dtpPalletEndDate_cvDateRange"));
+var __enabledControlArray =  new Array('cContent_DocumentsToolbar1_chkClearExisting', 'cContent_txtPalletCode', 'cContent_txtPalletBaseNo', 'cContent_txtFinalOrderNo', 'cContent_HijriGregCalendar1_txtTime', 'cContent_drpPalletsTypes', 'cContent_drpSupermarket', 'cContent_drpVariety', 'cContent_drpCarton', 'cContent_drpSize', 'cContent_drpBerrySize', 'cContent_txtLocation', 'cContent_drpClass', 'cContent_drpCartonBrand', 'cContent_txtActualWeight', 'cContent_dtpPalletEndDate_txtTime', 'cContent_drpFridge', 'cContent_drpSupervisor', 'cContent_txtCustomerLotNo', 'cContent_chkCartonSticker', 'cContent_chkPunnetSticker', 'cContent_chkNoLabel', 'cContent_txtComments', 'cContent_drpPunetLabel', 'cContent_txtContentsCount');
+//]]>
+</script>
+
+<script type="text/javascript">
+//<![CDATA[
+var cContent_rfvPalletCode = document.all ? document.all["cContent_rfvPalletCode"] : document.getElementById("cContent_rfvPalletCode");
+cContent_rfvPalletCode.controltovalidate = "cContent_txtPalletCode";
+cContent_rfvPalletCode.focusOnError = "t";
+cContent_rfvPalletCode.errormessage = "*";
+cContent_rfvPalletCode.display = "Dynamic";
+cContent_rfvPalletCode.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+cContent_rfvPalletCode.initialvalue = "";
+var cContent_HijriGregCalendar1_rfvDate = document.all ? document.all["cContent_HijriGregCalendar1_rfvDate"] : document.getElementById("cContent_HijriGregCalendar1_rfvDate");
+cContent_HijriGregCalendar1_rfvDate.controltovalidate = "cContent_HijriGregCalendar1_txtDate";
+cContent_HijriGregCalendar1_rfvDate.focusOnError = "t";
+cContent_HijriGregCalendar1_rfvDate.errormessage = "*";
+cContent_HijriGregCalendar1_rfvDate.display = "Dynamic";
+cContent_HijriGregCalendar1_rfvDate.enabled = "False";
+cContent_HijriGregCalendar1_rfvDate.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+cContent_HijriGregCalendar1_rfvDate.initialvalue = "";
+var cContent_HijriGregCalendar1_rfvTime = document.all ? document.all["cContent_HijriGregCalendar1_rfvTime"] : document.getElementById("cContent_HijriGregCalendar1_rfvTime");
+cContent_HijriGregCalendar1_rfvTime.controltovalidate = "cContent_HijriGregCalendar1_txtTime";
+cContent_HijriGregCalendar1_rfvTime.focusOnError = "t";
+cContent_HijriGregCalendar1_rfvTime.errormessage = "*";
+cContent_HijriGregCalendar1_rfvTime.display = "Dynamic";
+cContent_HijriGregCalendar1_rfvTime.enabled = "False";
+cContent_HijriGregCalendar1_rfvTime.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+cContent_HijriGregCalendar1_rfvTime.initialvalue = "";
+var cContent_HijriGregCalendar1_cvDateRange = document.all ? document.all["cContent_HijriGregCalendar1_cvDateRange"] : document.getElementById("cContent_HijriGregCalendar1_cvDateRange");
+cContent_HijriGregCalendar1_cvDateRange.controltovalidate = "cContent_HijriGregCalendar1_txtDate";
+cContent_HijriGregCalendar1_cvDateRange.display = "Dynamic";
+cContent_HijriGregCalendar1_cvDateRange.evaluationfunction = "CustomValidatorEvaluateIsValid";
+cContent_HijriGregCalendar1_cvDateRange.clientvalidationfunction = "validateDateRange";
+var cContent_reqCustomers = document.all ? document.all["cContent_reqCustomers"] : document.getElementById("cContent_reqCustomers");
+cContent_reqCustomers.controltovalidate = "cContent_txtCustomerID";
+cContent_reqCustomers.errormessage = "*";
+cContent_reqCustomers.display = "Dynamic";
+cContent_reqCustomers.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+cContent_reqCustomers.initialvalue = "";
+var cContent_reqProductionItem = document.all ? document.all["cContent_reqProductionItem"] : document.getElementById("cContent_reqProductionItem");
+cContent_reqProductionItem.controltovalidate = "cContent_drpProductionItem";
+cContent_reqProductionItem.errormessage = "*";
+cContent_reqProductionItem.display = "Dynamic";
+cContent_reqProductionItem.enabled = "False";
+cContent_reqProductionItem.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+cContent_reqProductionItem.initialvalue = "";
+var cContent_dtpPalletEndDate_rfvDate = document.all ? document.all["cContent_dtpPalletEndDate_rfvDate"] : document.getElementById("cContent_dtpPalletEndDate_rfvDate");
+cContent_dtpPalletEndDate_rfvDate.controltovalidate = "cContent_dtpPalletEndDate_txtDate";
+cContent_dtpPalletEndDate_rfvDate.focusOnError = "t";
+cContent_dtpPalletEndDate_rfvDate.errormessage = "*";
+cContent_dtpPalletEndDate_rfvDate.display = "Dynamic";
+cContent_dtpPalletEndDate_rfvDate.enabled = "False";
+cContent_dtpPalletEndDate_rfvDate.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+cContent_dtpPalletEndDate_rfvDate.initialvalue = "";
+var cContent_dtpPalletEndDate_rfvTime = document.all ? document.all["cContent_dtpPalletEndDate_rfvTime"] : document.getElementById("cContent_dtpPalletEndDate_rfvTime");
+cContent_dtpPalletEndDate_rfvTime.controltovalidate = "cContent_dtpPalletEndDate_txtTime";
+cContent_dtpPalletEndDate_rfvTime.focusOnError = "t";
+cContent_dtpPalletEndDate_rfvTime.errormessage = "*";
+cContent_dtpPalletEndDate_rfvTime.display = "Dynamic";
+cContent_dtpPalletEndDate_rfvTime.enabled = "False";
+cContent_dtpPalletEndDate_rfvTime.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+cContent_dtpPalletEndDate_rfvTime.initialvalue = "";
+var cContent_dtpPalletEndDate_cvDateRange = document.all ? document.all["cContent_dtpPalletEndDate_cvDateRange"] : document.getElementById("cContent_dtpPalletEndDate_cvDateRange");
+cContent_dtpPalletEndDate_cvDateRange.controltovalidate = "cContent_dtpPalletEndDate_txtDate";
+cContent_dtpPalletEndDate_cvDateRange.display = "Dynamic";
+cContent_dtpPalletEndDate_cvDateRange.enabled = "False";
+cContent_dtpPalletEndDate_cvDateRange.evaluationfunction = "CustomValidatorEvaluateIsValid";
+cContent_dtpPalletEndDate_cvDateRange.clientvalidationfunction = "validateDateRange";
+//]]>
+</script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        
+theForm.oldSubmit = theForm.submit;
+theForm.submit = WebForm_SaveScrollPositionSubmit;
+
+theForm.oldOnSubmit = theForm.onsubmit;
+theForm.onsubmit = WebForm_SaveScrollPositionOnSubmit;
+
+theForm.oldOnLoad = window.onload;
+window.onload = WebForm_RestoreScrollPosition;
+WebForm_AutoFocus('btnNoAction');//]]>
+</script>
+</form>
+    <script src="/js/kit.js?modified=20251028205408"></script>
+    <script>
+        kit.userID = 1;
+        kit.language = 0;
+        kit.showCost = true;
+        kit.showLaborCost = true;
+        kit.showSalesPrice = true;
+        kit.backupAPI = 'http://localhost:11389';
+        kit.salesDecimals = 2;
+        kit.taxPerUnit = false;
+        kit.allowUnbalancedEntry = false;
+        kit.hasSectors = false;
+        kit.hasJobOrders = false;
+        kit.hasAssets = false;
+        kit.serialStyle = "";
+        kit.storeRequired = false;
+        kit.defaultPurchaseAccount = "";
+    </script>
+    <script src="/js/kit.autocomplete.js?modified=20251028205408"></script>
+    <script src="/js/treeview.js?modified=20251028205408"></script>
+    <script type="text/x-template" id="item-template">
+      <li>
+        <div
+          :class="{menuFolder: isFolder}"
+          @click="toggle">
+          <span v-if="isFolder">[{{open ? '-' : '+'}}]</span>
+          {{ isFolder ? (model.title.length > 0 ? model.title : model.name) : "" }}
+          <a v-if="!isFolder" v-bind:href="model.path">
+              {{model.name}}
+          </a>
+        </div>
+        <ul v-show="open" v-if="isFolder">
+          <li>
+              <a v-bind:href="model.path">
+                  {{ model.name }}
+              </a>
+          </li>
+          <item
+            class="item"
+            v-for="model in model.children"
+            :model="model">
+          </item>
+        </ul>
+      </li>
+    </script>
+    <script src="/js/kit.navigation.js?modified=20251028205408"></script>
+
+    <script>
+
+        function SelectPopupClosed() {
+            document.getElementById('cContent_btnPopupResult').click();
+        }
+
+        function CalcTotal() {
+            calcGridViewTotal('cContent_grdPalletContents', 7, 'cContent_txtContentsCount');
+            formatTextBoxValueInt(document.getElementById('cContent_txtContentsCount'));
+        }
+
+        CalcTotal();
+    </script>
+
+</body>
+</html>

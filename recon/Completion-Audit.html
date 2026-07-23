@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FarmKit Recon Completion Audit</title>
+  <style>
+    body{margin:0;background:#f6f7f4;color:#172019;font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+    header{padding:30px 38px;background:#fff;border-bottom:1px solid #d9dfd5}
+    main{padding:24px 38px;max-width:1300px;margin:auto}h1{margin:0 0 8px;font-size:32px}p{color:#667066}
+    .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}.card{background:#fff;border:1px solid #d9dfd5;border-radius:8px;padding:16px;box-shadow:0 10px 28px rgba(25,35,25,.07)}
+    .stat{font-size:26px;font-weight:750;color:#2f7d44}.label{color:#667066}table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d9dfd5;margin-bottom:20px}
+    th,td{border-bottom:1px solid #e2e7de;padding:10px;text-align:right;vertical-align:top;font-size:13px}th{background:#e8ede5}.ok{color:#2f7d44}.bad{color:#a33a2b}
+    code{direction:ltr;unicode-bidi:isolate;background:#eef1ec;border:1px solid #d9dfd5;border-radius:5px;padding:1px 5px}@media(max-width:900px){.grid{grid-template-columns:1fr}main,header{padding:20px}}
+  </style>
+</head>
+<body>
+  <header><h1>FarmKit Recon Completion Audit</h1><p>تدقيق ضد هدف الدوسيه: screenshots, inventory, backend/API, inferred logic, risks, rebuild plan.</p></header>
+  <main>
+    <section class="grid">
+      <div class="card"><div class="stat">11</div><div class="label">modules</div></div><div class="card"><div class="stat">643</div><div class="label">menuItems</div></div><div class="card"><div class="stat">641</div><div class="label">pages</div></div><div class="card"><div class="stat">639</div><div class="label">page200</div></div><div class="card"><div class="stat">2</div><div class="label">page500</div></div><div class="card"><div class="stat">6757</div><div class="label">controls</div></div><div class="card"><div class="stat">4432</div><div class="label">possibleWrites</div></div><div class="card"><div class="stat">10729</div><div class="label">fields</div></div><div class="card"><div class="stat">1279</div><div class="label">selects</div></div><div class="card"><div class="stat">2</div><div class="label">workflowTraces</div></div><div class="card"><div class="stat">42</div><div class="label">safeE2ETraces</div></div><div class="card"><div class="stat">90</div><div class="label">screenshots</div></div>
+    </section>
+    <h2>Requirement Audit</h2>
+    <table><thead><tr><th>Status</th><th>Requirement</th><th>Evidence</th></tr></thead><tbody>
+      <tr><td class="ok">OK</td><td>screenshots</td><td>90 screenshots found</td></tr><tr><td class="ok">OK</td><td>menu/page inventory</td><td>11 modules, 643 menu items, 641 pages</td></tr><tr><td class="ok">OK</td><td>backend/API observations</td><td>2 DevTools workflow traces plus backend section</td></tr><tr><td class="ok">OK</td><td>inferred business logic</td><td>10729 fields, 6757 controls, 11 module workflow matrix rows</td></tr><tr><td class="ok">OK</td><td>risks</td><td>DB impact section and 4432 possible write controls flagged</td></tr><tr><td class="ok">OK</td><td>rebuild-ready plan</td><td>Roadmap and plan sections exist</td></tr><tr><td class="ok">OK</td><td>RAM-safe resumability</td><td>states.yaml exists</td></tr><tr><td class="ok">OK</td><td>safe E2E coverage</td><td>42 traces across 11 modules</td></tr><tr><td class="ok">OK</td><td>artifact index</td><td>Artifact index exists</td></tr>
+    </tbody></table>
+    <h2>Files</h2>
+    <table><thead><tr><th>Status</th><th>Path</th><th>Bytes</th></tr></thead><tbody>
+      <tr><td class="ok">OK</td><td><code>United-Agri-ERP-Rebuild-Dossier.html</code></td><td>294829</td></tr><tr><td class="ok">OK</td><td><code>Button-Action-Inventory.html</code></td><td>3397047</td></tr><tr><td class="ok">OK</td><td><code>Field-Data-Inventory.html</code></td><td>6285017</td></tr><tr><td class="ok">OK</td><td><code>Safe-E2E-Trace-Pack.html</code></td><td>110933</td></tr><tr><td class="ok">OK</td><td><code>E2E-Workflow-Matrix.html</code></td><td>40449</td></tr><tr><td class="ok">OK</td><td><code>Rebuild-Roadmap.html</code></td><td>4796</td></tr><tr><td class="ok">OK</td><td><code>Module-Dependency-Map.html</code></td><td>2609</td></tr><tr><td class="ok">OK</td><td><code>Artifact-Index.html</code></td><td>4936</td></tr><tr><td class="ok">OK</td><td><code>captures/menu.flat.json</code></td><td>198075</td></tr><tr><td class="ok">OK</td><td><code>captures/page-map.http.json</code></td><td>5884744</td></tr><tr><td class="ok">OK</td><td><code>captures/button-map.json</code></td><td>2780297</td></tr><tr><td class="ok">OK</td><td><code>captures/field-map.json</code></td><td>6950159</td></tr><tr><td class="ok">OK</td><td><code>captures/workflow-traces.json</code></td><td>3043</td></tr><tr><td class="ok">OK</td><td><code>captures/workflow-matrix.json</code></td><td>47768</td></tr><tr><td class="ok">OK</td><td><code>captures/module-dependency-map.json</code></td><td>3386</td></tr><tr><td class="ok">OK</td><td><code>e2e-safe-traces/safe-e2e-traces.json</code></td><td>231780</td></tr>
+    </tbody></table>
+  </main>
+</body>
+</html>
